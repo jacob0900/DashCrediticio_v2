@@ -1,0 +1,1268 @@
+{
+ "n_prueba": 61503,
+ "umbral": 0.0912286062442777,
+ "q0": 0.1724137931034483,
+ "q1": 0.9617880317231435,
+ "casos": [
+  {
+   "id": "Caso 1",
+   "prob_cruda": 0.007393013474307058,
+   "prob_calibrada": 0.008769322235434007,
+   "logit": -4.899799372590319,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "riesgo bajo",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": -0.3915356092208694
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": -0.2871287526546843
+    },
+    {
+     "variable": "EXT_SOURCE_2",
+     "etiqueta": "Puntaje externo 2",
+     "phi": -0.13570755441371643
+    },
+    {
+     "variable": "PREV_RAZON_CONCEDIDO_MEAN",
+     "etiqueta": "Concedido sobre solicitado",
+     "phi": -0.12904652352766438
+    },
+    {
+     "variable": "FLAG_DOCUMENT_6",
+     "etiqueta": "FLAG_DOCUMENT_6",
+     "phi": 0.11085643142262017
+    },
+    {
+     "variable": "FLAG_DOCUMENT_3",
+     "etiqueta": "FLAG_DOCUMENT_3",
+     "phi": -0.10871481573599695
+    },
+    {
+     "variable": "IV_EXT_MAX",
+     "etiqueta": "IV_EXT_MAX",
+     "phi": -0.10448957329086608
+    },
+    {
+     "variable": "REGION_RATING_CLIENT_W_CITY",
+     "etiqueta": "REGION_RATING_CLIENT_W_CITY",
+     "phi": -0.08963940600287607
+    },
+    {
+     "variable": "EXT_SOURCE_3",
+     "etiqueta": "EXT_SOURCE_3",
+     "phi": -0.07822012741939216
+    },
+    {
+     "variable": "IV_ENGANCHE",
+     "etiqueta": "IV_ENGANCHE",
+     "phi": -0.07314618027961367
+    }
+   ],
+   "resto": -1.225837770716689
+  },
+  {
+   "id": "Caso 2",
+   "prob_cruda": 0.011437460584999004,
+   "prob_calibrada": 0.00916334661354582,
+   "logit": -4.459357923119338,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "riesgo bajo",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": -0.3263496272052116
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": -0.24099108284614262
+    },
+    {
+     "variable": "NAME_EDUCATION_TYPE",
+     "etiqueta": "Nivel educativo",
+     "phi": -0.2005260082028929
+    },
+    {
+     "variable": "FLAG_DOCUMENT_3",
+     "etiqueta": "FLAG_DOCUMENT_3",
+     "phi": -0.11738183954441292
+    },
+    {
+     "variable": "IV_EXT_MAX",
+     "etiqueta": "IV_EXT_MAX",
+     "phi": -0.11309512456211059
+    },
+    {
+     "variable": "IV_EXT_PROD",
+     "etiqueta": "IV_EXT_PROD",
+     "phi": -0.11012784943075696
+    },
+    {
+     "variable": "REGION_RATING_CLIENT_W_CITY",
+     "etiqueta": "REGION_RATING_CLIENT_W_CITY",
+     "phi": -0.10345532282187153
+    },
+    {
+     "variable": "EXT_SOURCE_2",
+     "etiqueta": "Puntaje externo 2",
+     "phi": -0.09817214167891616
+    },
+    {
+     "variable": "FLAG_OWN_CAR",
+     "etiqueta": "FLAG_OWN_CAR",
+     "phi": -0.09624349014098692
+    },
+    {
+     "variable": "PREV_RAZON_CONCEDIDO_MEAN",
+     "etiqueta": "Concedido sobre solicitado",
+     "phi": -0.09191674809298038
+    }
+   ],
+   "resto": -0.5739091978424831
+  },
+  {
+   "id": "Caso 3",
+   "prob_cruda": 0.014623375727369969,
+   "prob_calibrada": 0.013628104179285281,
+   "logit": -4.210402602185169,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "riesgo bajo",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": -0.34421562804403044
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": -0.2407197585760536
+    },
+    {
+     "variable": "PREV_RAZON_CONCEDIDO_MEAN",
+     "etiqueta": "Concedido sobre solicitado",
+     "phi": -0.149659766273854
+    },
+    {
+     "variable": "IV_EXT_PROD",
+     "etiqueta": "IV_EXT_PROD",
+     "phi": -0.1418515398215247
+    },
+    {
+     "variable": "ORGANIZATION_TYPE",
+     "etiqueta": "Tipo de organización",
+     "phi": -0.10504651056163089
+    },
+    {
+     "variable": "AMT_ANNUITY",
+     "etiqueta": "Cuota del crédito",
+     "phi": 0.08816942350010284
+    },
+    {
+     "variable": "IV_EXT_MAX",
+     "etiqueta": "IV_EXT_MAX",
+     "phi": -0.08498862377749535
+    },
+    {
+     "variable": "OCCUPATION_TYPE",
+     "etiqueta": "Ocupación",
+     "phi": -0.07721960813715867
+    },
+    {
+     "variable": "PREV_DAYS_LAST_DUE_MAX",
+     "etiqueta": "PREV_DAYS_LAST_DUE_MAX",
+     "phi": -0.06494846619051813
+    },
+    {
+     "variable": "EXT_SOURCE_2",
+     "etiqueta": "Puntaje externo 2",
+     "phi": -0.06143495142324547
+    }
+   ],
+   "resto": -0.641297682129188
+  },
+  {
+   "id": "Caso 4",
+   "prob_cruda": 0.017752987387311545,
+   "prob_calibrada": 0.018316526034163404,
+   "logit": -4.013289011791799,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "riesgo bajo",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": -0.2693667369695332
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": -0.19090282772107797
+    },
+    {
+     "variable": "PREV_RAZON_CONCEDIDO_MEAN",
+     "etiqueta": "Concedido sobre solicitado",
+     "phi": -0.1643899494799227
+    },
+    {
+     "variable": "IV_CUOTA_INGRESO",
+     "etiqueta": "IV_CUOTA_INGRESO",
+     "phi": 0.12868304275342388
+    },
+    {
+     "variable": "AMT_ANNUITY",
+     "etiqueta": "Cuota del crédito",
+     "phi": 0.10378052253732205
+    },
+    {
+     "variable": "EXT_SOURCE_2",
+     "etiqueta": "Puntaje externo 2",
+     "phi": -0.10289657665932123
+    },
+    {
+     "variable": "IV_EXT_MAX",
+     "etiqueta": "IV_EXT_MAX",
+     "phi": -0.10203676182539845
+    },
+    {
+     "variable": "PREV_NAME_SELLER_INDUSTRY_Construction_MEAN",
+     "etiqueta": "PREV_NAME_SELLER_INDUSTRY_Construction_MEAN",
+     "phi": -0.0747891142041622
+    },
+    {
+     "variable": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "etiqueta": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "phi": -0.07137416300300538
+    },
+    {
+     "variable": "POS_MONTHS_BALANCE_MAX",
+     "etiqueta": "POS_MONTHS_BALANCE_MAX",
+     "phi": 0.07009258108861932
+    }
+   ],
+   "resto": -0.9528995375581716
+  },
+  {
+   "id": "Caso 5",
+   "prob_cruda": 0.020974810272437975,
+   "prob_calibrada": 0.018316526034163404,
+   "logit": -3.8432351653600962,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "riesgo bajo",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": -0.22148876775152265
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": -0.1542165236345295
+    },
+    {
+     "variable": "AMT_ANNUITY",
+     "etiqueta": "Cuota del crédito",
+     "phi": -0.10327203691523998
+    },
+    {
+     "variable": "PREV_RAZON_CONCEDIDO_MEAN",
+     "etiqueta": "Concedido sobre solicitado",
+     "phi": -0.0949163207641694
+    },
+    {
+     "variable": "ORGANIZATION_TYPE",
+     "etiqueta": "Tipo de organización",
+     "phi": -0.07951500099543596
+    },
+    {
+     "variable": "DEF_60_CNT_SOCIAL_CIRCLE",
+     "etiqueta": "DEF_60_CNT_SOCIAL_CIRCLE",
+     "phi": 0.06997565255429963
+    },
+    {
+     "variable": "IV_EXT_MAX",
+     "etiqueta": "IV_EXT_MAX",
+     "phi": -0.06912587409796356
+    },
+    {
+     "variable": "NAME_EDUCATION_TYPE",
+     "etiqueta": "Nivel educativo",
+     "phi": 0.06879938587847242
+    },
+    {
+     "variable": "EXT_SOURCE_1",
+     "etiqueta": "EXT_SOURCE_1",
+     "phi": -0.06325267063681882
+    },
+    {
+     "variable": "IV_ENGANCHE",
+     "etiqueta": "IV_ENGANCHE",
+     "phi": -0.06167442697429013
+    }
+   ],
+   "resto": -0.7473590912723261
+  },
+  {
+   "id": "Caso 6",
+   "prob_cruda": 0.024441685110132103,
+   "prob_calibrada": 0.02426440951229343,
+   "logit": -3.686719856977478,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "riesgo bajo",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": -0.1980548163354284
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": -0.17022389833797166
+    },
+    {
+     "variable": "PREV_RAZON_CONCEDIDO_MEAN",
+     "etiqueta": "Concedido sobre solicitado",
+     "phi": -0.14347938239839153
+    },
+    {
+     "variable": "NAME_EDUCATION_TYPE",
+     "etiqueta": "Nivel educativo",
+     "phi": -0.12521471658200692
+    },
+    {
+     "variable": "INS_COUNT",
+     "etiqueta": "INS_COUNT",
+     "phi": -0.09937326669059451
+    },
+    {
+     "variable": "REGION_RATING_CLIENT_W_CITY",
+     "etiqueta": "REGION_RATING_CLIENT_W_CITY",
+     "phi": 0.09878062698168234
+    },
+    {
+     "variable": "IV_TC_12M_UTIL_MEDIA",
+     "etiqueta": "IV_TC_12M_UTIL_MEDIA",
+     "phi": 0.08746536836111175
+    },
+    {
+     "variable": "POS_MONTHS_BALANCE_MAX",
+     "etiqueta": "POS_MONTHS_BALANCE_MAX",
+     "phi": 0.07987444974055626
+    },
+    {
+     "variable": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "etiqueta": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "phi": -0.07834228464991466
+    },
+    {
+     "variable": "DAYS_EMPLOYED",
+     "etiqueta": "Antigüedad laboral",
+     "phi": 0.07148912784427645
+    }
+   ],
+   "resto": -0.8224515741602254
+  },
+  {
+   "id": "Caso 7",
+   "prob_cruda": 0.02845843545588657,
+   "prob_calibrada": 0.030167929855847823,
+   "logit": -3.5304394340768983,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "riesgo bajo",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": -0.19290824648081195
+    },
+    {
+     "variable": "PREV_RAZON_CONCEDIDO_MEAN",
+     "etiqueta": "Concedido sobre solicitado",
+     "phi": -0.19201747310469552
+    },
+    {
+     "variable": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "etiqueta": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "phi": 0.18309029708384023
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": -0.17146256840052643
+    },
+    {
+     "variable": "FLAG_DOCUMENT_3",
+     "etiqueta": "FLAG_DOCUMENT_3",
+     "phi": -0.11605347980178449
+    },
+    {
+     "variable": "AMT_ANNUITY",
+     "etiqueta": "Cuota del crédito",
+     "phi": -0.10519683714146612
+    },
+    {
+     "variable": "IV_CUOTA_INGRESO",
+     "etiqueta": "IV_CUOTA_INGRESO",
+     "phi": -0.08970092105043126
+    },
+    {
+     "variable": "IV_ENGANCHE",
+     "etiqueta": "IV_ENGANCHE",
+     "phi": -0.08941251656216291
+    },
+    {
+     "variable": "EXT_SOURCE_2",
+     "etiqueta": "Puntaje externo 2",
+     "phi": -0.07707123545075859
+    },
+    {
+     "variable": "PREV_NAME_GOODS_CATEGORY_Sport and Leisure_SUM",
+     "etiqueta": "PREV_NAME_GOODS_CATEGORY_Sport and Leisure_SUM",
+     "phi": -0.07098227998125403
+    }
+   ],
+   "resto": -0.22153468243627558
+  },
+  {
+   "id": "Caso 8",
+   "prob_cruda": 0.03280183367828882,
+   "prob_calibrada": 0.03175355450236967,
+   "logit": -3.3839189847828455,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "riesgo bajo",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": -0.37698986835027126
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": -0.2420713570900333
+    },
+    {
+     "variable": "IV_ENGANCHE",
+     "etiqueta": "IV_ENGANCHE",
+     "phi": 0.19858329470115843
+    },
+    {
+     "variable": "IV_EXT_PROD",
+     "etiqueta": "IV_EXT_PROD",
+     "phi": -0.19587389743852698
+    },
+    {
+     "variable": "PREV_RAZON_CONCEDIDO_MEAN",
+     "etiqueta": "Concedido sobre solicitado",
+     "phi": -0.16118649795935594
+    },
+    {
+     "variable": "AMT_ANNUITY",
+     "etiqueta": "Cuota del crédito",
+     "phi": 0.11575426609843573
+    },
+    {
+     "variable": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "etiqueta": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "phi": -0.11406579530708486
+    },
+    {
+     "variable": "BURO_DAYS_CREDIT_SUM",
+     "etiqueta": "BURO_DAYS_CREDIT_SUM",
+     "phi": -0.11398072234664207
+    },
+    {
+     "variable": "POS_MONTHS_BALANCE_MAX",
+     "etiqueta": "POS_MONTHS_BALANCE_MAX",
+     "phi": 0.10757745365457225
+    },
+    {
+     "variable": "DEF_30_CNT_SOCIAL_CIRCLE",
+     "etiqueta": "DEF_30_CNT_SOCIAL_CIRCLE",
+     "phi": 0.10128292037433453
+    }
+   ],
+   "resto": -0.3157592903688602
+  },
+  {
+   "id": "Caso 9",
+   "prob_cruda": 0.037819565831433026,
+   "prob_calibrada": 0.03965429588205389,
+   "logit": -3.236375411286538,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "incierto",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": -0.17541312918835728
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": -0.15153896347340595
+    },
+    {
+     "variable": "PREV_DAYS_LAST_DUE_MAX",
+     "etiqueta": "PREV_DAYS_LAST_DUE_MAX",
+     "phi": -0.08558817121560704
+    },
+    {
+     "variable": "IV_ENGANCHE",
+     "etiqueta": "IV_ENGANCHE",
+     "phi": -0.08417190180654736
+    },
+    {
+     "variable": "PREV_NAME_CONTRACT_STATUS_Refused_MEAN",
+     "etiqueta": "PREV_NAME_CONTRACT_STATUS_Refused_MEAN",
+     "phi": 0.07360459207063691
+    },
+    {
+     "variable": "FLAG_OWN_CAR",
+     "etiqueta": "FLAG_OWN_CAR",
+     "phi": -0.070666417028639
+    },
+    {
+     "variable": "NAME_EDUCATION_TYPE",
+     "etiqueta": "Nivel educativo",
+     "phi": 0.0673545704247767
+    },
+    {
+     "variable": "IV_PREV_TASA_APROBADAS",
+     "etiqueta": "IV_PREV_TASA_APROBADAS",
+     "phi": 0.06365720884574874
+    },
+    {
+     "variable": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "etiqueta": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "phi": -0.060211915659964255
+    },
+    {
+     "variable": "IV_CREDITO_CUOTA",
+     "etiqueta": "IV_CREDITO_CUOTA",
+     "phi": -0.05627585206897916
+    }
+   ],
+   "resto": -0.36993594143562863
+  },
+  {
+   "id": "Caso 10",
+   "prob_cruda": 0.043552362526147526,
+   "prob_calibrada": 0.046189376443418015,
+   "logit": -3.089262093078328,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "incierto",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "INS_COUNT",
+     "etiqueta": "INS_COUNT",
+     "phi": -0.30543084972906065
+    },
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": -0.19536251255053746
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": -0.154556440198757
+    },
+    {
+     "variable": "FLAG_DOCUMENT_3",
+     "etiqueta": "FLAG_DOCUMENT_3",
+     "phi": -0.1264333033913614
+    },
+    {
+     "variable": "INS_NUM_INSTALMENT_NUMBER_MAX",
+     "etiqueta": "INS_NUM_INSTALMENT_NUMBER_MAX",
+     "phi": 0.11575370528348917
+    },
+    {
+     "variable": "FLAG_DOCUMENT_6",
+     "etiqueta": "FLAG_DOCUMENT_6",
+     "phi": 0.11021756494422572
+    },
+    {
+     "variable": "POS_COUNT",
+     "etiqueta": "POS_COUNT",
+     "phi": -0.1057203338873984
+    },
+    {
+     "variable": "INS_NUM_INSTALMENT_NUMBER_SUM",
+     "etiqueta": "INS_NUM_INSTALMENT_NUMBER_SUM",
+     "phi": 0.10443883922149882
+    },
+    {
+     "variable": "POS_CNT_INSTALMENT_SUM",
+     "etiqueta": "POS_CNT_INSTALMENT_SUM",
+     "phi": 0.08313170455537484
+    },
+    {
+     "variable": "PREV_CNT_PAYMENT_SUM",
+     "etiqueta": "PREV_CNT_PAYMENT_SUM",
+     "phi": 0.08266520942330993
+    }
+   ],
+   "resto": -0.3107761859985393
+  },
+  {
+   "id": "Caso 11",
+   "prob_cruda": 0.0504203621670922,
+   "prob_calibrada": 0.04701273261508325,
+   "logit": -2.9356242954382936,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "incierto",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "etiqueta": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "phi": 0.23694972609665452
+    },
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": -0.1724861665875746
+    },
+    {
+     "variable": "IV_ENGANCHE",
+     "etiqueta": "IV_ENGANCHE",
+     "phi": 0.1566228686399363
+    },
+    {
+     "variable": "IV_TC_UTIL_MAX",
+     "etiqueta": "IV_TC_UTIL_MAX",
+     "phi": -0.15004104853324512
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": -0.14150661708000034
+    },
+    {
+     "variable": "AMT_ANNUITY",
+     "etiqueta": "Cuota del crédito",
+     "phi": 0.11940228809791964
+    },
+    {
+     "variable": "POS_COUNT",
+     "etiqueta": "POS_COUNT",
+     "phi": -0.11634333843667494
+    },
+    {
+     "variable": "IV_CREDITO_EDAD",
+     "etiqueta": "IV_CREDITO_EDAD",
+     "phi": -0.11246237616628038
+    },
+    {
+     "variable": "PREV_DAYS_LAST_DUE_MAX",
+     "etiqueta": "PREV_DAYS_LAST_DUE_MAX",
+     "phi": -0.1094574202151345
+    },
+    {
+     "variable": "PREV_CNT_PAYMENT_SUM",
+     "etiqueta": "PREV_CNT_PAYMENT_SUM",
+     "phi": 0.09670905202962535
+    }
+   ],
+   "resto": -0.3558217725329475
+  },
+  {
+   "id": "Caso 12",
+   "prob_cruda": 0.058575801306275904,
+   "prob_calibrada": 0.061505832449628865,
+   "logit": -2.777072169338818,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "incierto",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "AMT_ANNUITY",
+     "etiqueta": "Cuota del crédito",
+     "phi": -0.17439504056945784
+    },
+    {
+     "variable": "IV_CUOTA_INGRESO",
+     "etiqueta": "IV_CUOTA_INGRESO",
+     "phi": -0.11037158929486693
+    },
+    {
+     "variable": "FLAG_OWN_CAR",
+     "etiqueta": "FLAG_OWN_CAR",
+     "phi": -0.09407348377087107
+    },
+    {
+     "variable": "IV_ENGANCHE",
+     "etiqueta": "IV_ENGANCHE",
+     "phi": -0.09199655046723786
+    },
+    {
+     "variable": "DEF_60_CNT_SOCIAL_CIRCLE",
+     "etiqueta": "DEF_60_CNT_SOCIAL_CIRCLE",
+     "phi": 0.06929260403184824
+    },
+    {
+     "variable": "INS_AMT_PAYMENT_SUM",
+     "etiqueta": "Total pagado en cuotas",
+     "phi": 0.06497292531244088
+    },
+    {
+     "variable": "PREV_RAZON_CONCEDIDO_MEAN",
+     "etiqueta": "Concedido sobre solicitado",
+     "phi": 0.06432505642583243
+    },
+    {
+     "variable": "PREV_CNT_PAYMENT_MEAN",
+     "etiqueta": "PREV_CNT_PAYMENT_MEAN",
+     "phi": 0.06228967245053163
+    },
+    {
+     "variable": "PREV_PRODUCT_COMBINATION_Cash Street: low_SUM",
+     "etiqueta": "PREV_PRODUCT_COMBINATION_Cash Street: low_SUM",
+     "phi": -0.06134643885872999
+    },
+    {
+     "variable": "DEF_30_CNT_SOCIAL_CIRCLE",
+     "etiqueta": "DEF_30_CNT_SOCIAL_CIRCLE",
+     "phi": 0.05917713662616912
+    }
+   ],
+   "resto": -0.17775697047390468
+  },
+  {
+   "id": "Caso 13",
+   "prob_cruda": 0.06883559118111182,
+   "prob_calibrada": 0.07187499999999997,
+   "logit": -2.6047149306189903,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "incierto",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "POS_COUNT",
+     "etiqueta": "POS_COUNT",
+     "phi": -0.30433641771130154
+    },
+    {
+     "variable": "INS_COUNT",
+     "etiqueta": "INS_COUNT",
+     "phi": -0.253539407497907
+    },
+    {
+     "variable": "POS_CNT_INSTALMENT_SUM",
+     "etiqueta": "POS_CNT_INSTALMENT_SUM",
+     "phi": 0.2463057029911462
+    },
+    {
+     "variable": "INS_NUM_INSTALMENT_VERSION_SUM",
+     "etiqueta": "INS_NUM_INSTALMENT_VERSION_SUM",
+     "phi": -0.17318111742261755
+    },
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": -0.17152098323522824
+    },
+    {
+     "variable": "IV_ENGANCHE",
+     "etiqueta": "IV_ENGANCHE",
+     "phi": 0.15349560693700381
+    },
+    {
+     "variable": "IV_INS_ULT5_TARDE",
+     "etiqueta": "IV_INS_ULT5_TARDE",
+     "phi": 0.1408234040836217
+    },
+    {
+     "variable": "DAYS_EMPLOYED",
+     "etiqueta": "Antigüedad laboral",
+     "phi": -0.12008532223999702
+    },
+    {
+     "variable": "PREV_CNT_PAYMENT_SUM",
+     "etiqueta": "PREV_CNT_PAYMENT_SUM",
+     "phi": 0.11042647056256844
+    },
+    {
+     "variable": "PREV_NFLAG_INSURED_ON_APPROVAL_SUM",
+     "etiqueta": "PREV_NFLAG_INSURED_ON_APPROVAL_SUM",
+     "phi": 0.10931184621808392
+    }
+   ],
+   "resto": 0.04477477744620864
+  },
+  {
+   "id": "Caso 14",
+   "prob_cruda": 0.08116603270924938,
+   "prob_calibrada": 0.08740221203129216,
+   "logit": -2.426608596060119,
+   "base": -2.387189490750572,
+   "decision": 0,
+   "conformal": "incierto",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "POS_COUNT",
+     "etiqueta": "POS_COUNT",
+     "phi": -0.19252940415516412
+    },
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": 0.18903222833920927
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": 0.16872294795407825
+    },
+    {
+     "variable": "AMT_ANNUITY",
+     "etiqueta": "Cuota del crédito",
+     "phi": -0.11550636142401458
+    },
+    {
+     "variable": "IV_CREDITO_CUOTA",
+     "etiqueta": "IV_CREDITO_CUOTA",
+     "phi": -0.09984949259702705
+    },
+    {
+     "variable": "EXT_SOURCE_2",
+     "etiqueta": "Puntaje externo 2",
+     "phi": 0.08868902578171803
+    },
+    {
+     "variable": "IV_ENGANCHE",
+     "etiqueta": "IV_ENGANCHE",
+     "phi": -0.08422690736376881
+    },
+    {
+     "variable": "INS_RETRASO_MAX",
+     "etiqueta": "INS_RETRASO_MAX",
+     "phi": 0.07841274661028011
+    },
+    {
+     "variable": "INS_AMT_PAYMENT_SUM",
+     "etiqueta": "Total pagado en cuotas",
+     "phi": 0.07490639369478776
+    },
+    {
+     "variable": "PREV_DAYS_LAST_DUE_MAX",
+     "etiqueta": "PREV_DAYS_LAST_DUE_MAX",
+     "phi": 0.07226851128590586
+    }
+   ],
+   "resto": -0.21933879343555146
+  },
+  {
+   "id": "Caso 15",
+   "prob_cruda": 0.09695621202226021,
+   "prob_calibrada": 0.09606126914660831,
+   "logit": -2.2315115897803355,
+   "base": -2.387189490750572,
+   "decision": 1,
+   "conformal": "incierto",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "IV_ENGANCHE",
+     "etiqueta": "IV_ENGANCHE",
+     "phi": 0.167020211397726
+    },
+    {
+     "variable": "POS_MONTHS_BALANCE_MAX",
+     "etiqueta": "POS_MONTHS_BALANCE_MAX",
+     "phi": 0.16113457708745652
+    },
+    {
+     "variable": "NAME_EDUCATION_TYPE",
+     "etiqueta": "Nivel educativo",
+     "phi": -0.1364149140424326
+    },
+    {
+     "variable": "PREV_AMT_ANNUITY_MIN",
+     "etiqueta": "PREV_AMT_ANNUITY_MIN",
+     "phi": -0.11957753125399864
+    },
+    {
+     "variable": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "etiqueta": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+     "phi": -0.1180410438139081
+    },
+    {
+     "variable": "PREV_AMT_ANNUITY_MEAN",
+     "etiqueta": "PREV_AMT_ANNUITY_MEAN",
+     "phi": -0.11312007949418895
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": 0.10368133764273602
+    },
+    {
+     "variable": "REGION_RATING_CLIENT_W_CITY",
+     "etiqueta": "REGION_RATING_CLIENT_W_CITY",
+     "phi": -0.10025296145188425
+    },
+    {
+     "variable": "REG_CITY_NOT_LIVE_CITY",
+     "etiqueta": "REG_CITY_NOT_LIVE_CITY",
+     "phi": 0.09876329245468882
+    },
+    {
+     "variable": "IV_EXT_MAX",
+     "etiqueta": "IV_EXT_MAX",
+     "phi": 0.08253361631902931
+    }
+   ],
+   "resto": 0.1299513961250124
+  },
+  {
+   "id": "Caso 16",
+   "prob_cruda": 0.11810751075716257,
+   "prob_calibrada": 0.12297520661157024,
+   "logit": -2.0104748365244296,
+   "base": -2.387189490750572,
+   "decision": 1,
+   "conformal": "incierto",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "PREV_RAZON_CONCEDIDO_MEAN",
+     "etiqueta": "Concedido sobre solicitado",
+     "phi": 0.14959198340763302
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": 0.1401266608308253
+    },
+    {
+     "variable": "IV_ENGANCHE",
+     "etiqueta": "IV_ENGANCHE",
+     "phi": -0.09318975924971559
+    },
+    {
+     "variable": "DAYS_EMPLOYED",
+     "etiqueta": "Antigüedad laboral",
+     "phi": 0.08471479362465975
+    },
+    {
+     "variable": "IV_EXT_MAX",
+     "etiqueta": "IV_EXT_MAX",
+     "phi": 0.08239562197979246
+    },
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": 0.07895816409630811
+    },
+    {
+     "variable": "AMT_ANNUITY",
+     "etiqueta": "Cuota del crédito",
+     "phi": 0.07390879068578271
+    },
+    {
+     "variable": "IV_CUOTA_INGRESO",
+     "etiqueta": "IV_CUOTA_INGRESO",
+     "phi": 0.07119494861135733
+    },
+    {
+     "variable": "IV_CREDITO_PRECIO",
+     "etiqueta": "IV_CREDITO_PRECIO",
+     "phi": -0.0622670576707824
+    },
+    {
+     "variable": "IV_REGION_ID",
+     "etiqueta": "IV_REGION_ID",
+     "phi": 0.062079938512318876
+    }
+   ],
+   "resto": -0.21079943060203699
+  },
+  {
+   "id": "Caso 17",
+   "prob_cruda": 0.1459606379017786,
+   "prob_calibrada": 0.1474421635711958,
+   "logit": -1.7666403022299724,
+   "base": -2.387189490750572,
+   "decision": 1,
+   "conformal": "incierto",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": 0.30013499476725536
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": 0.14335533606523937
+    },
+    {
+     "variable": "PREV_DAYS_LAST_DUE_MAX",
+     "etiqueta": "PREV_DAYS_LAST_DUE_MAX",
+     "phi": -0.11894992166655091
+    },
+    {
+     "variable": "DAYS_EMPLOYED",
+     "etiqueta": "Antigüedad laboral",
+     "phi": 0.09962081906074571
+    },
+    {
+     "variable": "REGION_RATING_CLIENT_W_CITY",
+     "etiqueta": "REGION_RATING_CLIENT_W_CITY",
+     "phi": 0.0936720862899372
+    },
+    {
+     "variable": "REG_CITY_NOT_LIVE_CITY",
+     "etiqueta": "REG_CITY_NOT_LIVE_CITY",
+     "phi": 0.08863765266729545
+    },
+    {
+     "variable": "IV_ENGANCHE",
+     "etiqueta": "IV_ENGANCHE",
+     "phi": -0.08668116976133443
+    },
+    {
+     "variable": "BURO_AMT_CREDIT_MAX_OVERDUE_SUM",
+     "etiqueta": "BURO_AMT_CREDIT_MAX_OVERDUE_SUM",
+     "phi": 0.08015474054068772
+    },
+    {
+     "variable": "EXT_SOURCE_3",
+     "etiqueta": "EXT_SOURCE_3",
+     "phi": 0.07387853574302414
+    },
+    {
+     "variable": "IV_CREDITO_PRECIO",
+     "etiqueta": "IV_CREDITO_PRECIO",
+     "phi": -0.07039835791228015
+    }
+   ],
+   "resto": 0.01712447272658002
+  },
+  {
+   "id": "Caso 18",
+   "prob_cruda": 0.18752223349645306,
+   "prob_calibrada": 0.17909215955983493,
+   "logit": -1.4661911324978343,
+   "base": -2.387189490750572,
+   "decision": 1,
+   "conformal": "riesgo alto",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "ORGANIZATION_TYPE",
+     "etiqueta": "Tipo de organización",
+     "phi": 0.11039749354218373
+    },
+    {
+     "variable": "DAYS_EMPLOYED",
+     "etiqueta": "Antigüedad laboral",
+     "phi": 0.09519338532954949
+    },
+    {
+     "variable": "FLAG_OWN_CAR",
+     "etiqueta": "FLAG_OWN_CAR",
+     "phi": -0.09189640169926208
+    },
+    {
+     "variable": "IV_BURO_DEUDA_CREDITO",
+     "etiqueta": "IV_BURO_DEUDA_CREDITO",
+     "phi": 0.07376682999881931
+    },
+    {
+     "variable": "IV_INS_ULT5_TARDE",
+     "etiqueta": "IV_INS_ULT5_TARDE",
+     "phi": 0.0718777500144591
+    },
+    {
+     "variable": "AMT_ANNUITY",
+     "etiqueta": "Cuota del crédito",
+     "phi": 0.06361720756311329
+    },
+    {
+     "variable": "IV_BURO_DEUDA_ACTIVA_CREDITO",
+     "etiqueta": "IV_BURO_DEUDA_ACTIVA_CREDITO",
+     "phi": 0.061370549108192535
+    },
+    {
+     "variable": "NAME_EDUCATION_TYPE",
+     "etiqueta": "Nivel educativo",
+     "phi": 0.05889094473056822
+    },
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": 0.05647296860599219
+    },
+    {
+     "variable": "PREV_RAZON_CONCEDIDO_MEAN",
+     "etiqueta": "Concedido sobre solicitado",
+     "phi": 0.04979129943578854
+    }
+   ],
+   "resto": 0.3715163316233336
+  },
+  {
+   "id": "Caso 19",
+   "prob_cruda": 0.2591197722851952,
+   "prob_calibrada": 0.2411764705882353,
+   "logit": -1.0505485801570567,
+   "base": -2.387189490750572,
+   "decision": 1,
+   "conformal": "riesgo alto",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "IV_ENGANCHE",
+     "etiqueta": "IV_ENGANCHE",
+     "phi": 0.14900689907010706
+    },
+    {
+     "variable": "IV_INS_ULT5_TARDE",
+     "etiqueta": "IV_INS_ULT5_TARDE",
+     "phi": 0.1376097053779685
+    },
+    {
+     "variable": "IV_CUOTA_INGRESO",
+     "etiqueta": "IV_CUOTA_INGRESO",
+     "phi": 0.12672627865605324
+    },
+    {
+     "variable": "FLAG_DOCUMENT_3",
+     "etiqueta": "FLAG_DOCUMENT_3",
+     "phi": -0.12520955480759358
+    },
+    {
+     "variable": "IV_CREDITO_PRECIO",
+     "etiqueta": "IV_CREDITO_PRECIO",
+     "phi": 0.11918581754234431
+    },
+    {
+     "variable": "IV_INS_365D_ATRASO_MEDIO",
+     "etiqueta": "IV_INS_365D_ATRASO_MEDIO",
+     "phi": 0.10555420922015443
+    },
+    {
+     "variable": "FLAG_DOCUMENT_5",
+     "etiqueta": "FLAG_DOCUMENT_5",
+     "phi": 0.10239550984170573
+    },
+    {
+     "variable": "INS_NUM_INSTALMENT_NUMBER_MAX",
+     "etiqueta": "INS_NUM_INSTALMENT_NUMBER_MAX",
+     "phi": 0.08962497681729413
+    },
+    {
+     "variable": "PREV_NAME_SELLER_INDUSTRY_Construction_MEAN",
+     "etiqueta": "PREV_NAME_SELLER_INDUSTRY_Construction_MEAN",
+     "phi": -0.07432028713647355
+    },
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": 0.07187646562546078
+    }
+   ],
+   "resto": 0.634190890386494
+  },
+  {
+   "id": "Caso 20",
+   "prob_cruda": 0.48511988111992493,
+   "prob_calibrada": 0.5651074589127685,
+   "logit": -0.059538056731892386,
+   "base": -2.387189490750572,
+   "decision": 1,
+   "conformal": "riesgo alto",
+   "real": 0,
+   "contribuciones": [
+    {
+     "variable": "IV_VECINOS_MORA_500",
+     "etiqueta": "Mora de solicitantes parecidos",
+     "phi": 0.44754412247779607
+    },
+    {
+     "variable": "IV_EXT_MEDIA",
+     "etiqueta": "IV_EXT_MEDIA",
+     "phi": 0.2924253117674128
+    },
+    {
+     "variable": "BURO_CREDIT_TYPE_Microloan_MEAN",
+     "etiqueta": "BURO_CREDIT_TYPE_Microloan_MEAN",
+     "phi": 0.18309502177666678
+    },
+    {
+     "variable": "PREV_RAZON_CONCEDIDO_MEAN",
+     "etiqueta": "Concedido sobre solicitado",
+     "phi": 0.13839129039989137
+    },
+    {
+     "variable": "EXT_SOURCE_3",
+     "etiqueta": "EXT_SOURCE_3",
+     "phi": 0.1258049092730122
+    },
+    {
+     "variable": "BURO_DEUDA_REL_SUM",
+     "etiqueta": "Deuda relativa en buró",
+     "phi": 0.09217930232685596
+    },
+    {
+     "variable": "IV_EXT_MAX",
+     "etiqueta": "IV_EXT_MAX",
+     "phi": 0.08281500476768933
+    },
+    {
+     "variable": "PREV_NAME_CONTRACT_STATUS_Refused_MEAN",
+     "etiqueta": "PREV_NAME_CONTRACT_STATUS_Refused_MEAN",
+     "phi": 0.08025482809153882
+    },
+    {
+     "variable": "IV_REGION_ID",
+     "etiqueta": "IV_REGION_ID",
+     "phi": 0.07188366707826147
+    },
+    {
+     "variable": "BURO_DAYS_CREDIT_MAX",
+     "etiqueta": "Crédito más reciente en buró",
+     "phi": 0.07087088133439315
+    }
+   ],
+   "resto": 0.7423870947251617
+  }
+ ]
+}

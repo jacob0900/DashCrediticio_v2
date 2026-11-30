@@ -1,0 +1,159 @@
+{
+ "criterio": "media de |SHAP| de XGBoost en 20,000 solicitudes del desarrollo",
+ "definitivo": true,
+ "campos": [
+  {
+   "columna": "EXT_SOURCE_2",
+   "etiqueta": "Puntaje externo 2",
+   "ayuda": "Puntaje de una fuente externa, de 0 a 1. Más alto indica menos riesgo.",
+   "importancia": 0.3273841440677643,
+   "tipo": "numerica",
+   "min": 0.02902,
+   "max": 0.7826,
+   "defecto": 0.5659130811691284,
+   "factor": 1.0,
+   "unidad": "",
+   "decimales": 2,
+   "origen_rango": "percentiles 1 y 99 del desarrollo"
+  },
+  {
+   "columna": "BURO_DEUDA_REL_SUM",
+   "etiqueta": "Deuda relativa en buró",
+   "ayuda": "Columna BURO_DEUDA_REL_SUM del conjunto de modelado.",
+   "importancia": 0.15303747355937958,
+   "tipo": "numerica",
+   "min": 0.0,
+   "max": 4.844,
+   "defecto": 0.8215033411979675,
+   "factor": 1.0,
+   "unidad": "",
+   "decimales": 2,
+   "origen_rango": "percentiles 1 y 99 del desarrollo"
+  },
+  {
+   "columna": "AMT_ANNUITY",
+   "etiqueta": "Cuota del crédito",
+   "ayuda": "Cuota periódica del crédito solicitado.",
+   "importancia": 0.12873053550720215,
+   "tipo": "numerica",
+   "min": 6188.0,
+   "max": 70030.0,
+   "defecto": 24903.0,
+   "factor": 1.0,
+   "unidad": "",
+   "decimales": 0,
+   "origen_rango": "percentiles 1 y 99 del desarrollo"
+  },
+  {
+   "columna": "DAYS_EMPLOYED",
+   "etiqueta": "Antigüedad laboral",
+   "ayuda": "Años en el empleo actual.",
+   "importancia": 0.11650431156158447,
+   "tipo": "numerica",
+   "min": -11330.0,
+   "max": -111.0,
+   "defecto": -1648.0,
+   "factor": -0.0027378507871321013,
+   "unidad": "años",
+   "decimales": 1,
+   "origen_rango": "percentiles 1 y 99 del desarrollo"
+  },
+  {
+   "columna": "DAYS_BIRTH",
+   "etiqueta": "Edad",
+   "ayuda": "Años cumplidos al solicitar el crédito.",
+   "importancia": 0.10633300989866257,
+   "tipo": "numerica",
+   "min": -24410.0,
+   "max": -8260.0,
+   "defecto": -15744.0,
+   "factor": -0.0027378507871321013,
+   "unidad": "años",
+   "decimales": 1,
+   "origen_rango": "percentiles 1 y 99 del desarrollo"
+  },
+  {
+   "columna": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+   "etiqueta": "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+   "ayuda": "Columna PREV_DAYS_LAST_DUE_1ST_VERSION_MAX del conjunto de modelado.",
+   "importancia": 0.1033926010131836,
+   "tipo": "numerica",
+   "min": -2379.0,
+   "max": 1561.0,
+   "defecto": 12.0,
+   "factor": -1.0,
+   "unidad": "días antes de la solicitud",
+   "decimales": 0,
+   "origen_rango": "percentiles 1 y 99 del desarrollo"
+  },
+  {
+   "columna": "NAME_EDUCATION_TYPE",
+   "etiqueta": "Nivel educativo",
+   "ayuda": "Mayor nivel educativo alcanzado.",
+   "importancia": 0.09534479677677155,
+   "tipo": "categorica",
+   "niveles": [
+    "Secondary / secondary special",
+    "Higher education",
+    "Incomplete higher",
+    "Lower secondary",
+    "Academic degree"
+   ],
+   "defecto": "Secondary / secondary special"
+  },
+  {
+   "columna": "INS_PAGO_TARDE_MEAN",
+   "etiqueta": "Cuotas pagadas tarde",
+   "ayuda": "Proporción de cuotas anteriores pagadas después de su fecha (0 a 1).",
+   "importancia": 0.08199470490217209,
+   "tipo": "numerica",
+   "min": 0.0,
+   "max": 0.5,
+   "defecto": 0.018518518656492233,
+   "factor": 1.0,
+   "unidad": "",
+   "decimales": 2,
+   "origen_rango": "percentiles 1 y 99 del desarrollo"
+  },
+  {
+   "columna": "BURO_AMT_CREDIT_MAX_OVERDUE_SUM",
+   "etiqueta": "BURO_AMT_CREDIT_MAX_OVERDUE_SUM",
+   "ayuda": "Columna BURO_AMT_CREDIT_MAX_OVERDUE_SUM del conjunto de modelado.",
+   "importancia": 0.07736500352621078,
+   "tipo": "numerica",
+   "min": 0.0,
+   "max": 78610.0,
+   "defecto": 0.0,
+   "factor": 1.0,
+   "unidad": "",
+   "decimales": 0,
+   "origen_rango": "percentiles 1 y 99 del desarrollo"
+  },
+  {
+   "columna": "FLAG_OWN_CAR",
+   "etiqueta": "FLAG_OWN_CAR",
+   "ayuda": "Columna FLAG_OWN_CAR del conjunto de modelado.",
+   "importancia": 0.06944540143013,
+   "tipo": "categorica",
+   "niveles": [
+    "N",
+    "Y"
+   ],
+   "defecto": "N"
+  },
+  {
+   "columna": "INS_AMT_PAYMENT_SUM",
+   "etiqueta": "Total pagado en cuotas",
+   "ayuda": "Suma de los pagos de cuotas anteriores.",
+   "importancia": 0.06937112659215927,
+   "tipo": "numerica",
+   "min": 21450.0,
+   "max": 4351000.0,
+   "defecto": 318900.21875,
+   "factor": 1.0,
+   "unidad": "",
+   "decimales": 0,
+   "origen_rango": "percentiles 1 y 99 del desarrollo"
+  }
+ ]
+}

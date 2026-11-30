@@ -1,0 +1,11 @@
+﻿modelo,nombre,auc_prueba,vs_xgboost,piezas,algoritmos,horas_reentreno,tiempo_estimado,veces_xgboost,usd_ano,cop_ano
+elar,Stacking ponderado por desacuerdo,0.794585,0.001625,73,25,8.752538,True,27.498451,84.696561,280307.503553
+stacking_lineal,Stacking lineal (sin desacuerdo),0.794496,0.001536,73,25,8.752538,True,27.498451,84.696561,280307.503553
+xgboost,XGBoost,0.79296,0.0,1,1,0.318292,False,1.0,3.080048,10193.574376
+catboost,CatBoost,0.790284,-0.002676,1,1,0.142234,False,0.446867,1.376372,4555.170592
+lightgbm,LightGBM,0.788835,-0.004125,1,1,0.026508,False,0.083283,0.256517,848.955481
+logistica,Regresión logística,0.775709,-0.017251,1,1,0.146273,False,0.459557,1.415459,4684.532926
+random_forest,Random forest,0.761747,-0.031213,1,1,0.058612,False,0.184145,0.567177,1877.100811
+arbol,Árbol de decisión,0.735687,-0.057273,1,1,0.041146,False,0.129272,0.398165,1317.747617
+knn,KNN,0.724734,-0.068226,1,1,0.005404,False,0.016977,0.05229,173.056055
+naive_bayes,Naive Bayes,0.596344,-0.196616,1,1,0.000859,False,0.002698,0.00831,27.500866

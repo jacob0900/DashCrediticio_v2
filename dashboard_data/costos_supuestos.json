@@ -1,0 +1,12 @@
+{
+ "usd_hora": 0.8064,
+ "maquina": "AWS m7i.4xlarge (16 vCPU, 64 GiB), us-east-1, bajo demanda",
+ "trm": 3309.55,
+ "fecha_trm": "2026-11-18",
+ "reentrenos_ano": 12,
+ "n_filas": 246008,
+ "miembros": 24,
+ "copias_por_miembro": 3,
+ "cociente_stacking_rf_taiwan": 149.33002101247072,
+ "n_taiwan": 15000
+}

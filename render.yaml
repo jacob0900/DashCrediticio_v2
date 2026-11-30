@@ -1,0 +1,21 @@
+# Despliegue en Render (plan gratuito, 512 MB de RAM).
+# En Render: New > Blueprint > elegir este repositorio. O crear un Web Service a
+# mano con los mismos comandos.
+services:
+  - type: web
+    name: dash-crediticio-v2
+    runtime: python
+    plan: free
+    buildCommand: pip install --upgrade pip && pip install -r requirements_dashboard.txt
+    # Un solo proceso (los modelos se cargan una vez) y varios hilos para atender
+    # a la vez los callbacks de una pagina. --timeout amplio: la primera prediccion
+    # de cada modelo incluye cargar su .joblib.
+    startCommand: gunicorn app:server --workers 1 --threads 4 --timeout 120 --bind 0.0.0.0:$PORT
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: E3_SIN_GPU          # src/config.py no busca GPU
+        value: "1"
+      - key: OMP_NUM_THREADS     # XGBoost y numpy no abren mas hilos de los que el plan ofrece
+        value: "1"

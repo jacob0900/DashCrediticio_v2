@@ -1,0 +1,97 @@
+contrato,ingreso,edad,ext1,n,n_mora
+Cash loans,Commercial associate,30-39,falta,6667,740
+Cash loans,Commercial associate,30-39,presente,9602,686
+Cash loans,Commercial associate,40-49,falta,8159,626
+Cash loans,Commercial associate,40-49,presente,7090,426
+Cash loans,Commercial associate,50-59,falta,5923,371
+Cash loans,Commercial associate,50-59,presente,3076,188
+Cash loans,Commercial associate,60+,falta,925,47
+Cash loans,Commercial associate,60+,presente,303,14
+Cash loans,Commercial associate,<30,falta,3742,442
+Cash loans,Commercial associate,<30,presente,5422,495
+Cash loans,Otros,30-39,falta,1,0
+Cash loans,Otros,30-39,presente,5,1
+Cash loans,Otros,40-49,falta,5,1
+Cash loans,Otros,40-49,presente,1,0
+Cash loans,Otros,50-59,falta,3,0
+Cash loans,Otros,50-59,presente,1,0
+Cash loans,Otros,60+,falta,2,2
+Cash loans,Otros,60+,presente,1,0
+Cash loans,Otros,<30,falta,2,1
+Cash loans,Pensioner,30-39,falta,193,30
+Cash loans,Pensioner,30-39,presente,169,16
+Cash loans,Pensioner,40-49,falta,833,79
+Cash loans,Pensioner,40-49,presente,529,41
+Cash loans,Pensioner,50-59,falta,12851,720
+Cash loans,Pensioner,50-59,presente,4576,242
+Cash loans,Pensioner,60+,falta,17996,919
+Cash loans,Pensioner,60+,presente,4170,205
+Cash loans,Pensioner,<30,falta,56,7
+Cash loans,Pensioner,<30,presente,44,7
+Cash loans,State servant,30-39,falta,2082,179
+Cash loans,State servant,30-39,presente,3149,184
+Cash loans,State servant,40-49,falta,2559,155
+Cash loans,State servant,40-49,presente,2308,109
+Cash loans,State servant,50-59,falta,1926,85
+Cash loans,State servant,50-59,presente,1131,38
+Cash loans,State servant,60+,falta,442,14
+Cash loans,State servant,60+,presente,141,7
+Cash loans,State servant,<30,falta,863,86
+Cash loans,State servant,<30,presente,1401,113
+Cash loans,Working,30-39,falta,16841,2152
+Cash loans,Working,30-39,presente,20757,1966
+Cash loans,Working,40-49,falta,19671,1907
+Cash loans,Working,40-49,presente,14486,1074
+Cash loans,Working,50-59,falta,14299,1129
+Cash loans,Working,50-59,presente,6340,375
+Cash loans,Working,60+,falta,1922,96
+Cash loans,Working,60+,presente,568,27
+Cash loans,Working,<30,falta,8334,1281
+Cash loans,Working,<30,presente,10993,1289
+Revolving loans,Commercial associate,30-39,falta,864,54
+Revolving loans,Commercial associate,30-39,presente,1119,37
+Revolving loans,Commercial associate,40-49,falta,854,37
+Revolving loans,Commercial associate,40-49,presente,794,28
+Revolving loans,Commercial associate,50-59,falta,593,18
+Revolving loans,Commercial associate,50-59,presente,329,10
+Revolving loans,Commercial associate,60+,falta,100,5
+Revolving loans,Commercial associate,60+,presente,46,1
+Revolving loans,Commercial associate,<30,falta,701,60
+Revolving loans,Commercial associate,<30,presente,964,63
+Revolving loans,Otros,30-39,falta,2,0
+Revolving loans,Otros,40-49,presente,5,0
+Revolving loans,Otros,50-59,falta,4,0
+Revolving loans,Otros,50-59,presente,2,0
+Revolving loans,Otros,60+,presente,1,0
+Revolving loans,Otros,<30,falta,3,0
+Revolving loans,Otros,<30,presente,2,0
+Revolving loans,Pensioner,30-39,falta,19,0
+Revolving loans,Pensioner,30-39,presente,12,0
+Revolving loans,Pensioner,40-49,falta,63,4
+Revolving loans,Pensioner,40-49,presente,51,4
+Revolving loans,Pensioner,50-59,falta,971,40
+Revolving loans,Pensioner,50-59,presente,383,12
+Revolving loans,Pensioner,60+,falta,898,26
+Revolving loans,Pensioner,60+,presente,306,10
+Revolving loans,Pensioner,<30,falta,4,0
+Revolving loans,Pensioner,<30,presente,10,3
+Revolving loans,State servant,30-39,falta,202,11
+Revolving loans,State servant,30-39,presente,270,6
+Revolving loans,State servant,40-49,falta,222,11
+Revolving loans,State servant,40-49,presente,196,4
+Revolving loans,State servant,50-59,falta,168,3
+Revolving loans,State servant,50-59,presente,74,1
+Revolving loans,State servant,60+,falta,27,0
+Revolving loans,State servant,60+,presente,9,0
+Revolving loans,State servant,<30,falta,144,8
+Revolving loans,State servant,<30,presente,204,10
+Revolving loans,Working,30-39,falta,1642,135
+Revolving loans,Working,30-39,presente,2248,122
+Revolving loans,Working,40-49,falta,1930,114
+Revolving loans,Working,40-49,presente,1540,73
+Revolving loans,Working,50-59,falta,1234,59
+Revolving loans,Working,50-59,presente,593,13
+Revolving loans,Working,60+,falta,186,4
+Revolving loans,Working,60+,presente,67,2
+Revolving loans,Working,<30,falta,1467,157
+Revolving loans,Working,<30,presente,1925,143

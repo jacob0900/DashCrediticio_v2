@@ -1,0 +1,3 @@
+﻿modelo,auc_base,semillas_n,semillas_media,semillas_de,ruido_sigma_entradas_0.5,ruido_etiquetas_invertidas_0.1,n_10%,n_25%,n_50%,desbalance_/2,desbalance_/4,seg_ajuste,n_entreno,conjunto
+elar,0.778603,10,0.777388,0.001035,-0.024256,-0.010567,0.760938,0.764216,0.769702,-0.003272,-0.007585,336.29061,15000,taiwan_default
+random_forest,0.777567,10,0.777126,0.000275,-0.025044,-0.007409,0.762943,0.766187,0.769999,-0.001116,-0.008773,2.251996,15000,taiwan_default

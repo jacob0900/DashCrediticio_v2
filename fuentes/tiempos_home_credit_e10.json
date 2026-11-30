@@ -1,0 +1,108 @@
+{
+ "modo": "final",
+ "n_ajuste": 246008,
+ "n_eval": 61503,
+ "columnas_entrada": 528,
+ "columnas_tras_preprocesador": 756,
+ "vecindario": {
+  "vecindario_k": 500,
+  "vecindario_m": 4
+ },
+ "auc_xgboost": 0.7901509530240638,
+ "info_xgboost": {
+  "t_s": 1145.851361100009
+ },
+ "auc_elar": 0.7871010975444974,
+ "info_elar": {
+  "pesos_meta": {
+   "lineal": 0.3589965684262435,
+   "pares": 0.01862976168976607,
+   "profundo": 0.6223736698839903
+  },
+  "pares_cociente": 190,
+  "vecindario_columnas": [
+   766,
+   21,
+   784,
+   470
+  ],
+  "t_s": 4964.883999799989
+ },
+ "dif_elar_menos_xgboost": -0.003049855479566488,
+ "delong_z_elar": -3.322315117796919,
+ "delong_p_elar": 0.0008927381101084534,
+ "fecha": "2026-11-13 00:56",
+ "auc_naive_bayes": 0.6578640066228928,
+ "info_naive_bayes": {
+  "balanceo": "ninguno",
+  "optimizador": "genetica",
+  "params": {
+   "var_smoothing": 0.0999999999999999
+  },
+  "t_s": 3.091349899999841
+ },
+ "auc_arbol": 0.7253086918486358,
+ "info_arbol": {
+  "balanceo": "ninguno",
+  "optimizador": "genetica",
+  "params": {
+   "max_depth": 12,
+   "min_samples_leaf": 782,
+   "max_features": 1.0
+  },
+  "t_s": 148.12693220000074
+ },
+ "auc_knn": 0.7044837261018149,
+ "info_knn": {
+  "balanceo": "ninguno",
+  "optimizador": "rejilla",
+  "params": {
+   "n_vecinos": 300,
+   "ponderacion": "distance",
+   "n_componentes": 45
+  },
+  "t_s": 19.45308970000042
+ },
+ "auc_logistica": 0.7764842952277247,
+ "info_logistica": {
+  "balanceo": "class_weight",
+  "optimizador": "bayesiana",
+  "params": {
+   "C": 0.017844289102311058,
+   "penalizacion": "l1"
+  },
+  "t_s": 526.584515999999
+ },
+ "auc_random_forest": 0.7693969231790811,
+ "info_random_forest": {
+  "balanceo": "class_weight",
+  "optimizador": "aleatoria",
+  "params": {
+   "n_estimators": 249,
+   "max_depth": 16,
+   "min_samples_leaf": 72,
+   "max_features": 0.12372871768976328,
+   "max_samples": 0.48782232451032315
+  },
+  "t_s": 211.00336739999875
+ },
+ "auc_svm": 0.7753251037356298,
+ "info_svm": {
+  "balanceo": "class_weight",
+  "optimizador": "genetica",
+  "params": {
+   "C": 4.90891605955866,
+   "nucleo": "rbf_nystroem",
+   "gamma": 0.00010000000000000009
+  },
+  "t_s": 144.1387696999991
+ },
+ "auc_lightgbm": 0.7866987587276987,
+ "info_lightgbm": {
+  "t_s": 95.4303915000055
+ },
+ "auc_catboost": 0.789847407924665,
+ "info_catboost": {
+  "t_s": 512.043001799997
+ }
+}

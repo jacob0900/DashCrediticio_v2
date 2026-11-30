@@ -1,0 +1,26 @@
+# Dependencias del dashboard (capitulo 8). Render las instala con:
+#   pip install -r requirements_dashboard.txt
+# Python 3.12 (ver render.yaml).
+
+# --- interfaz
+dash==4.1.0
+dash-bootstrap-components==2.0.4
+plotly==5.24.1
+gunicorn==23.0.0
+
+# --- las mismas versiones con que se serializaron los artefactos
+#     (artifacts/metadata.json -> "_versiones"); cambiarlas puede romper joblib.load
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+xgboost==3.0.5
+joblib==1.5.2
+
+# --- para mostrar la memoria del proceso junto a cada prediccion (opcional)
+psutil
+
+# No hacen falta en Render:
+#   shap        las explicaciones usan el TreeSHAP nativo de XGBoost y formas cerradas (ver src/servicio.py)
+#   faiss-cpu   KNN no se sirve en vivo
+#   pyarrow     el dashboard lee CSV y JSON, no parquet

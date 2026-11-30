@@ -1,0 +1,2547 @@
+variable,contrato,ingreso,edad,ext1,nivel,n,n_mora
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,30-39,falta,Academic degree,2,0
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,30-39,falta,Higher education,2062,143
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,30-39,falta,Incomplete higher,267,27
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,30-39,falta,Lower secondary,77,16
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,30-39,falta,Secondary / secondary special,4259,554
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,30-39,presente,Academic degree,4,0
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,30-39,presente,Higher education,3793,186
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,30-39,presente,Incomplete higher,519,32
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,30-39,presente,Lower secondary,75,9
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,30-39,presente,Secondary / secondary special,5211,459
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,40-49,falta,Academic degree,6,0
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,40-49,falta,Higher education,1835,107
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,40-49,falta,Incomplete higher,187,14
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,40-49,falta,Lower secondary,43,5
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,40-49,falta,Secondary / secondary special,6088,500
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,40-49,presente,Academic degree,3,0
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,40-49,presente,Higher education,2373,123
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,40-49,presente,Incomplete higher,203,12
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,40-49,presente,Lower secondary,28,3
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,40-49,presente,Secondary / secondary special,4483,288
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,50-59,falta,Academic degree,3,0
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,50-59,falta,Higher education,1458,83
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,50-59,falta,Incomplete higher,86,7
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,50-59,falta,Lower secondary,41,3
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,50-59,falta,Secondary / secondary special,4335,278
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,50-59,presente,Academic degree,2,0
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,50-59,presente,Higher education,1105,58
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,50-59,presente,Incomplete higher,55,5
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,50-59,presente,Lower secondary,13,1
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,50-59,presente,Secondary / secondary special,1901,124
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,60+,falta,Higher education,245,9
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,60+,falta,Incomplete higher,15,0
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,60+,falta,Lower secondary,16,2
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,60+,falta,Secondary / secondary special,649,36
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,60+,presente,Academic degree,1,0
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,60+,presente,Higher education,140,7
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,60+,presente,Incomplete higher,2,0
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,60+,presente,Lower secondary,1,0
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,60+,presente,Secondary / secondary special,159,7
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,<30,falta,Academic degree,1,0
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,<30,falta,Higher education,1266,83
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,<30,falta,Incomplete higher,413,50
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,<30,falta,Lower secondary,28,4
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,<30,falta,Secondary / secondary special,2034,305
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,<30,presente,Higher education,2162,127
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,<30,presente,Incomplete higher,650,62
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,<30,presente,Lower secondary,37,5
+NAME_EDUCATION_TYPE,Cash loans,Commercial associate,<30,presente,Secondary / secondary special,2573,301
+NAME_EDUCATION_TYPE,Cash loans,Otros,30-39,falta,Secondary / secondary special,1,0
+NAME_EDUCATION_TYPE,Cash loans,Otros,30-39,presente,Higher education,2,0
+NAME_EDUCATION_TYPE,Cash loans,Otros,30-39,presente,Secondary / secondary special,3,1
+NAME_EDUCATION_TYPE,Cash loans,Otros,40-49,falta,Secondary / secondary special,5,1
+NAME_EDUCATION_TYPE,Cash loans,Otros,40-49,presente,Secondary / secondary special,1,0
+NAME_EDUCATION_TYPE,Cash loans,Otros,50-59,falta,Higher education,1,0
+NAME_EDUCATION_TYPE,Cash loans,Otros,50-59,falta,Secondary / secondary special,2,0
+NAME_EDUCATION_TYPE,Cash loans,Otros,50-59,presente,Higher education,1,0
+NAME_EDUCATION_TYPE,Cash loans,Otros,60+,falta,Secondary / secondary special,2,2
+NAME_EDUCATION_TYPE,Cash loans,Otros,60+,presente,Incomplete higher,1,0
+NAME_EDUCATION_TYPE,Cash loans,Otros,<30,falta,Incomplete higher,2,1
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,30-39,falta,Higher education,22,3
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,30-39,falta,Incomplete higher,4,0
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,30-39,falta,Lower secondary,10,2
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,30-39,falta,Secondary / secondary special,157,25
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,30-39,presente,Higher education,35,3
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,30-39,presente,Incomplete higher,2,0
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,30-39,presente,Lower secondary,4,0
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,30-39,presente,Secondary / secondary special,128,13
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,40-49,falta,Higher education,148,12
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,40-49,falta,Incomplete higher,19,1
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,40-49,falta,Lower secondary,20,2
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,40-49,falta,Secondary / secondary special,646,64
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,40-49,presente,Higher education,148,12
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,40-49,presente,Incomplete higher,11,0
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,40-49,presente,Lower secondary,7,3
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,40-49,presente,Secondary / secondary special,363,26
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,50-59,falta,Academic degree,6,0
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,50-59,falta,Higher education,1470,64
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,50-59,falta,Incomplete higher,119,3
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,50-59,falta,Lower secondary,289,20
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,50-59,falta,Secondary / secondary special,10967,633
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,50-59,presente,Academic degree,2,0
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,50-59,presente,Higher education,830,36
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,50-59,presente,Incomplete higher,41,3
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,50-59,presente,Lower secondary,48,3
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,50-59,presente,Secondary / secondary special,3655,200
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,60+,falta,Academic degree,11,0
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,60+,falta,Higher education,2349,96
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,60+,falta,Incomplete higher,140,10
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,60+,falta,Lower secondary,675,42
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,60+,falta,Secondary / secondary special,14821,771
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,60+,presente,Academic degree,1,0
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,60+,presente,Higher education,871,34
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,60+,presente,Incomplete higher,40,1
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,60+,presente,Lower secondary,94,6
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,60+,presente,Secondary / secondary special,3164,164
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,<30,falta,Higher education,4,1
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,<30,falta,Incomplete higher,3,0
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,<30,falta,Lower secondary,4,1
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,<30,falta,Secondary / secondary special,45,5
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,<30,presente,Higher education,5,0
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,<30,presente,Incomplete higher,2,0
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,<30,presente,Lower secondary,4,1
+NAME_EDUCATION_TYPE,Cash loans,Pensioner,<30,presente,Secondary / secondary special,33,6
+NAME_EDUCATION_TYPE,Cash loans,State servant,30-39,falta,Academic degree,3,0
+NAME_EDUCATION_TYPE,Cash loans,State servant,30-39,falta,Higher education,876,48
+NAME_EDUCATION_TYPE,Cash loans,State servant,30-39,falta,Incomplete higher,83,6
+NAME_EDUCATION_TYPE,Cash loans,State servant,30-39,falta,Lower secondary,18,1
+NAME_EDUCATION_TYPE,Cash loans,State servant,30-39,falta,Secondary / secondary special,1102,124
+NAME_EDUCATION_TYPE,Cash loans,State servant,30-39,presente,Academic degree,5,0
+NAME_EDUCATION_TYPE,Cash loans,State servant,30-39,presente,Higher education,1528,53
+NAME_EDUCATION_TYPE,Cash loans,State servant,30-39,presente,Incomplete higher,138,10
+NAME_EDUCATION_TYPE,Cash loans,State servant,30-39,presente,Lower secondary,12,1
+NAME_EDUCATION_TYPE,Cash loans,State servant,30-39,presente,Secondary / secondary special,1466,120
+NAME_EDUCATION_TYPE,Cash loans,State servant,40-49,falta,Academic degree,2,0
+NAME_EDUCATION_TYPE,Cash loans,State servant,40-49,falta,Higher education,817,22
+NAME_EDUCATION_TYPE,Cash loans,State servant,40-49,falta,Incomplete higher,37,3
+NAME_EDUCATION_TYPE,Cash loans,State servant,40-49,falta,Lower secondary,9,0
+NAME_EDUCATION_TYPE,Cash loans,State servant,40-49,falta,Secondary / secondary special,1694,130
+NAME_EDUCATION_TYPE,Cash loans,State servant,40-49,presente,Academic degree,4,0
+NAME_EDUCATION_TYPE,Cash loans,State servant,40-49,presente,Higher education,976,34
+NAME_EDUCATION_TYPE,Cash loans,State servant,40-49,presente,Incomplete higher,41,5
+NAME_EDUCATION_TYPE,Cash loans,State servant,40-49,presente,Lower secondary,7,1
+NAME_EDUCATION_TYPE,Cash loans,State servant,40-49,presente,Secondary / secondary special,1280,69
+NAME_EDUCATION_TYPE,Cash loans,State servant,50-59,falta,Higher education,530,24
+NAME_EDUCATION_TYPE,Cash loans,State servant,50-59,falta,Incomplete higher,21,0
+NAME_EDUCATION_TYPE,Cash loans,State servant,50-59,falta,Lower secondary,14,0
+NAME_EDUCATION_TYPE,Cash loans,State servant,50-59,falta,Secondary / secondary special,1361,61
+NAME_EDUCATION_TYPE,Cash loans,State servant,50-59,presente,Higher education,465,10
+NAME_EDUCATION_TYPE,Cash loans,State servant,50-59,presente,Incomplete higher,17,2
+NAME_EDUCATION_TYPE,Cash loans,State servant,50-59,presente,Lower secondary,3,0
+NAME_EDUCATION_TYPE,Cash loans,State servant,50-59,presente,Secondary / secondary special,646,26
+NAME_EDUCATION_TYPE,Cash loans,State servant,60+,falta,Higher education,155,4
+NAME_EDUCATION_TYPE,Cash loans,State servant,60+,falta,Incomplete higher,5,0
+NAME_EDUCATION_TYPE,Cash loans,State servant,60+,falta,Lower secondary,6,0
+NAME_EDUCATION_TYPE,Cash loans,State servant,60+,falta,Secondary / secondary special,276,10
+NAME_EDUCATION_TYPE,Cash loans,State servant,60+,presente,Higher education,70,5
+NAME_EDUCATION_TYPE,Cash loans,State servant,60+,presente,Secondary / secondary special,71,2
+NAME_EDUCATION_TYPE,Cash loans,State servant,<30,falta,Higher education,351,28
+NAME_EDUCATION_TYPE,Cash loans,State servant,<30,falta,Incomplete higher,83,6
+NAME_EDUCATION_TYPE,Cash loans,State servant,<30,falta,Lower secondary,3,2
+NAME_EDUCATION_TYPE,Cash loans,State servant,<30,falta,Secondary / secondary special,426,50
+NAME_EDUCATION_TYPE,Cash loans,State servant,<30,presente,Academic degree,1,0
+NAME_EDUCATION_TYPE,Cash loans,State servant,<30,presente,Higher education,639,32
+NAME_EDUCATION_TYPE,Cash loans,State servant,<30,presente,Incomplete higher,149,10
+NAME_EDUCATION_TYPE,Cash loans,State servant,<30,presente,Lower secondary,3,0
+NAME_EDUCATION_TYPE,Cash loans,State servant,<30,presente,Secondary / secondary special,609,71
+NAME_EDUCATION_TYPE,Cash loans,Working,30-39,falta,Academic degree,5,1
+NAME_EDUCATION_TYPE,Cash loans,Working,30-39,falta,Higher education,3071,236
+NAME_EDUCATION_TYPE,Cash loans,Working,30-39,falta,Incomplete higher,493,55
+NAME_EDUCATION_TYPE,Cash loans,Working,30-39,falta,Lower secondary,307,55
+NAME_EDUCATION_TYPE,Cash loans,Working,30-39,falta,Secondary / secondary special,12965,1805
+NAME_EDUCATION_TYPE,Cash loans,Working,30-39,presente,Academic degree,13,1
+NAME_EDUCATION_TYPE,Cash loans,Working,30-39,presente,Higher education,5560,356
+NAME_EDUCATION_TYPE,Cash loans,Working,30-39,presente,Incomplete higher,814,85
+NAME_EDUCATION_TYPE,Cash loans,Working,30-39,presente,Lower secondary,227,27
+NAME_EDUCATION_TYPE,Cash loans,Working,30-39,presente,Secondary / secondary special,14143,1497
+NAME_EDUCATION_TYPE,Cash loans,Working,40-49,falta,Academic degree,9,0
+NAME_EDUCATION_TYPE,Cash loans,Working,40-49,falta,Higher education,2775,183
+NAME_EDUCATION_TYPE,Cash loans,Working,40-49,falta,Incomplete higher,304,38
+NAME_EDUCATION_TYPE,Cash loans,Working,40-49,falta,Lower secondary,230,34
+NAME_EDUCATION_TYPE,Cash loans,Working,40-49,falta,Secondary / secondary special,16353,1652
+NAME_EDUCATION_TYPE,Cash loans,Working,40-49,presente,Academic degree,11,0
+NAME_EDUCATION_TYPE,Cash loans,Working,40-49,presente,Higher education,3221,174
+NAME_EDUCATION_TYPE,Cash loans,Working,40-49,presente,Incomplete higher,314,22
+NAME_EDUCATION_TYPE,Cash loans,Working,40-49,presente,Lower secondary,93,11
+NAME_EDUCATION_TYPE,Cash loans,Working,40-49,presente,Secondary / secondary special,10847,867
+NAME_EDUCATION_TYPE,Cash loans,Working,50-59,falta,Academic degree,2,0
+NAME_EDUCATION_TYPE,Cash loans,Working,50-59,falta,Higher education,1987,107
+NAME_EDUCATION_TYPE,Cash loans,Working,50-59,falta,Incomplete higher,154,9
+NAME_EDUCATION_TYPE,Cash loans,Working,50-59,falta,Lower secondary,152,19
+NAME_EDUCATION_TYPE,Cash loans,Working,50-59,falta,Secondary / secondary special,12004,994
+NAME_EDUCATION_TYPE,Cash loans,Working,50-59,presente,Academic degree,5,0
+NAME_EDUCATION_TYPE,Cash loans,Working,50-59,presente,Higher education,1412,69
+NAME_EDUCATION_TYPE,Cash loans,Working,50-59,presente,Incomplete higher,103,5
+NAME_EDUCATION_TYPE,Cash loans,Working,50-59,presente,Lower secondary,42,5
+NAME_EDUCATION_TYPE,Cash loans,Working,50-59,presente,Secondary / secondary special,4778,296
+NAME_EDUCATION_TYPE,Cash loans,Working,60+,falta,Academic degree,2,0
+NAME_EDUCATION_TYPE,Cash loans,Working,60+,falta,Higher education,372,12
+NAME_EDUCATION_TYPE,Cash loans,Working,60+,falta,Incomplete higher,24,1
+NAME_EDUCATION_TYPE,Cash loans,Working,60+,falta,Lower secondary,44,5
+NAME_EDUCATION_TYPE,Cash loans,Working,60+,falta,Secondary / secondary special,1480,78
+NAME_EDUCATION_TYPE,Cash loans,Working,60+,presente,Higher education,184,6
+NAME_EDUCATION_TYPE,Cash loans,Working,60+,presente,Incomplete higher,6,0
+NAME_EDUCATION_TYPE,Cash loans,Working,60+,presente,Lower secondary,1,1
+NAME_EDUCATION_TYPE,Cash loans,Working,60+,presente,Secondary / secondary special,377,20
+NAME_EDUCATION_TYPE,Cash loans,Working,<30,falta,Academic degree,1,0
+NAME_EDUCATION_TYPE,Cash loans,Working,<30,falta,Higher education,1853,169
+NAME_EDUCATION_TYPE,Cash loans,Working,<30,falta,Incomplete higher,669,79
+NAME_EDUCATION_TYPE,Cash loans,Working,<30,falta,Lower secondary,100,18
+NAME_EDUCATION_TYPE,Cash loans,Working,<30,falta,Secondary / secondary special,5711,1015
+NAME_EDUCATION_TYPE,Cash loans,Working,<30,presente,Academic degree,3,0
+NAME_EDUCATION_TYPE,Cash loans,Working,<30,presente,Higher education,3049,219
+NAME_EDUCATION_TYPE,Cash loans,Working,<30,presente,Incomplete higher,1055,95
+NAME_EDUCATION_TYPE,Cash loans,Working,<30,presente,Lower secondary,79,12
+NAME_EDUCATION_TYPE,Cash loans,Working,<30,presente,Secondary / secondary special,6807,963
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Higher education,382,12
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Incomplete higher,36,5
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Lower secondary,2,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Secondary / secondary special,444,37
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Academic degree,2,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Higher education,549,9
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Incomplete higher,39,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Lower secondary,6,1
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Secondary / secondary special,523,27
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Academic degree,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Higher education,317,9
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Incomplete higher,25,1
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Lower secondary,2,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Secondary / secondary special,509,27
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Academic degree,2,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Higher education,364,10
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Incomplete higher,30,3
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Lower secondary,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Secondary / secondary special,397,15
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Academic degree,3,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Higher education,204,2
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Incomplete higher,6,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Lower secondary,2,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Secondary / secondary special,378,16
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Higher education,162,3
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Incomplete higher,2,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Secondary / secondary special,165,7
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,60+,falta,Higher education,38,1
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,60+,falta,Lower secondary,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,60+,falta,Secondary / secondary special,61,4
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,60+,presente,Higher education,28,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,60+,presente,Incomplete higher,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,60+,presente,Secondary / secondary special,17,1
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,<30,falta,Academic degree,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,<30,falta,Higher education,282,18
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,<30,falta,Incomplete higher,83,6
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,<30,falta,Lower secondary,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,<30,falta,Secondary / secondary special,334,36
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,<30,presente,Academic degree,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,<30,presente,Higher education,392,15
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,<30,presente,Incomplete higher,127,6
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,<30,presente,Lower secondary,5,1
+NAME_EDUCATION_TYPE,Revolving loans,Commercial associate,<30,presente,Secondary / secondary special,439,41
+NAME_EDUCATION_TYPE,Revolving loans,Otros,30-39,falta,Higher education,2,0
+NAME_EDUCATION_TYPE,Revolving loans,Otros,40-49,presente,Higher education,4,0
+NAME_EDUCATION_TYPE,Revolving loans,Otros,40-49,presente,Secondary / secondary special,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Otros,50-59,falta,Higher education,4,0
+NAME_EDUCATION_TYPE,Revolving loans,Otros,50-59,presente,Higher education,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Otros,50-59,presente,Secondary / secondary special,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Otros,60+,presente,Higher education,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Otros,<30,falta,Higher education,3,0
+NAME_EDUCATION_TYPE,Revolving loans,Otros,<30,presente,Higher education,2,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,30-39,falta,Higher education,4,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,30-39,falta,Secondary / secondary special,15,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,30-39,presente,Higher education,6,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,30-39,presente,Incomplete higher,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,30-39,presente,Secondary / secondary special,5,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,40-49,falta,Higher education,24,1
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,40-49,falta,Incomplete higher,2,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,40-49,falta,Secondary / secondary special,37,3
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,40-49,presente,Higher education,25,2
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,40-49,presente,Incomplete higher,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,40-49,presente,Lower secondary,2,1
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,40-49,presente,Secondary / secondary special,23,1
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,50-59,falta,Higher education,192,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,50-59,falta,Incomplete higher,9,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,50-59,falta,Lower secondary,15,1
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,50-59,falta,Secondary / secondary special,755,39
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,50-59,presente,Higher education,126,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,50-59,presente,Incomplete higher,3,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,50-59,presente,Lower secondary,2,1
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,50-59,presente,Secondary / secondary special,252,11
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,60+,falta,Higher education,165,3
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,60+,falta,Incomplete higher,13,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,60+,falta,Lower secondary,24,1
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,60+,falta,Secondary / secondary special,696,22
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,60+,presente,Higher education,86,3
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,60+,presente,Incomplete higher,3,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,60+,presente,Lower secondary,4,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,60+,presente,Secondary / secondary special,213,7
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,<30,falta,Secondary / secondary special,4,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,<30,presente,Higher education,3,0
+NAME_EDUCATION_TYPE,Revolving loans,Pensioner,<30,presente,Secondary / secondary special,7,3
+NAME_EDUCATION_TYPE,Revolving loans,State servant,30-39,falta,Higher education,106,6
+NAME_EDUCATION_TYPE,Revolving loans,State servant,30-39,falta,Incomplete higher,7,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,30-39,falta,Lower secondary,2,1
+NAME_EDUCATION_TYPE,Revolving loans,State servant,30-39,falta,Secondary / secondary special,87,4
+NAME_EDUCATION_TYPE,Revolving loans,State servant,30-39,presente,Academic degree,1,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,30-39,presente,Higher education,161,2
+NAME_EDUCATION_TYPE,Revolving loans,State servant,30-39,presente,Incomplete higher,9,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,30-39,presente,Lower secondary,1,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,30-39,presente,Secondary / secondary special,98,4
+NAME_EDUCATION_TYPE,Revolving loans,State servant,40-49,falta,Higher education,97,2
+NAME_EDUCATION_TYPE,Revolving loans,State servant,40-49,falta,Incomplete higher,4,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,40-49,falta,Lower secondary,1,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,40-49,falta,Secondary / secondary special,120,9
+NAME_EDUCATION_TYPE,Revolving loans,State servant,40-49,presente,Higher education,104,1
+NAME_EDUCATION_TYPE,Revolving loans,State servant,40-49,presente,Incomplete higher,2,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,40-49,presente,Secondary / secondary special,90,3
+NAME_EDUCATION_TYPE,Revolving loans,State servant,50-59,falta,Higher education,68,1
+NAME_EDUCATION_TYPE,Revolving loans,State servant,50-59,falta,Incomplete higher,3,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,50-59,falta,Lower secondary,1,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,50-59,falta,Secondary / secondary special,96,2
+NAME_EDUCATION_TYPE,Revolving loans,State servant,50-59,presente,Higher education,29,1
+NAME_EDUCATION_TYPE,Revolving loans,State servant,50-59,presente,Incomplete higher,1,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,50-59,presente,Secondary / secondary special,44,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,60+,falta,Higher education,8,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,60+,falta,Lower secondary,1,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,60+,falta,Secondary / secondary special,18,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,60+,presente,Higher education,7,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,60+,presente,Secondary / secondary special,2,0
+NAME_EDUCATION_TYPE,Revolving loans,State servant,<30,falta,Higher education,69,3
+NAME_EDUCATION_TYPE,Revolving loans,State servant,<30,falta,Incomplete higher,12,1
+NAME_EDUCATION_TYPE,Revolving loans,State servant,<30,falta,Secondary / secondary special,63,4
+NAME_EDUCATION_TYPE,Revolving loans,State servant,<30,presente,Higher education,105,4
+NAME_EDUCATION_TYPE,Revolving loans,State servant,<30,presente,Incomplete higher,18,1
+NAME_EDUCATION_TYPE,Revolving loans,State servant,<30,presente,Secondary / secondary special,81,5
+NAME_EDUCATION_TYPE,Revolving loans,Working,30-39,falta,Academic degree,2,0
+NAME_EDUCATION_TYPE,Revolving loans,Working,30-39,falta,Higher education,405,24
+NAME_EDUCATION_TYPE,Revolving loans,Working,30-39,falta,Incomplete higher,36,1
+NAME_EDUCATION_TYPE,Revolving loans,Working,30-39,falta,Lower secondary,19,2
+NAME_EDUCATION_TYPE,Revolving loans,Working,30-39,falta,Secondary / secondary special,1180,108
+NAME_EDUCATION_TYPE,Revolving loans,Working,30-39,presente,Higher education,790,23
+NAME_EDUCATION_TYPE,Revolving loans,Working,30-39,presente,Incomplete higher,82,4
+NAME_EDUCATION_TYPE,Revolving loans,Working,30-39,presente,Lower secondary,15,0
+NAME_EDUCATION_TYPE,Revolving loans,Working,30-39,presente,Secondary / secondary special,1361,95
+NAME_EDUCATION_TYPE,Revolving loans,Working,40-49,falta,Academic degree,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Working,40-49,falta,Higher education,389,16
+NAME_EDUCATION_TYPE,Revolving loans,Working,40-49,falta,Incomplete higher,33,0
+NAME_EDUCATION_TYPE,Revolving loans,Working,40-49,falta,Lower secondary,13,1
+NAME_EDUCATION_TYPE,Revolving loans,Working,40-49,falta,Secondary / secondary special,1494,97
+NAME_EDUCATION_TYPE,Revolving loans,Working,40-49,presente,Academic degree,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Working,40-49,presente,Higher education,466,14
+NAME_EDUCATION_TYPE,Revolving loans,Working,40-49,presente,Incomplete higher,27,2
+NAME_EDUCATION_TYPE,Revolving loans,Working,40-49,presente,Lower secondary,9,1
+NAME_EDUCATION_TYPE,Revolving loans,Working,40-49,presente,Secondary / secondary special,1037,56
+NAME_EDUCATION_TYPE,Revolving loans,Working,50-59,falta,Higher education,234,6
+NAME_EDUCATION_TYPE,Revolving loans,Working,50-59,falta,Incomplete higher,17,2
+NAME_EDUCATION_TYPE,Revolving loans,Working,50-59,falta,Lower secondary,5,0
+NAME_EDUCATION_TYPE,Revolving loans,Working,50-59,falta,Secondary / secondary special,978,51
+NAME_EDUCATION_TYPE,Revolving loans,Working,50-59,presente,Higher education,189,5
+NAME_EDUCATION_TYPE,Revolving loans,Working,50-59,presente,Incomplete higher,11,0
+NAME_EDUCATION_TYPE,Revolving loans,Working,50-59,presente,Lower secondary,3,1
+NAME_EDUCATION_TYPE,Revolving loans,Working,50-59,presente,Secondary / secondary special,390,7
+NAME_EDUCATION_TYPE,Revolving loans,Working,60+,falta,Higher education,47,0
+NAME_EDUCATION_TYPE,Revolving loans,Working,60+,falta,Incomplete higher,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Working,60+,falta,Lower secondary,3,0
+NAME_EDUCATION_TYPE,Revolving loans,Working,60+,falta,Secondary / secondary special,135,4
+NAME_EDUCATION_TYPE,Revolving loans,Working,60+,presente,Higher education,24,1
+NAME_EDUCATION_TYPE,Revolving loans,Working,60+,presente,Incomplete higher,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Working,60+,presente,Secondary / secondary special,42,1
+NAME_EDUCATION_TYPE,Revolving loans,Working,<30,falta,Higher education,351,32
+NAME_EDUCATION_TYPE,Revolving loans,Working,<30,falta,Incomplete higher,134,10
+NAME_EDUCATION_TYPE,Revolving loans,Working,<30,falta,Lower secondary,10,1
+NAME_EDUCATION_TYPE,Revolving loans,Working,<30,falta,Secondary / secondary special,972,114
+NAME_EDUCATION_TYPE,Revolving loans,Working,<30,presente,Academic degree,1,0
+NAME_EDUCATION_TYPE,Revolving loans,Working,<30,presente,Higher education,571,19
+NAME_EDUCATION_TYPE,Revolving loans,Working,<30,presente,Incomplete higher,219,14
+NAME_EDUCATION_TYPE,Revolving loans,Working,<30,presente,Lower secondary,11,2
+NAME_EDUCATION_TYPE,Revolving loans,Working,<30,presente,Secondary / secondary special,1123,108
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,30-39,falta,Co-op apartment,26,3
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,30-39,falta,House / apartment,5749,622
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,30-39,falta,Municipal apartment,258,30
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,30-39,falta,Office apartment,50,5
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,30-39,falta,Rented apartment,156,23
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,30-39,falta,With parents,428,57
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,30-39,presente,Co-op apartment,35,4
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,30-39,presente,House / apartment,8316,566
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,30-39,presente,Municipal apartment,325,32
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,30-39,presente,Office apartment,76,5
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,30-39,presente,Rented apartment,210,22
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,30-39,presente,With parents,640,57
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,40-49,falta,Co-op apartment,26,3
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,40-49,falta,House / apartment,7441,564
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,40-49,falta,Municipal apartment,318,26
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,40-49,falta,Office apartment,64,4
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,40-49,falta,Rented apartment,93,7
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,40-49,falta,With parents,217,22
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,40-49,presente,Co-op apartment,23,2
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,40-49,presente,House / apartment,6490,373
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,40-49,presente,Municipal apartment,287,26
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,40-49,presente,Office apartment,55,7
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,40-49,presente,Rented apartment,79,7
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,40-49,presente,With parents,156,11
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,50-59,falta,Co-op apartment,10,0
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,50-59,falta,House / apartment,5499,338
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,50-59,falta,Municipal apartment,285,20
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,50-59,falta,Office apartment,32,1
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,50-59,falta,Rented apartment,48,8
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,50-59,falta,With parents,49,4
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,50-59,presente,Co-op apartment,6,0
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,50-59,presente,House / apartment,2885,176
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,50-59,presente,Municipal apartment,130,5
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,50-59,presente,Office apartment,15,1
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,50-59,presente,Rented apartment,28,4
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,50-59,presente,With parents,12,2
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,60+,falta,Co-op apartment,2,0
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,60+,falta,House / apartment,862,42
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,60+,falta,Municipal apartment,51,4
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,60+,falta,Office apartment,3,0
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,60+,falta,Rented apartment,3,0
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,60+,falta,With parents,4,1
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,60+,presente,House / apartment,276,13
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,60+,presente,Municipal apartment,22,1
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,60+,presente,Rented apartment,3,0
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,60+,presente,With parents,2,0
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,<30,falta,Co-op apartment,27,3
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,<30,falta,House / apartment,2902,335
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,<30,falta,Municipal apartment,100,11
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,<30,falta,Office apartment,28,3
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,<30,falta,Rented apartment,128,20
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,<30,falta,With parents,557,70
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,<30,presente,Co-op apartment,32,6
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,<30,presente,House / apartment,4191,360
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,<30,presente,Municipal apartment,142,13
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,<30,presente,Office apartment,43,5
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,<30,presente,Rented apartment,198,29
+NAME_HOUSING_TYPE,Cash loans,Commercial associate,<30,presente,With parents,816,82
+NAME_HOUSING_TYPE,Cash loans,Otros,30-39,falta,House / apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,Otros,30-39,presente,House / apartment,4,1
+NAME_HOUSING_TYPE,Cash loans,Otros,30-39,presente,Rented apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,Otros,40-49,falta,House / apartment,3,0
+NAME_HOUSING_TYPE,Cash loans,Otros,40-49,falta,Municipal apartment,1,1
+NAME_HOUSING_TYPE,Cash loans,Otros,40-49,falta,Office apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,Otros,40-49,presente,With parents,1,0
+NAME_HOUSING_TYPE,Cash loans,Otros,50-59,falta,House / apartment,3,0
+NAME_HOUSING_TYPE,Cash loans,Otros,50-59,presente,House / apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,Otros,60+,falta,House / apartment,2,2
+NAME_HOUSING_TYPE,Cash loans,Otros,60+,presente,House / apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,Otros,<30,falta,Office apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,Otros,<30,falta,With parents,1,1
+NAME_HOUSING_TYPE,Cash loans,Pensioner,30-39,falta,Co-op apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,30-39,falta,House / apartment,166,26
+NAME_HOUSING_TYPE,Cash loans,Pensioner,30-39,falta,Municipal apartment,9,1
+NAME_HOUSING_TYPE,Cash loans,Pensioner,30-39,falta,Rented apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,30-39,falta,With parents,16,3
+NAME_HOUSING_TYPE,Cash loans,Pensioner,30-39,presente,Co-op apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,30-39,presente,House / apartment,148,16
+NAME_HOUSING_TYPE,Cash loans,Pensioner,30-39,presente,Municipal apartment,8,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,30-39,presente,Rented apartment,3,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,30-39,presente,With parents,9,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,40-49,falta,Co-op apartment,2,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,40-49,falta,House / apartment,780,75
+NAME_HOUSING_TYPE,Cash loans,Pensioner,40-49,falta,Municipal apartment,35,4
+NAME_HOUSING_TYPE,Cash loans,Pensioner,40-49,falta,Office apartment,3,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,40-49,falta,Rented apartment,8,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,40-49,falta,With parents,5,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,40-49,presente,Co-op apartment,3,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,40-49,presente,House / apartment,478,38
+NAME_HOUSING_TYPE,Cash loans,Pensioner,40-49,presente,Municipal apartment,28,2
+NAME_HOUSING_TYPE,Cash loans,Pensioner,40-49,presente,Office apartment,6,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,40-49,presente,Rented apartment,10,1
+NAME_HOUSING_TYPE,Cash loans,Pensioner,40-49,presente,With parents,4,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,50-59,falta,Co-op apartment,27,3
+NAME_HOUSING_TYPE,Cash loans,Pensioner,50-59,falta,House / apartment,12120,672
+NAME_HOUSING_TYPE,Cash loans,Pensioner,50-59,falta,Municipal apartment,550,36
+NAME_HOUSING_TYPE,Cash loans,Pensioner,50-59,falta,Office apartment,72,4
+NAME_HOUSING_TYPE,Cash loans,Pensioner,50-59,falta,Rented apartment,38,3
+NAME_HOUSING_TYPE,Cash loans,Pensioner,50-59,falta,With parents,44,2
+NAME_HOUSING_TYPE,Cash loans,Pensioner,50-59,presente,Co-op apartment,14,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,50-59,presente,House / apartment,4322,227
+NAME_HOUSING_TYPE,Cash loans,Pensioner,50-59,presente,Municipal apartment,181,12
+NAME_HOUSING_TYPE,Cash loans,Pensioner,50-59,presente,Office apartment,24,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,50-59,presente,Rented apartment,20,2
+NAME_HOUSING_TYPE,Cash loans,Pensioner,50-59,presente,With parents,15,1
+NAME_HOUSING_TYPE,Cash loans,Pensioner,60+,falta,Co-op apartment,39,1
+NAME_HOUSING_TYPE,Cash loans,Pensioner,60+,falta,House / apartment,17152,873
+NAME_HOUSING_TYPE,Cash loans,Pensioner,60+,falta,Municipal apartment,620,34
+NAME_HOUSING_TYPE,Cash loans,Pensioner,60+,falta,Office apartment,94,6
+NAME_HOUSING_TYPE,Cash loans,Pensioner,60+,falta,Rented apartment,55,5
+NAME_HOUSING_TYPE,Cash loans,Pensioner,60+,falta,With parents,36,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,60+,presente,Co-op apartment,7,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,60+,presente,House / apartment,3992,194
+NAME_HOUSING_TYPE,Cash loans,Pensioner,60+,presente,Municipal apartment,130,8
+NAME_HOUSING_TYPE,Cash loans,Pensioner,60+,presente,Office apartment,23,2
+NAME_HOUSING_TYPE,Cash loans,Pensioner,60+,presente,Rented apartment,8,1
+NAME_HOUSING_TYPE,Cash loans,Pensioner,60+,presente,With parents,10,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,<30,falta,House / apartment,45,7
+NAME_HOUSING_TYPE,Cash loans,Pensioner,<30,falta,Municipal apartment,2,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,<30,falta,Rented apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,<30,falta,With parents,8,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,<30,presente,House / apartment,36,5
+NAME_HOUSING_TYPE,Cash loans,Pensioner,<30,presente,Municipal apartment,1,1
+NAME_HOUSING_TYPE,Cash loans,Pensioner,<30,presente,Office apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,<30,presente,Rented apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,Pensioner,<30,presente,With parents,5,1
+NAME_HOUSING_TYPE,Cash loans,State servant,30-39,falta,Co-op apartment,9,0
+NAME_HOUSING_TYPE,Cash loans,State servant,30-39,falta,House / apartment,1754,149
+NAME_HOUSING_TYPE,Cash loans,State servant,30-39,falta,Municipal apartment,88,7
+NAME_HOUSING_TYPE,Cash loans,State servant,30-39,falta,Office apartment,65,2
+NAME_HOUSING_TYPE,Cash loans,State servant,30-39,falta,Rented apartment,29,1
+NAME_HOUSING_TYPE,Cash loans,State servant,30-39,falta,With parents,137,20
+NAME_HOUSING_TYPE,Cash loans,State servant,30-39,presente,Co-op apartment,15,0
+NAME_HOUSING_TYPE,Cash loans,State servant,30-39,presente,House / apartment,2667,154
+NAME_HOUSING_TYPE,Cash loans,State servant,30-39,presente,Municipal apartment,122,5
+NAME_HOUSING_TYPE,Cash loans,State servant,30-39,presente,Office apartment,119,5
+NAME_HOUSING_TYPE,Cash loans,State servant,30-39,presente,Rented apartment,47,5
+NAME_HOUSING_TYPE,Cash loans,State servant,30-39,presente,With parents,179,15
+NAME_HOUSING_TYPE,Cash loans,State servant,40-49,falta,Co-op apartment,9,0
+NAME_HOUSING_TYPE,Cash loans,State servant,40-49,falta,House / apartment,2301,135
+NAME_HOUSING_TYPE,Cash loans,State servant,40-49,falta,Municipal apartment,133,12
+NAME_HOUSING_TYPE,Cash loans,State servant,40-49,falta,Office apartment,35,1
+NAME_HOUSING_TYPE,Cash loans,State servant,40-49,falta,Rented apartment,30,3
+NAME_HOUSING_TYPE,Cash loans,State servant,40-49,falta,With parents,51,4
+NAME_HOUSING_TYPE,Cash loans,State servant,40-49,presente,Co-op apartment,2,0
+NAME_HOUSING_TYPE,Cash loans,State servant,40-49,presente,House / apartment,2064,99
+NAME_HOUSING_TYPE,Cash loans,State servant,40-49,presente,Municipal apartment,120,4
+NAME_HOUSING_TYPE,Cash loans,State servant,40-49,presente,Office apartment,58,1
+NAME_HOUSING_TYPE,Cash loans,State servant,40-49,presente,Rented apartment,22,2
+NAME_HOUSING_TYPE,Cash loans,State servant,40-49,presente,With parents,42,3
+NAME_HOUSING_TYPE,Cash loans,State servant,50-59,falta,Co-op apartment,5,0
+NAME_HOUSING_TYPE,Cash loans,State servant,50-59,falta,House / apartment,1755,79
+NAME_HOUSING_TYPE,Cash loans,State servant,50-59,falta,Municipal apartment,129,5
+NAME_HOUSING_TYPE,Cash loans,State servant,50-59,falta,Office apartment,14,0
+NAME_HOUSING_TYPE,Cash loans,State servant,50-59,falta,Rented apartment,9,0
+NAME_HOUSING_TYPE,Cash loans,State servant,50-59,falta,With parents,14,1
+NAME_HOUSING_TYPE,Cash loans,State servant,50-59,presente,Co-op apartment,3,0
+NAME_HOUSING_TYPE,Cash loans,State servant,50-59,presente,House / apartment,1042,35
+NAME_HOUSING_TYPE,Cash loans,State servant,50-59,presente,Municipal apartment,60,1
+NAME_HOUSING_TYPE,Cash loans,State servant,50-59,presente,Office apartment,18,2
+NAME_HOUSING_TYPE,Cash loans,State servant,50-59,presente,Rented apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,State servant,50-59,presente,With parents,7,0
+NAME_HOUSING_TYPE,Cash loans,State servant,60+,falta,Co-op apartment,1,1
+NAME_HOUSING_TYPE,Cash loans,State servant,60+,falta,House / apartment,410,13
+NAME_HOUSING_TYPE,Cash loans,State servant,60+,falta,Municipal apartment,21,0
+NAME_HOUSING_TYPE,Cash loans,State servant,60+,falta,Office apartment,4,0
+NAME_HOUSING_TYPE,Cash loans,State servant,60+,falta,Rented apartment,3,0
+NAME_HOUSING_TYPE,Cash loans,State servant,60+,falta,With parents,3,0
+NAME_HOUSING_TYPE,Cash loans,State servant,60+,presente,Co-op apartment,1,0
+NAME_HOUSING_TYPE,Cash loans,State servant,60+,presente,House / apartment,131,7
+NAME_HOUSING_TYPE,Cash loans,State servant,60+,presente,Municipal apartment,6,0
+NAME_HOUSING_TYPE,Cash loans,State servant,60+,presente,Office apartment,3,0
+NAME_HOUSING_TYPE,Cash loans,State servant,<30,falta,Co-op apartment,4,0
+NAME_HOUSING_TYPE,Cash loans,State servant,<30,falta,House / apartment,629,62
+NAME_HOUSING_TYPE,Cash loans,State servant,<30,falta,Municipal apartment,39,9
+NAME_HOUSING_TYPE,Cash loans,State servant,<30,falta,Office apartment,33,0
+NAME_HOUSING_TYPE,Cash loans,State servant,<30,falta,Rented apartment,25,1
+NAME_HOUSING_TYPE,Cash loans,State servant,<30,falta,With parents,133,14
+NAME_HOUSING_TYPE,Cash loans,State servant,<30,presente,Co-op apartment,10,0
+NAME_HOUSING_TYPE,Cash loans,State servant,<30,presente,House / apartment,1042,83
+NAME_HOUSING_TYPE,Cash loans,State servant,<30,presente,Municipal apartment,43,8
+NAME_HOUSING_TYPE,Cash loans,State servant,<30,presente,Office apartment,55,5
+NAME_HOUSING_TYPE,Cash loans,State servant,<30,presente,Rented apartment,38,2
+NAME_HOUSING_TYPE,Cash loans,State servant,<30,presente,With parents,213,15
+NAME_HOUSING_TYPE,Cash loans,Working,30-39,falta,Co-op apartment,64,5
+NAME_HOUSING_TYPE,Cash loans,Working,30-39,falta,House / apartment,14656,1847
+NAME_HOUSING_TYPE,Cash loans,Working,30-39,falta,Municipal apartment,551,69
+NAME_HOUSING_TYPE,Cash loans,Working,30-39,falta,Office apartment,136,8
+NAME_HOUSING_TYPE,Cash loans,Working,30-39,falta,Rented apartment,365,60
+NAME_HOUSING_TYPE,Cash loans,Working,30-39,falta,With parents,1069,163
+NAME_HOUSING_TYPE,Cash loans,Working,30-39,presente,Co-op apartment,93,8
+NAME_HOUSING_TYPE,Cash loans,Working,30-39,presente,House / apartment,17913,1631
+NAME_HOUSING_TYPE,Cash loans,Working,30-39,presente,Municipal apartment,635,79
+NAME_HOUSING_TYPE,Cash loans,Working,30-39,presente,Office apartment,198,22
+NAME_HOUSING_TYPE,Cash loans,Working,30-39,presente,Rented apartment,474,60
+NAME_HOUSING_TYPE,Cash loans,Working,30-39,presente,With parents,1444,166
+NAME_HOUSING_TYPE,Cash loans,Working,40-49,falta,Co-op apartment,50,3
+NAME_HOUSING_TYPE,Cash loans,Working,40-49,falta,House / apartment,18029,1715
+NAME_HOUSING_TYPE,Cash loans,Working,40-49,falta,Municipal apartment,802,73
+NAME_HOUSING_TYPE,Cash loans,Working,40-49,falta,Office apartment,141,14
+NAME_HOUSING_TYPE,Cash loans,Working,40-49,falta,Rented apartment,241,39
+NAME_HOUSING_TYPE,Cash loans,Working,40-49,falta,With parents,408,63
+NAME_HOUSING_TYPE,Cash loans,Working,40-49,presente,Co-op apartment,49,3
+NAME_HOUSING_TYPE,Cash loans,Working,40-49,presente,House / apartment,13352,978
+NAME_HOUSING_TYPE,Cash loans,Working,40-49,presente,Municipal apartment,520,41
+NAME_HOUSING_TYPE,Cash loans,Working,40-49,presente,Office apartment,105,1
+NAME_HOUSING_TYPE,Cash loans,Working,40-49,presente,Rented apartment,167,18
+NAME_HOUSING_TYPE,Cash loans,Working,40-49,presente,With parents,293,33
+NAME_HOUSING_TYPE,Cash loans,Working,50-59,falta,Co-op apartment,31,3
+NAME_HOUSING_TYPE,Cash loans,Working,50-59,falta,House / apartment,13332,1048
+NAME_HOUSING_TYPE,Cash loans,Working,50-59,falta,Municipal apartment,604,49
+NAME_HOUSING_TYPE,Cash loans,Working,50-59,falta,Office apartment,110,7
+NAME_HOUSING_TYPE,Cash loans,Working,50-59,falta,Rented apartment,93,9
+NAME_HOUSING_TYPE,Cash loans,Working,50-59,falta,With parents,129,13
+NAME_HOUSING_TYPE,Cash loans,Working,50-59,presente,Co-op apartment,17,1
+NAME_HOUSING_TYPE,Cash loans,Working,50-59,presente,House / apartment,5948,336
+NAME_HOUSING_TYPE,Cash loans,Working,50-59,presente,Municipal apartment,240,26
+NAME_HOUSING_TYPE,Cash loans,Working,50-59,presente,Office apartment,41,1
+NAME_HOUSING_TYPE,Cash loans,Working,50-59,presente,Rented apartment,48,5
+NAME_HOUSING_TYPE,Cash loans,Working,50-59,presente,With parents,46,6
+NAME_HOUSING_TYPE,Cash loans,Working,60+,falta,Co-op apartment,2,0
+NAME_HOUSING_TYPE,Cash loans,Working,60+,falta,House / apartment,1802,90
+NAME_HOUSING_TYPE,Cash loans,Working,60+,falta,Municipal apartment,88,6
+NAME_HOUSING_TYPE,Cash loans,Working,60+,falta,Office apartment,9,0
+NAME_HOUSING_TYPE,Cash loans,Working,60+,falta,Rented apartment,14,0
+NAME_HOUSING_TYPE,Cash loans,Working,60+,falta,With parents,7,0
+NAME_HOUSING_TYPE,Cash loans,Working,60+,presente,Co-op apartment,3,0
+NAME_HOUSING_TYPE,Cash loans,Working,60+,presente,House / apartment,544,25
+NAME_HOUSING_TYPE,Cash loans,Working,60+,presente,Municipal apartment,14,0
+NAME_HOUSING_TYPE,Cash loans,Working,60+,presente,Office apartment,2,0
+NAME_HOUSING_TYPE,Cash loans,Working,60+,presente,Rented apartment,4,1
+NAME_HOUSING_TYPE,Cash loans,Working,60+,presente,With parents,1,1
+NAME_HOUSING_TYPE,Cash loans,Working,<30,falta,Co-op apartment,60,10
+NAME_HOUSING_TYPE,Cash loans,Working,<30,falta,House / apartment,6397,975
+NAME_HOUSING_TYPE,Cash loans,Working,<30,falta,Municipal apartment,195,28
+NAME_HOUSING_TYPE,Cash loans,Working,<30,falta,Office apartment,47,4
+NAME_HOUSING_TYPE,Cash loans,Working,<30,falta,Rented apartment,305,47
+NAME_HOUSING_TYPE,Cash loans,Working,<30,falta,With parents,1330,217
+NAME_HOUSING_TYPE,Cash loans,Working,<30,presente,Co-op apartment,64,14
+NAME_HOUSING_TYPE,Cash loans,Working,<30,presente,House / apartment,8347,960
+NAME_HOUSING_TYPE,Cash loans,Working,<30,presente,Municipal apartment,269,37
+NAME_HOUSING_TYPE,Cash loans,Working,<30,presente,Office apartment,91,10
+NAME_HOUSING_TYPE,Cash loans,Working,<30,presente,Rented apartment,416,48
+NAME_HOUSING_TYPE,Cash loans,Working,<30,presente,With parents,1806,220
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,30-39,falta,Co-op apartment,4,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,30-39,falta,House / apartment,773,45
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,30-39,falta,Municipal apartment,25,2
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,30-39,falta,Office apartment,4,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,30-39,falta,Rented apartment,16,2
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,30-39,falta,With parents,42,4
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,30-39,presente,Co-op apartment,10,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,30-39,presente,House / apartment,980,31
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,30-39,presente,Municipal apartment,36,2
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,30-39,presente,Office apartment,5,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,30-39,presente,Rented apartment,27,2
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,30-39,presente,With parents,61,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,40-49,falta,Co-op apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,40-49,falta,House / apartment,795,33
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,40-49,falta,Municipal apartment,33,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,40-49,falta,Office apartment,5,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,40-49,falta,Rented apartment,10,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,40-49,falta,With parents,10,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,40-49,presente,Co-op apartment,4,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,40-49,presente,House / apartment,731,26
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,40-49,presente,Municipal apartment,31,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,40-49,presente,Office apartment,3,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,40-49,presente,Rented apartment,10,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,40-49,presente,With parents,15,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,50-59,falta,House / apartment,558,18
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,50-59,falta,Municipal apartment,20,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,50-59,falta,Office apartment,9,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,50-59,falta,Rented apartment,4,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,50-59,falta,With parents,2,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,50-59,presente,House / apartment,312,9
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,50-59,presente,Municipal apartment,8,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,50-59,presente,Office apartment,4,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,50-59,presente,Rented apartment,3,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,50-59,presente,With parents,2,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,60+,falta,House / apartment,95,5
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,60+,falta,Municipal apartment,4,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,60+,falta,Rented apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,60+,presente,House / apartment,45,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,60+,presente,Office apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,<30,falta,Co-op apartment,8,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,<30,falta,House / apartment,525,44
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,<30,falta,Municipal apartment,20,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,<30,falta,Office apartment,5,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,<30,falta,Rented apartment,21,3
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,<30,falta,With parents,122,10
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,<30,presente,Co-op apartment,10,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,<30,presente,House / apartment,754,48
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,<30,presente,Municipal apartment,24,1
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,<30,presente,Office apartment,6,0
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,<30,presente,Rented apartment,34,3
+NAME_HOUSING_TYPE,Revolving loans,Commercial associate,<30,presente,With parents,136,11
+NAME_HOUSING_TYPE,Revolving loans,Otros,30-39,falta,House / apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,Otros,40-49,presente,House / apartment,5,0
+NAME_HOUSING_TYPE,Revolving loans,Otros,50-59,falta,House / apartment,3,0
+NAME_HOUSING_TYPE,Revolving loans,Otros,50-59,falta,With parents,1,0
+NAME_HOUSING_TYPE,Revolving loans,Otros,50-59,presente,House / apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,Otros,60+,presente,House / apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,Otros,<30,falta,House / apartment,3,0
+NAME_HOUSING_TYPE,Revolving loans,Otros,<30,presente,House / apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,30-39,falta,House / apartment,16,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,30-39,falta,Municipal apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,30-39,falta,Rented apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,30-39,falta,With parents,1,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,30-39,presente,House / apartment,11,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,30-39,presente,Municipal apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,40-49,falta,House / apartment,59,4
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,40-49,falta,Municipal apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,40-49,falta,Office apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,40-49,falta,Rented apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,40-49,presente,House / apartment,47,3
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,40-49,presente,Municipal apartment,1,1
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,40-49,presente,Rented apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,40-49,presente,With parents,1,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,50-59,falta,Co-op apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,50-59,falta,House / apartment,914,37
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,50-59,falta,Municipal apartment,45,3
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,50-59,falta,Office apartment,3,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,50-59,falta,Rented apartment,3,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,50-59,falta,With parents,4,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,50-59,presente,House / apartment,358,12
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,50-59,presente,Municipal apartment,16,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,50-59,presente,Office apartment,4,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,50-59,presente,Rented apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,50-59,presente,With parents,3,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,60+,falta,Co-op apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,60+,falta,House / apartment,847,25
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,60+,falta,Municipal apartment,31,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,60+,falta,Office apartment,8,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,60+,falta,Rented apartment,8,1
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,60+,falta,With parents,2,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,60+,presente,Co-op apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,60+,presente,House / apartment,295,10
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,60+,presente,Municipal apartment,4,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,60+,presente,Office apartment,3,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,60+,presente,Rented apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,60+,presente,With parents,2,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,<30,falta,House / apartment,3,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,<30,falta,Municipal apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,<30,presente,House / apartment,9,3
+NAME_HOUSING_TYPE,Revolving loans,Pensioner,<30,presente,Office apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,30-39,falta,House / apartment,170,8
+NAME_HOUSING_TYPE,Revolving loans,State servant,30-39,falta,Municipal apartment,15,1
+NAME_HOUSING_TYPE,Revolving loans,State servant,30-39,falta,Office apartment,5,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,30-39,falta,Rented apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,30-39,falta,With parents,10,2
+NAME_HOUSING_TYPE,Revolving loans,State servant,30-39,presente,House / apartment,234,6
+NAME_HOUSING_TYPE,Revolving loans,State servant,30-39,presente,Municipal apartment,10,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,30-39,presente,Office apartment,8,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,30-39,presente,Rented apartment,5,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,30-39,presente,With parents,13,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,40-49,falta,House / apartment,199,11
+NAME_HOUSING_TYPE,Revolving loans,State servant,40-49,falta,Municipal apartment,8,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,40-49,falta,Office apartment,4,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,40-49,falta,Rented apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,40-49,falta,With parents,9,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,40-49,presente,Co-op apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,40-49,presente,House / apartment,176,4
+NAME_HOUSING_TYPE,Revolving loans,State servant,40-49,presente,Municipal apartment,10,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,40-49,presente,Office apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,40-49,presente,Rented apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,40-49,presente,With parents,5,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,50-59,falta,Co-op apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,50-59,falta,House / apartment,150,3
+NAME_HOUSING_TYPE,Revolving loans,State servant,50-59,falta,Municipal apartment,11,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,50-59,falta,Office apartment,3,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,50-59,falta,Rented apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,50-59,falta,With parents,2,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,50-59,presente,House / apartment,69,1
+NAME_HOUSING_TYPE,Revolving loans,State servant,50-59,presente,Municipal apartment,3,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,50-59,presente,Office apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,50-59,presente,With parents,1,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,60+,falta,House / apartment,26,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,60+,falta,Municipal apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,60+,presente,House / apartment,9,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,<30,falta,Co-op apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,<30,falta,House / apartment,111,6
+NAME_HOUSING_TYPE,Revolving loans,State servant,<30,falta,Municipal apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,<30,falta,Office apartment,3,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,<30,falta,Rented apartment,3,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,<30,falta,With parents,24,2
+NAME_HOUSING_TYPE,Revolving loans,State servant,<30,presente,Co-op apartment,4,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,<30,presente,House / apartment,149,7
+NAME_HOUSING_TYPE,Revolving loans,State servant,<30,presente,Municipal apartment,10,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,<30,presente,Office apartment,7,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,<30,presente,Rented apartment,4,0
+NAME_HOUSING_TYPE,Revolving loans,State servant,<30,presente,With parents,30,3
+NAME_HOUSING_TYPE,Revolving loans,Working,30-39,falta,Co-op apartment,5,0
+NAME_HOUSING_TYPE,Revolving loans,Working,30-39,falta,House / apartment,1423,113
+NAME_HOUSING_TYPE,Revolving loans,Working,30-39,falta,Municipal apartment,42,1
+NAME_HOUSING_TYPE,Revolving loans,Working,30-39,falta,Office apartment,13,0
+NAME_HOUSING_TYPE,Revolving loans,Working,30-39,falta,Rented apartment,38,3
+NAME_HOUSING_TYPE,Revolving loans,Working,30-39,falta,With parents,121,18
+NAME_HOUSING_TYPE,Revolving loans,Working,30-39,presente,Co-op apartment,8,0
+NAME_HOUSING_TYPE,Revolving loans,Working,30-39,presente,House / apartment,1944,99
+NAME_HOUSING_TYPE,Revolving loans,Working,30-39,presente,Municipal apartment,62,3
+NAME_HOUSING_TYPE,Revolving loans,Working,30-39,presente,Office apartment,22,2
+NAME_HOUSING_TYPE,Revolving loans,Working,30-39,presente,Rented apartment,59,7
+NAME_HOUSING_TYPE,Revolving loans,Working,30-39,presente,With parents,153,11
+NAME_HOUSING_TYPE,Revolving loans,Working,40-49,falta,Co-op apartment,5,0
+NAME_HOUSING_TYPE,Revolving loans,Working,40-49,falta,House / apartment,1773,104
+NAME_HOUSING_TYPE,Revolving loans,Working,40-49,falta,Municipal apartment,76,3
+NAME_HOUSING_TYPE,Revolving loans,Working,40-49,falta,Office apartment,18,0
+NAME_HOUSING_TYPE,Revolving loans,Working,40-49,falta,Rented apartment,24,4
+NAME_HOUSING_TYPE,Revolving loans,Working,40-49,falta,With parents,34,3
+NAME_HOUSING_TYPE,Revolving loans,Working,40-49,presente,Co-op apartment,5,0
+NAME_HOUSING_TYPE,Revolving loans,Working,40-49,presente,House / apartment,1409,68
+NAME_HOUSING_TYPE,Revolving loans,Working,40-49,presente,Municipal apartment,49,2
+NAME_HOUSING_TYPE,Revolving loans,Working,40-49,presente,Office apartment,17,0
+NAME_HOUSING_TYPE,Revolving loans,Working,40-49,presente,Rented apartment,24,1
+NAME_HOUSING_TYPE,Revolving loans,Working,40-49,presente,With parents,36,2
+NAME_HOUSING_TYPE,Revolving loans,Working,50-59,falta,Co-op apartment,6,0
+NAME_HOUSING_TYPE,Revolving loans,Working,50-59,falta,House / apartment,1152,52
+NAME_HOUSING_TYPE,Revolving loans,Working,50-59,falta,Municipal apartment,51,3
+NAME_HOUSING_TYPE,Revolving loans,Working,50-59,falta,Office apartment,13,2
+NAME_HOUSING_TYPE,Revolving loans,Working,50-59,falta,Rented apartment,5,2
+NAME_HOUSING_TYPE,Revolving loans,Working,50-59,falta,With parents,7,0
+NAME_HOUSING_TYPE,Revolving loans,Working,50-59,presente,Co-op apartment,1,0
+NAME_HOUSING_TYPE,Revolving loans,Working,50-59,presente,House / apartment,555,11
+NAME_HOUSING_TYPE,Revolving loans,Working,50-59,presente,Municipal apartment,21,0
+NAME_HOUSING_TYPE,Revolving loans,Working,50-59,presente,Office apartment,6,1
+NAME_HOUSING_TYPE,Revolving loans,Working,50-59,presente,Rented apartment,4,1
+NAME_HOUSING_TYPE,Revolving loans,Working,50-59,presente,With parents,6,0
+NAME_HOUSING_TYPE,Revolving loans,Working,60+,falta,House / apartment,178,4
+NAME_HOUSING_TYPE,Revolving loans,Working,60+,falta,Municipal apartment,6,0
+NAME_HOUSING_TYPE,Revolving loans,Working,60+,falta,Rented apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,Working,60+,presente,House / apartment,63,2
+NAME_HOUSING_TYPE,Revolving loans,Working,60+,presente,Municipal apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,Working,60+,presente,Office apartment,2,0
+NAME_HOUSING_TYPE,Revolving loans,Working,<30,falta,Co-op apartment,13,1
+NAME_HOUSING_TYPE,Revolving loans,Working,<30,falta,House / apartment,1042,117
+NAME_HOUSING_TYPE,Revolving loans,Working,<30,falta,Municipal apartment,29,2
+NAME_HOUSING_TYPE,Revolving loans,Working,<30,falta,Office apartment,18,2
+NAME_HOUSING_TYPE,Revolving loans,Working,<30,falta,Rented apartment,55,6
+NAME_HOUSING_TYPE,Revolving loans,Working,<30,falta,With parents,310,29
+NAME_HOUSING_TYPE,Revolving loans,Working,<30,presente,Co-op apartment,16,1
+NAME_HOUSING_TYPE,Revolving loans,Working,<30,presente,House / apartment,1426,104
+NAME_HOUSING_TYPE,Revolving loans,Working,<30,presente,Municipal apartment,45,5
+NAME_HOUSING_TYPE,Revolving loans,Working,<30,presente,Office apartment,17,1
+NAME_HOUSING_TYPE,Revolving loans,Working,<30,presente,Rented apartment,76,8
+NAME_HOUSING_TYPE,Revolving loans,Working,<30,presente,With parents,345,24
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,falta,Accountants,282,18
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,falta,Cleaning staff,46,11
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,falta,Cooking staff,110,17
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,falta,Core staff,550,53
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,falta,Drivers,609,78
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,falta,High skill tech staff,284,22
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,falta,Laborers,1429,171
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,falta,Managers,747,65
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,falta,Medicine staff,82,7
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,falta,Otros,290,40
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,falta,Sales staff,1039,135
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,falta,Security staff,135,16
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,falta,Sin dato,1064,107
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,presente,Accountants,685,33
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,presente,Cleaning staff,60,3
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,presente,Cooking staff,152,13
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,presente,Core staff,993,54
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,presente,Drivers,522,37
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,presente,High skill tech staff,462,25
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,presente,Laborers,1528,145
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,presente,Managers,1233,86
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,presente,Medicine staff,112,11
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,presente,Otros,440,24
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,presente,Sales staff,1561,126
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,presente,Security staff,109,12
+OCCUPATION_TYPE,Cash loans,Commercial associate,30-39,presente,Sin dato,1745,117
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,falta,Accountants,293,15
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,falta,Cleaning staff,140,7
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,falta,Cooking staff,176,12
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,falta,Core staff,503,36
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,falta,Drivers,842,92
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,falta,High skill tech staff,326,22
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,falta,Laborers,1719,139
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,falta,Managers,951,59
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,falta,Medicine staff,127,8
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,falta,Otros,274,22
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,falta,Sales staff,1289,95
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,falta,Security staff,242,26
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,falta,Sin dato,1277,93
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,presente,Accountants,482,18
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,presente,Cleaning staff,69,11
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,presente,Cooking staff,121,3
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,presente,Core staff,595,35
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,presente,Drivers,388,36
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,presente,High skill tech staff,342,23
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,presente,Laborers,1183,77
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,presente,Managers,1174,56
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,presente,Medicine staff,113,6
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,presente,Otros,249,16
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,presente,Sales staff,1053,63
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,presente,Security staff,131,6
+OCCUPATION_TYPE,Cash loans,Commercial associate,40-49,presente,Sin dato,1190,76
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,falta,Accountants,273,7
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,falta,Cleaning staff,180,11
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,falta,Cooking staff,154,10
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,falta,Core staff,307,16
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,falta,Drivers,574,47
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,falta,High skill tech staff,319,23
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,falta,Laborers,1205,81
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,falta,Managers,694,54
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,falta,Medicine staff,138,5
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,falta,Otros,147,11
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,falta,Sales staff,702,44
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,falta,Security staff,273,16
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,falta,Sin dato,957,46
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,presente,Accountants,255,11
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,presente,Cleaning staff,64,6
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,presente,Cooking staff,60,3
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,presente,Core staff,209,12
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,presente,Drivers,196,14
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,presente,High skill tech staff,170,9
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,presente,Laborers,474,27
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,presente,Managers,559,30
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,presente,Medicine staff,48,2
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,presente,Otros,82,9
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,presente,Sales staff,336,20
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,presente,Security staff,88,9
+OCCUPATION_TYPE,Cash loans,Commercial associate,50-59,presente,Sin dato,535,36
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,falta,Accountants,49,2
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,falta,Cleaning staff,53,3
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,falta,Cooking staff,15,1
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,falta,Core staff,67,2
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,falta,Drivers,33,3
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,falta,High skill tech staff,61,0
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,falta,Laborers,142,6
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,falta,Managers,104,7
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,falta,Medicine staff,31,0
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,falta,Otros,28,3
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,falta,Sales staff,68,5
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,falta,Security staff,74,8
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,falta,Sin dato,200,7
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,presente,Accountants,44,3
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,presente,Cleaning staff,13,1
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,presente,Cooking staff,2,0
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,presente,Core staff,22,0
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,presente,Drivers,9,0
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,presente,High skill tech staff,25,3
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,presente,Laborers,33,0
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,presente,Managers,48,0
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,presente,Medicine staff,9,0
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,presente,Otros,9,0
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,presente,Sales staff,16,1
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,presente,Security staff,17,1
+OCCUPATION_TYPE,Cash loans,Commercial associate,60+,presente,Sin dato,56,5
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,falta,Accountants,143,11
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,falta,Cleaning staff,14,3
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,falta,Cooking staff,74,14
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,falta,Core staff,471,55
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,falta,Drivers,274,37
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,falta,High skill tech staff,149,14
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,falta,Laborers,668,102
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,falta,Managers,253,25
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,falta,Medicine staff,33,6
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,falta,Otros,197,22
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,falta,Sales staff,756,86
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,falta,Security staff,43,3
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,falta,Sin dato,667,64
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,presente,Accountants,302,18
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,presente,Cleaning staff,11,2
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,presente,Cooking staff,85,13
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,presente,Core staff,792,51
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,presente,Drivers,204,33
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,presente,High skill tech staff,284,19
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,presente,Laborers,890,101
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,presente,Managers,363,25
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,presente,Medicine staff,56,5
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,presente,Otros,264,21
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,presente,Sales staff,1030,114
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,presente,Security staff,50,8
+OCCUPATION_TYPE,Cash loans,Commercial associate,<30,presente,Sin dato,1091,85
+OCCUPATION_TYPE,Cash loans,Otros,30-39,falta,Laborers,1,0
+OCCUPATION_TYPE,Cash loans,Otros,30-39,presente,Drivers,1,0
+OCCUPATION_TYPE,Cash loans,Otros,30-39,presente,Laborers,1,0
+OCCUPATION_TYPE,Cash loans,Otros,30-39,presente,Otros,1,0
+OCCUPATION_TYPE,Cash loans,Otros,30-39,presente,Sin dato,2,1
+OCCUPATION_TYPE,Cash loans,Otros,40-49,falta,Otros,1,0
+OCCUPATION_TYPE,Cash loans,Otros,40-49,falta,Sin dato,4,1
+OCCUPATION_TYPE,Cash loans,Otros,40-49,presente,Sin dato,1,0
+OCCUPATION_TYPE,Cash loans,Otros,50-59,falta,Laborers,1,0
+OCCUPATION_TYPE,Cash loans,Otros,50-59,falta,Otros,1,0
+OCCUPATION_TYPE,Cash loans,Otros,50-59,falta,Sin dato,1,0
+OCCUPATION_TYPE,Cash loans,Otros,50-59,presente,Core staff,1,0
+OCCUPATION_TYPE,Cash loans,Otros,60+,falta,Sin dato,2,2
+OCCUPATION_TYPE,Cash loans,Otros,60+,presente,Sin dato,1,0
+OCCUPATION_TYPE,Cash loans,Otros,<30,falta,Sin dato,2,1
+OCCUPATION_TYPE,Cash loans,Pensioner,30-39,falta,Sin dato,193,30
+OCCUPATION_TYPE,Cash loans,Pensioner,30-39,presente,Sin dato,169,16
+OCCUPATION_TYPE,Cash loans,Pensioner,40-49,falta,Sin dato,833,79
+OCCUPATION_TYPE,Cash loans,Pensioner,40-49,presente,Sin dato,529,41
+OCCUPATION_TYPE,Cash loans,Pensioner,50-59,falta,Sin dato,12851,720
+OCCUPATION_TYPE,Cash loans,Pensioner,50-59,presente,Sin dato,4576,242
+OCCUPATION_TYPE,Cash loans,Pensioner,60+,falta,Sin dato,17996,919
+OCCUPATION_TYPE,Cash loans,Pensioner,60+,presente,Sin dato,4170,205
+OCCUPATION_TYPE,Cash loans,Pensioner,<30,falta,Sin dato,56,7
+OCCUPATION_TYPE,Cash loans,Pensioner,<30,presente,Sin dato,44,7
+OCCUPATION_TYPE,Cash loans,State servant,30-39,falta,Accountants,54,4
+OCCUPATION_TYPE,Cash loans,State servant,30-39,falta,Cleaning staff,20,3
+OCCUPATION_TYPE,Cash loans,State servant,30-39,falta,Cooking staff,50,11
+OCCUPATION_TYPE,Cash loans,State servant,30-39,falta,Core staff,714,46
+OCCUPATION_TYPE,Cash loans,State servant,30-39,falta,Drivers,100,12
+OCCUPATION_TYPE,Cash loans,State servant,30-39,falta,High skill tech staff,98,5
+OCCUPATION_TYPE,Cash loans,State servant,30-39,falta,Laborers,186,27
+OCCUPATION_TYPE,Cash loans,State servant,30-39,falta,Managers,181,10
+OCCUPATION_TYPE,Cash loans,State servant,30-39,falta,Medicine staff,230,19
+OCCUPATION_TYPE,Cash loans,State servant,30-39,falta,Otros,48,6
+OCCUPATION_TYPE,Cash loans,State servant,30-39,falta,Sales staff,22,6
+OCCUPATION_TYPE,Cash loans,State servant,30-39,falta,Security staff,47,4
+OCCUPATION_TYPE,Cash loans,State servant,30-39,falta,Sin dato,332,26
+OCCUPATION_TYPE,Cash loans,State servant,30-39,presente,Accountants,130,5
+OCCUPATION_TYPE,Cash loans,State servant,30-39,presente,Cleaning staff,13,1
+OCCUPATION_TYPE,Cash loans,State servant,30-39,presente,Cooking staff,53,5
+OCCUPATION_TYPE,Cash loans,State servant,30-39,presente,Core staff,1154,65
+OCCUPATION_TYPE,Cash loans,State servant,30-39,presente,Drivers,97,7
+OCCUPATION_TYPE,Cash loans,State servant,30-39,presente,High skill tech staff,160,5
+OCCUPATION_TYPE,Cash loans,State servant,30-39,presente,Laborers,259,17
+OCCUPATION_TYPE,Cash loans,State servant,30-39,presente,Managers,293,15
+OCCUPATION_TYPE,Cash loans,State servant,30-39,presente,Medicine staff,348,32
+OCCUPATION_TYPE,Cash loans,State servant,30-39,presente,Otros,74,3
+OCCUPATION_TYPE,Cash loans,State servant,30-39,presente,Sales staff,28,3
+OCCUPATION_TYPE,Cash loans,State servant,30-39,presente,Security staff,33,3
+OCCUPATION_TYPE,Cash loans,State servant,30-39,presente,Sin dato,507,23
+OCCUPATION_TYPE,Cash loans,State servant,40-49,falta,Accountants,65,0
+OCCUPATION_TYPE,Cash loans,State servant,40-49,falta,Cleaning staff,48,4
+OCCUPATION_TYPE,Cash loans,State servant,40-49,falta,Cooking staff,87,6
+OCCUPATION_TYPE,Cash loans,State servant,40-49,falta,Core staff,709,36
+OCCUPATION_TYPE,Cash loans,State servant,40-49,falta,Drivers,110,7
+OCCUPATION_TYPE,Cash loans,State servant,40-49,falta,High skill tech staff,98,8
+OCCUPATION_TYPE,Cash loans,State servant,40-49,falta,Laborers,210,14
+OCCUPATION_TYPE,Cash loans,State servant,40-49,falta,Managers,282,7
+OCCUPATION_TYPE,Cash loans,State servant,40-49,falta,Medicine staff,393,26
+OCCUPATION_TYPE,Cash loans,State servant,40-49,falta,Otros,50,4
+OCCUPATION_TYPE,Cash loans,State servant,40-49,falta,Sales staff,21,4
+OCCUPATION_TYPE,Cash loans,State servant,40-49,falta,Security staff,50,4
+OCCUPATION_TYPE,Cash loans,State servant,40-49,falta,Sin dato,436,35
+OCCUPATION_TYPE,Cash loans,State servant,40-49,presente,Accountants,82,2
+OCCUPATION_TYPE,Cash loans,State servant,40-49,presente,Cleaning staff,26,0
+OCCUPATION_TYPE,Cash loans,State servant,40-49,presente,Cooking staff,34,1
+OCCUPATION_TYPE,Cash loans,State servant,40-49,presente,Core staff,738,24
+OCCUPATION_TYPE,Cash loans,State servant,40-49,presente,Drivers,81,9
+OCCUPATION_TYPE,Cash loans,State servant,40-49,presente,High skill tech staff,97,4
+OCCUPATION_TYPE,Cash loans,State servant,40-49,presente,Laborers,193,17
+OCCUPATION_TYPE,Cash loans,State servant,40-49,presente,Managers,308,13
+OCCUPATION_TYPE,Cash loans,State servant,40-49,presente,Medicine staff,271,12
+OCCUPATION_TYPE,Cash loans,State servant,40-49,presente,Otros,51,1
+OCCUPATION_TYPE,Cash loans,State servant,40-49,presente,Sales staff,16,1
+OCCUPATION_TYPE,Cash loans,State servant,40-49,presente,Security staff,25,0
+OCCUPATION_TYPE,Cash loans,State servant,40-49,presente,Sin dato,386,25
+OCCUPATION_TYPE,Cash loans,State servant,50-59,falta,Accountants,58,4
+OCCUPATION_TYPE,Cash loans,State servant,50-59,falta,Cleaning staff,49,4
+OCCUPATION_TYPE,Cash loans,State servant,50-59,falta,Cooking staff,53,1
+OCCUPATION_TYPE,Cash loans,State servant,50-59,falta,Core staff,443,15
+OCCUPATION_TYPE,Cash loans,State servant,50-59,falta,Drivers,97,5
+OCCUPATION_TYPE,Cash loans,State servant,50-59,falta,High skill tech staff,91,4
+OCCUPATION_TYPE,Cash loans,State servant,50-59,falta,Laborers,220,14
+OCCUPATION_TYPE,Cash loans,State servant,50-59,falta,Managers,176,8
+OCCUPATION_TYPE,Cash loans,State servant,50-59,falta,Medicine staff,269,11
+OCCUPATION_TYPE,Cash loans,State servant,50-59,falta,Otros,46,1
+OCCUPATION_TYPE,Cash loans,State servant,50-59,falta,Sales staff,10,0
+OCCUPATION_TYPE,Cash loans,State servant,50-59,falta,Security staff,56,6
+OCCUPATION_TYPE,Cash loans,State servant,50-59,falta,Sin dato,358,12
+OCCUPATION_TYPE,Cash loans,State servant,50-59,presente,Accountants,47,2
+OCCUPATION_TYPE,Cash loans,State servant,50-59,presente,Cleaning staff,13,0
+OCCUPATION_TYPE,Cash loans,State servant,50-59,presente,Cooking staff,16,0
+OCCUPATION_TYPE,Cash loans,State servant,50-59,presente,Core staff,321,12
+OCCUPATION_TYPE,Cash loans,State servant,50-59,presente,Drivers,29,0
+OCCUPATION_TYPE,Cash loans,State servant,50-59,presente,High skill tech staff,54,1
+OCCUPATION_TYPE,Cash loans,State servant,50-59,presente,Laborers,82,2
+OCCUPATION_TYPE,Cash loans,State servant,50-59,presente,Managers,166,4
+OCCUPATION_TYPE,Cash loans,State servant,50-59,presente,Medicine staff,120,4
+OCCUPATION_TYPE,Cash loans,State servant,50-59,presente,Otros,26,5
+OCCUPATION_TYPE,Cash loans,State servant,50-59,presente,Sales staff,10,2
+OCCUPATION_TYPE,Cash loans,State servant,50-59,presente,Security staff,23,0
+OCCUPATION_TYPE,Cash loans,State servant,50-59,presente,Sin dato,224,6
+OCCUPATION_TYPE,Cash loans,State servant,60+,falta,Accountants,6,0
+OCCUPATION_TYPE,Cash loans,State servant,60+,falta,Cleaning staff,14,0
+OCCUPATION_TYPE,Cash loans,State servant,60+,falta,Cooking staff,8,0
+OCCUPATION_TYPE,Cash loans,State servant,60+,falta,Core staff,109,5
+OCCUPATION_TYPE,Cash loans,State servant,60+,falta,Drivers,15,0
+OCCUPATION_TYPE,Cash loans,State servant,60+,falta,High skill tech staff,17,1
+OCCUPATION_TYPE,Cash loans,State servant,60+,falta,Laborers,39,1
+OCCUPATION_TYPE,Cash loans,State servant,60+,falta,Managers,42,1
+OCCUPATION_TYPE,Cash loans,State servant,60+,falta,Medicine staff,77,3
+OCCUPATION_TYPE,Cash loans,State servant,60+,falta,Otros,13,0
+OCCUPATION_TYPE,Cash loans,State servant,60+,falta,Sales staff,1,0
+OCCUPATION_TYPE,Cash loans,State servant,60+,falta,Security staff,15,1
+OCCUPATION_TYPE,Cash loans,State servant,60+,falta,Sin dato,86,2
+OCCUPATION_TYPE,Cash loans,State servant,60+,presente,Accountants,7,0
+OCCUPATION_TYPE,Cash loans,State servant,60+,presente,Cleaning staff,3,1
+OCCUPATION_TYPE,Cash loans,State servant,60+,presente,Cooking staff,2,0
+OCCUPATION_TYPE,Cash loans,State servant,60+,presente,Core staff,38,2
+OCCUPATION_TYPE,Cash loans,State servant,60+,presente,Drivers,1,0
+OCCUPATION_TYPE,Cash loans,State servant,60+,presente,High skill tech staff,8,2
+OCCUPATION_TYPE,Cash loans,State servant,60+,presente,Laborers,7,1
+OCCUPATION_TYPE,Cash loans,State servant,60+,presente,Managers,21,1
+OCCUPATION_TYPE,Cash loans,State servant,60+,presente,Medicine staff,16,0
+OCCUPATION_TYPE,Cash loans,State servant,60+,presente,Otros,5,0
+OCCUPATION_TYPE,Cash loans,State servant,60+,presente,Sales staff,1,0
+OCCUPATION_TYPE,Cash loans,State servant,60+,presente,Security staff,2,0
+OCCUPATION_TYPE,Cash loans,State servant,60+,presente,Sin dato,30,0
+OCCUPATION_TYPE,Cash loans,State servant,<30,falta,Accountants,20,3
+OCCUPATION_TYPE,Cash loans,State servant,<30,falta,Cleaning staff,2,0
+OCCUPATION_TYPE,Cash loans,State servant,<30,falta,Cooking staff,11,3
+OCCUPATION_TYPE,Cash loans,State servant,<30,falta,Core staff,336,28
+OCCUPATION_TYPE,Cash loans,State servant,<30,falta,Drivers,36,4
+OCCUPATION_TYPE,Cash loans,State servant,<30,falta,High skill tech staff,42,4
+OCCUPATION_TYPE,Cash loans,State servant,<30,falta,Laborers,87,14
+OCCUPATION_TYPE,Cash loans,State servant,<30,falta,Managers,48,3
+OCCUPATION_TYPE,Cash loans,State servant,<30,falta,Medicine staff,83,11
+OCCUPATION_TYPE,Cash loans,State servant,<30,falta,Otros,25,1
+OCCUPATION_TYPE,Cash loans,State servant,<30,falta,Sales staff,10,1
+OCCUPATION_TYPE,Cash loans,State servant,<30,falta,Security staff,10,2
+OCCUPATION_TYPE,Cash loans,State servant,<30,falta,Sin dato,153,12
+OCCUPATION_TYPE,Cash loans,State servant,<30,presente,Accountants,47,1
+OCCUPATION_TYPE,Cash loans,State servant,<30,presente,Cleaning staff,4,1
+OCCUPATION_TYPE,Cash loans,State servant,<30,presente,Cooking staff,15,1
+OCCUPATION_TYPE,Cash loans,State servant,<30,presente,Core staff,561,40
+OCCUPATION_TYPE,Cash loans,State servant,<30,presente,Drivers,56,11
+OCCUPATION_TYPE,Cash loans,State servant,<30,presente,High skill tech staff,80,5
+OCCUPATION_TYPE,Cash loans,State servant,<30,presente,Laborers,130,13
+OCCUPATION_TYPE,Cash loans,State servant,<30,presente,Managers,76,3
+OCCUPATION_TYPE,Cash loans,State servant,<30,presente,Medicine staff,116,10
+OCCUPATION_TYPE,Cash loans,State servant,<30,presente,Otros,47,3
+OCCUPATION_TYPE,Cash loans,State servant,<30,presente,Sales staff,21,4
+OCCUPATION_TYPE,Cash loans,State servant,<30,presente,Security staff,23,2
+OCCUPATION_TYPE,Cash loans,State servant,<30,presente,Sin dato,225,19
+OCCUPATION_TYPE,Cash loans,Working,30-39,falta,Accountants,349,24
+OCCUPATION_TYPE,Cash loans,Working,30-39,falta,Cleaning staff,288,42
+OCCUPATION_TYPE,Cash loans,Working,30-39,falta,Cooking staff,457,73
+OCCUPATION_TYPE,Cash loans,Working,30-39,falta,Core staff,1310,104
+OCCUPATION_TYPE,Cash loans,Working,30-39,falta,Drivers,1622,229
+OCCUPATION_TYPE,Cash loans,Working,30-39,falta,High skill tech staff,605,42
+OCCUPATION_TYPE,Cash loans,Working,30-39,falta,Laborers,5091,758
+OCCUPATION_TYPE,Cash loans,Working,30-39,falta,Managers,927,83
+OCCUPATION_TYPE,Cash loans,Working,30-39,falta,Medicine staff,449,44
+OCCUPATION_TYPE,Cash loans,Working,30-39,falta,Otros,656,103
+OCCUPATION_TYPE,Cash loans,Working,30-39,falta,Sales staff,2170,287
+OCCUPATION_TYPE,Cash loans,Working,30-39,falta,Security staff,420,76
+OCCUPATION_TYPE,Cash loans,Working,30-39,falta,Sin dato,2497,287
+OCCUPATION_TYPE,Cash loans,Working,30-39,presente,Accountants,945,41
+OCCUPATION_TYPE,Cash loans,Working,30-39,presente,Cleaning staff,244,28
+OCCUPATION_TYPE,Cash loans,Working,30-39,presente,Cooking staff,497,62
+OCCUPATION_TYPE,Cash loans,Working,30-39,presente,Core staff,2080,138
+OCCUPATION_TYPE,Cash loans,Working,30-39,presente,Drivers,1369,161
+OCCUPATION_TYPE,Cash loans,Working,30-39,presente,High skill tech staff,942,75
+OCCUPATION_TYPE,Cash loans,Working,30-39,presente,Laborers,5024,569
+OCCUPATION_TYPE,Cash loans,Working,30-39,presente,Managers,1557,135
+OCCUPATION_TYPE,Cash loans,Working,30-39,presente,Medicine staff,579,42
+OCCUPATION_TYPE,Cash loans,Working,30-39,presente,Otros,848,94
+OCCUPATION_TYPE,Cash loans,Working,30-39,presente,Sales staff,2991,305
+OCCUPATION_TYPE,Cash loans,Working,30-39,presente,Security staff,399,44
+OCCUPATION_TYPE,Cash loans,Working,30-39,presente,Sin dato,3282,272
+OCCUPATION_TYPE,Cash loans,Working,40-49,falta,Accountants,406,24
+OCCUPATION_TYPE,Cash loans,Working,40-49,falta,Cleaning staff,544,67
+OCCUPATION_TYPE,Cash loans,Working,40-49,falta,Cooking staff,672,71
+OCCUPATION_TYPE,Cash loans,Working,40-49,falta,Core staff,1397,101
+OCCUPATION_TYPE,Cash loans,Working,40-49,falta,Drivers,2072,248
+OCCUPATION_TYPE,Cash loans,Working,40-49,falta,High skill tech staff,664,52
+OCCUPATION_TYPE,Cash loans,Working,40-49,falta,Laborers,5331,574
+OCCUPATION_TYPE,Cash loans,Working,40-49,falta,Managers,1227,76
+OCCUPATION_TYPE,Cash loans,Working,40-49,falta,Medicine staff,703,48
+OCCUPATION_TYPE,Cash loans,Working,40-49,falta,Otros,632,75
+OCCUPATION_TYPE,Cash loans,Working,40-49,falta,Sales staff,2362,217
+OCCUPATION_TYPE,Cash loans,Working,40-49,falta,Security staff,668,81
+OCCUPATION_TYPE,Cash loans,Working,40-49,falta,Sin dato,2993,273
+OCCUPATION_TYPE,Cash loans,Working,40-49,presente,Accountants,592,25
+OCCUPATION_TYPE,Cash loans,Working,40-49,presente,Cleaning staff,276,26
+OCCUPATION_TYPE,Cash loans,Working,40-49,presente,Cooking staff,393,38
+OCCUPATION_TYPE,Cash loans,Working,40-49,presente,Core staff,1280,56
+OCCUPATION_TYPE,Cash loans,Working,40-49,presente,Drivers,1041,93
+OCCUPATION_TYPE,Cash loans,Working,40-49,presente,High skill tech staff,732,42
+OCCUPATION_TYPE,Cash loans,Working,40-49,presente,Laborers,3427,274
+OCCUPATION_TYPE,Cash loans,Working,40-49,presente,Managers,1322,81
+OCCUPATION_TYPE,Cash loans,Working,40-49,presente,Medicine staff,510,32
+OCCUPATION_TYPE,Cash loans,Working,40-49,presente,Otros,481,42
+OCCUPATION_TYPE,Cash loans,Working,40-49,presente,Sales staff,1846,150
+OCCUPATION_TYPE,Cash loans,Working,40-49,presente,Security staff,379,40
+OCCUPATION_TYPE,Cash loans,Working,40-49,presente,Sin dato,2207,175
+OCCUPATION_TYPE,Cash loans,Working,50-59,falta,Accountants,300,10
+OCCUPATION_TYPE,Cash loans,Working,50-59,falta,Cleaning staff,669,48
+OCCUPATION_TYPE,Cash loans,Working,50-59,falta,Cooking staff,438,23
+OCCUPATION_TYPE,Cash loans,Working,50-59,falta,Core staff,881,36
+OCCUPATION_TYPE,Cash loans,Working,50-59,falta,Drivers,1522,180
+OCCUPATION_TYPE,Cash loans,Working,50-59,falta,High skill tech staff,567,33
+OCCUPATION_TYPE,Cash loans,Working,50-59,falta,Laborers,3755,353
+OCCUPATION_TYPE,Cash loans,Working,50-59,falta,Managers,817,37
+OCCUPATION_TYPE,Cash loans,Working,50-59,falta,Medicine staff,561,30
+OCCUPATION_TYPE,Cash loans,Working,50-59,falta,Otros,367,31
+OCCUPATION_TYPE,Cash loans,Working,50-59,falta,Sales staff,1318,94
+OCCUPATION_TYPE,Cash loans,Working,50-59,falta,Security staff,810,75
+OCCUPATION_TYPE,Cash loans,Working,50-59,falta,Sin dato,2294,179
+OCCUPATION_TYPE,Cash loans,Working,50-59,presente,Accountants,319,13
+OCCUPATION_TYPE,Cash loans,Working,50-59,presente,Cleaning staff,197,7
+OCCUPATION_TYPE,Cash loans,Working,50-59,presente,Cooking staff,162,10
+OCCUPATION_TYPE,Cash loans,Working,50-59,presente,Core staff,577,28
+OCCUPATION_TYPE,Cash loans,Working,50-59,presente,Drivers,449,35
+OCCUPATION_TYPE,Cash loans,Working,50-59,presente,High skill tech staff,349,13
+OCCUPATION_TYPE,Cash loans,Working,50-59,presente,Laborers,1353,106
+OCCUPATION_TYPE,Cash loans,Working,50-59,presente,Managers,545,32
+OCCUPATION_TYPE,Cash loans,Working,50-59,presente,Medicine staff,213,9
+OCCUPATION_TYPE,Cash loans,Working,50-59,presente,Otros,172,6
+OCCUPATION_TYPE,Cash loans,Working,50-59,presente,Sales staff,669,42
+OCCUPATION_TYPE,Cash loans,Working,50-59,presente,Security staff,267,25
+OCCUPATION_TYPE,Cash loans,Working,50-59,presente,Sin dato,1068,49
+OCCUPATION_TYPE,Cash loans,Working,60+,falta,Accountants,50,0
+OCCUPATION_TYPE,Cash loans,Working,60+,falta,Cleaning staff,186,14
+OCCUPATION_TYPE,Cash loans,Working,60+,falta,Cooking staff,44,2
+OCCUPATION_TYPE,Cash loans,Working,60+,falta,Core staff,156,7
+OCCUPATION_TYPE,Cash loans,Working,60+,falta,Drivers,99,9
+OCCUPATION_TYPE,Cash loans,Working,60+,falta,High skill tech staff,78,3
+OCCUPATION_TYPE,Cash loans,Working,60+,falta,Laborers,363,22
+OCCUPATION_TYPE,Cash loans,Working,60+,falta,Managers,111,6
+OCCUPATION_TYPE,Cash loans,Working,60+,falta,Medicine staff,108,5
+OCCUPATION_TYPE,Cash loans,Working,60+,falta,Otros,40,0
+OCCUPATION_TYPE,Cash loans,Working,60+,falta,Sales staff,118,7
+OCCUPATION_TYPE,Cash loans,Working,60+,falta,Security staff,180,8
+OCCUPATION_TYPE,Cash loans,Working,60+,falta,Sin dato,389,13
+OCCUPATION_TYPE,Cash loans,Working,60+,presente,Accountants,46,1
+OCCUPATION_TYPE,Cash loans,Working,60+,presente,Cleaning staff,31,2
+OCCUPATION_TYPE,Cash loans,Working,60+,presente,Cooking staff,8,1
+OCCUPATION_TYPE,Cash loans,Working,60+,presente,Core staff,53,1
+OCCUPATION_TYPE,Cash loans,Working,60+,presente,Drivers,11,1
+OCCUPATION_TYPE,Cash loans,Working,60+,presente,High skill tech staff,33,0
+OCCUPATION_TYPE,Cash loans,Working,60+,presente,Laborers,82,5
+OCCUPATION_TYPE,Cash loans,Working,60+,presente,Managers,55,2
+OCCUPATION_TYPE,Cash loans,Working,60+,presente,Medicine staff,31,3
+OCCUPATION_TYPE,Cash loans,Working,60+,presente,Otros,19,0
+OCCUPATION_TYPE,Cash loans,Working,60+,presente,Sales staff,46,3
+OCCUPATION_TYPE,Cash loans,Working,60+,presente,Security staff,43,3
+OCCUPATION_TYPE,Cash loans,Working,60+,presente,Sin dato,110,5
+OCCUPATION_TYPE,Cash loans,Working,<30,falta,Accountants,169,13
+OCCUPATION_TYPE,Cash loans,Working,<30,falta,Cleaning staff,62,7
+OCCUPATION_TYPE,Cash loans,Working,<30,falta,Cooking staff,179,38
+OCCUPATION_TYPE,Cash loans,Working,<30,falta,Core staff,816,121
+OCCUPATION_TYPE,Cash loans,Working,<30,falta,Drivers,710,120
+OCCUPATION_TYPE,Cash loans,Working,<30,falta,High skill tech staff,340,29
+OCCUPATION_TYPE,Cash loans,Working,<30,falta,Laborers,2445,396
+OCCUPATION_TYPE,Cash loans,Working,<30,falta,Managers,275,23
+OCCUPATION_TYPE,Cash loans,Working,<30,falta,Medicine staff,160,28
+OCCUPATION_TYPE,Cash loans,Working,<30,falta,Otros,408,77
+OCCUPATION_TYPE,Cash loans,Working,<30,falta,Sales staff,1303,200
+OCCUPATION_TYPE,Cash loans,Working,<30,falta,Security staff,159,33
+OCCUPATION_TYPE,Cash loans,Working,<30,falta,Sin dato,1308,196
+OCCUPATION_TYPE,Cash loans,Working,<30,presente,Accountants,390,23
+OCCUPATION_TYPE,Cash loans,Working,<30,presente,Cleaning staff,64,12
+OCCUPATION_TYPE,Cash loans,Working,<30,presente,Cooking staff,218,35
+OCCUPATION_TYPE,Cash loans,Working,<30,presente,Core staff,1357,132
+OCCUPATION_TYPE,Cash loans,Working,<30,presente,Drivers,671,90
+OCCUPATION_TYPE,Cash loans,Working,<30,presente,High skill tech staff,550,35
+OCCUPATION_TYPE,Cash loans,Working,<30,presente,Laborers,2686,354
+OCCUPATION_TYPE,Cash loans,Working,<30,presente,Managers,434,43
+OCCUPATION_TYPE,Cash loans,Working,<30,presente,Medicine staff,250,28
+OCCUPATION_TYPE,Cash loans,Working,<30,presente,Otros,532,76
+OCCUPATION_TYPE,Cash loans,Working,<30,presente,Sales staff,1907,221
+OCCUPATION_TYPE,Cash loans,Working,<30,presente,Security staff,173,30
+OCCUPATION_TYPE,Cash loans,Working,<30,presente,Sin dato,1761,210
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Accountants,37,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Cleaning staff,6,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Cooking staff,11,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Core staff,77,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Drivers,51,7
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,falta,High skill tech staff,45,3
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Laborers,142,11
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Managers,165,10
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Medicine staff,6,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Otros,38,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Sales staff,143,11
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Security staff,14,3
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Sin dato,129,4
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Accountants,100,3
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Cleaning staff,3,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Cooking staff,11,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Core staff,121,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Drivers,40,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,presente,High skill tech staff,57,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Laborers,173,12
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Managers,173,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Medicine staff,21,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Otros,40,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Sales staff,178,8
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Security staff,10,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Sin dato,192,4
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Accountants,37,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Cleaning staff,13,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Cooking staff,14,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Core staff,65,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Drivers,67,4
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,falta,High skill tech staff,48,3
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Laborers,143,7
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Managers,157,6
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Medicine staff,9,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Otros,28,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Sales staff,121,7
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Security staff,13,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Sin dato,139,5
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Accountants,65,3
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Cleaning staff,8,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Cooking staff,10,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Core staff,78,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Drivers,32,4
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,presente,High skill tech staff,48,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Laborers,104,3
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Managers,178,7
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Medicine staff,17,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Otros,33,3
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Sales staff,84,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Security staff,6,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Sin dato,131,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Accountants,36,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Cleaning staff,16,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Cooking staff,12,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Core staff,30,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Drivers,38,3
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,falta,High skill tech staff,34,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Laborers,100,6
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Managers,94,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Medicine staff,7,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Otros,14,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Sales staff,77,6
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Security staff,31,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Sin dato,104,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Accountants,28,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Cleaning staff,7,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Cooking staff,1,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Core staff,29,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Drivers,15,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,presente,High skill tech staff,23,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Laborers,40,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Managers,90,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Medicine staff,2,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Otros,12,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Sales staff,25,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Security staff,5,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Sin dato,52,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,falta,Accountants,4,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,falta,Cleaning staff,10,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,falta,Core staff,5,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,falta,Drivers,4,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,falta,High skill tech staff,5,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,falta,Laborers,14,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,falta,Managers,18,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,falta,Otros,2,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,falta,Sales staff,8,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,falta,Security staff,10,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,falta,Sin dato,20,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,presente,Accountants,6,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,presente,Cleaning staff,2,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,presente,Drivers,1,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,presente,High skill tech staff,6,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,presente,Laborers,1,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,presente,Managers,12,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,presente,Medicine staff,1,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,presente,Otros,2,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,presente,Sales staff,2,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,60+,presente,Sin dato,13,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,falta,Accountants,24,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,falta,Cleaning staff,1,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,falta,Cooking staff,10,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,falta,Core staff,123,5
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,falta,Drivers,21,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,falta,High skill tech staff,34,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,falta,Laborers,81,13
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,falta,Managers,60,6
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,falta,Medicine staff,11,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,falta,Otros,39,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,falta,Sales staff,157,19
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,falta,Security staff,4,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,falta,Sin dato,136,10
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,presente,Accountants,57,5
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,presente,Cleaning staff,2,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,presente,Cooking staff,6,1
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,presente,Core staff,166,14
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,presente,Drivers,25,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,presente,High skill tech staff,55,3
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,presente,Laborers,126,12
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,presente,Managers,80,2
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,presente,Medicine staff,14,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,presente,Otros,63,5
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,presente,Sales staff,195,17
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,presente,Security staff,4,0
+OCCUPATION_TYPE,Revolving loans,Commercial associate,<30,presente,Sin dato,171,3
+OCCUPATION_TYPE,Revolving loans,Otros,30-39,falta,Managers,1,0
+OCCUPATION_TYPE,Revolving loans,Otros,30-39,falta,Sin dato,1,0
+OCCUPATION_TYPE,Revolving loans,Otros,40-49,presente,Core staff,1,0
+OCCUPATION_TYPE,Revolving loans,Otros,40-49,presente,Managers,1,0
+OCCUPATION_TYPE,Revolving loans,Otros,40-49,presente,Sin dato,3,0
+OCCUPATION_TYPE,Revolving loans,Otros,50-59,falta,Managers,3,0
+OCCUPATION_TYPE,Revolving loans,Otros,50-59,falta,Sin dato,1,0
+OCCUPATION_TYPE,Revolving loans,Otros,50-59,presente,Accountants,1,0
+OCCUPATION_TYPE,Revolving loans,Otros,50-59,presente,Core staff,1,0
+OCCUPATION_TYPE,Revolving loans,Otros,60+,presente,Sin dato,1,0
+OCCUPATION_TYPE,Revolving loans,Otros,<30,falta,Managers,1,0
+OCCUPATION_TYPE,Revolving loans,Otros,<30,falta,Sin dato,2,0
+OCCUPATION_TYPE,Revolving loans,Otros,<30,presente,Accountants,1,0
+OCCUPATION_TYPE,Revolving loans,Otros,<30,presente,Sin dato,1,0
+OCCUPATION_TYPE,Revolving loans,Pensioner,30-39,falta,Sin dato,19,0
+OCCUPATION_TYPE,Revolving loans,Pensioner,30-39,presente,Sin dato,12,0
+OCCUPATION_TYPE,Revolving loans,Pensioner,40-49,falta,Sin dato,63,4
+OCCUPATION_TYPE,Revolving loans,Pensioner,40-49,presente,Sin dato,51,4
+OCCUPATION_TYPE,Revolving loans,Pensioner,50-59,falta,Cleaning staff,2,0
+OCCUPATION_TYPE,Revolving loans,Pensioner,50-59,falta,Medicine staff,1,0
+OCCUPATION_TYPE,Revolving loans,Pensioner,50-59,falta,Sin dato,968,40
+OCCUPATION_TYPE,Revolving loans,Pensioner,50-59,presente,Sin dato,383,12
+OCCUPATION_TYPE,Revolving loans,Pensioner,60+,falta,Laborers,1,0
+OCCUPATION_TYPE,Revolving loans,Pensioner,60+,falta,Sin dato,897,26
+OCCUPATION_TYPE,Revolving loans,Pensioner,60+,presente,Sin dato,306,10
+OCCUPATION_TYPE,Revolving loans,Pensioner,<30,falta,Sin dato,4,0
+OCCUPATION_TYPE,Revolving loans,Pensioner,<30,presente,Sin dato,10,3
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,falta,Accountants,7,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,falta,Cleaning staff,6,1
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,falta,Cooking staff,9,1
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,falta,Core staff,70,4
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,falta,Drivers,5,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,falta,High skill tech staff,12,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,falta,Laborers,23,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,falta,Managers,17,1
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,falta,Medicine staff,14,1
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,falta,Otros,1,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,falta,Sales staff,1,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,falta,Security staff,1,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,falta,Sin dato,36,3
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,presente,Accountants,18,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,presente,Cooking staff,7,1
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,presente,Core staff,96,2
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,presente,Drivers,6,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,presente,High skill tech staff,7,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,presente,Laborers,18,1
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,presente,Managers,29,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,presente,Medicine staff,23,1
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,presente,Otros,12,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,presente,Sales staff,5,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,presente,Security staff,2,0
+OCCUPATION_TYPE,Revolving loans,State servant,30-39,presente,Sin dato,47,1
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,falta,Accountants,7,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,falta,Cleaning staff,2,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,falta,Cooking staff,6,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,falta,Core staff,67,5
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,falta,Drivers,6,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,falta,High skill tech staff,7,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,falta,Laborers,21,1
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,falta,Managers,27,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,falta,Medicine staff,29,5
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,falta,Otros,2,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,falta,Sales staff,1,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,falta,Security staff,6,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,falta,Sin dato,41,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,presente,Accountants,8,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,presente,Cleaning staff,2,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,presente,Cooking staff,3,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,presente,Core staff,72,1
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,presente,Drivers,5,1
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,presente,High skill tech staff,9,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,presente,Laborers,15,1
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,presente,Managers,25,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,presente,Medicine staff,15,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,presente,Otros,2,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,presente,Sales staff,1,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,presente,Security staff,1,0
+OCCUPATION_TYPE,Revolving loans,State servant,40-49,presente,Sin dato,38,1
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,falta,Accountants,9,1
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,falta,Cleaning staff,5,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,falta,Cooking staff,6,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,falta,Core staff,38,2
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,falta,Drivers,4,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,falta,High skill tech staff,12,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,falta,Laborers,11,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,falta,Managers,21,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,falta,Medicine staff,26,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,falta,Otros,1,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,falta,Security staff,2,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,falta,Sin dato,33,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,presente,Accountants,5,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,presente,Cooking staff,1,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,presente,Core staff,28,1
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,presente,Drivers,2,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,presente,High skill tech staff,6,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,presente,Laborers,3,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,presente,Managers,6,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,presente,Medicine staff,11,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,presente,Otros,1,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,presente,Security staff,3,0
+OCCUPATION_TYPE,Revolving loans,State servant,50-59,presente,Sin dato,8,0
+OCCUPATION_TYPE,Revolving loans,State servant,60+,falta,Accountants,3,0
+OCCUPATION_TYPE,Revolving loans,State servant,60+,falta,Cleaning staff,1,0
+OCCUPATION_TYPE,Revolving loans,State servant,60+,falta,Cooking staff,1,0
+OCCUPATION_TYPE,Revolving loans,State servant,60+,falta,Core staff,5,0
+OCCUPATION_TYPE,Revolving loans,State servant,60+,falta,High skill tech staff,2,0
+OCCUPATION_TYPE,Revolving loans,State servant,60+,falta,Laborers,4,0
+OCCUPATION_TYPE,Revolving loans,State servant,60+,falta,Managers,3,0
+OCCUPATION_TYPE,Revolving loans,State servant,60+,falta,Medicine staff,3,0
+OCCUPATION_TYPE,Revolving loans,State servant,60+,falta,Sin dato,5,0
+OCCUPATION_TYPE,Revolving loans,State servant,60+,presente,Accountants,1,0
+OCCUPATION_TYPE,Revolving loans,State servant,60+,presente,Core staff,3,0
+OCCUPATION_TYPE,Revolving loans,State servant,60+,presente,Managers,3,0
+OCCUPATION_TYPE,Revolving loans,State servant,60+,presente,Sin dato,2,0
+OCCUPATION_TYPE,Revolving loans,State servant,<30,falta,Accountants,10,1
+OCCUPATION_TYPE,Revolving loans,State servant,<30,falta,Cooking staff,2,1
+OCCUPATION_TYPE,Revolving loans,State servant,<30,falta,Core staff,50,0
+OCCUPATION_TYPE,Revolving loans,State servant,<30,falta,Drivers,3,1
+OCCUPATION_TYPE,Revolving loans,State servant,<30,falta,High skill tech staff,15,0
+OCCUPATION_TYPE,Revolving loans,State servant,<30,falta,Laborers,10,0
+OCCUPATION_TYPE,Revolving loans,State servant,<30,falta,Managers,5,0
+OCCUPATION_TYPE,Revolving loans,State servant,<30,falta,Medicine staff,18,2
+OCCUPATION_TYPE,Revolving loans,State servant,<30,falta,Otros,1,1
+OCCUPATION_TYPE,Revolving loans,State servant,<30,falta,Sales staff,1,0
+OCCUPATION_TYPE,Revolving loans,State servant,<30,falta,Security staff,2,1
+OCCUPATION_TYPE,Revolving loans,State servant,<30,falta,Sin dato,27,1
+OCCUPATION_TYPE,Revolving loans,State servant,<30,presente,Accountants,12,1
+OCCUPATION_TYPE,Revolving loans,State servant,<30,presente,Cooking staff,3,1
+OCCUPATION_TYPE,Revolving loans,State servant,<30,presente,Core staff,82,2
+OCCUPATION_TYPE,Revolving loans,State servant,<30,presente,Drivers,5,0
+OCCUPATION_TYPE,Revolving loans,State servant,<30,presente,High skill tech staff,17,1
+OCCUPATION_TYPE,Revolving loans,State servant,<30,presente,Laborers,12,0
+OCCUPATION_TYPE,Revolving loans,State servant,<30,presente,Managers,10,0
+OCCUPATION_TYPE,Revolving loans,State servant,<30,presente,Medicine staff,24,4
+OCCUPATION_TYPE,Revolving loans,State servant,<30,presente,Otros,11,0
+OCCUPATION_TYPE,Revolving loans,State servant,<30,presente,Sales staff,3,1
+OCCUPATION_TYPE,Revolving loans,State servant,<30,presente,Security staff,2,0
+OCCUPATION_TYPE,Revolving loans,State servant,<30,presente,Sin dato,23,0
+OCCUPATION_TYPE,Revolving loans,Working,30-39,falta,Accountants,42,2
+OCCUPATION_TYPE,Revolving loans,Working,30-39,falta,Cleaning staff,22,1
+OCCUPATION_TYPE,Revolving loans,Working,30-39,falta,Cooking staff,47,5
+OCCUPATION_TYPE,Revolving loans,Working,30-39,falta,Core staff,153,7
+OCCUPATION_TYPE,Revolving loans,Working,30-39,falta,Drivers,133,16
+OCCUPATION_TYPE,Revolving loans,Working,30-39,falta,High skill tech staff,78,4
+OCCUPATION_TYPE,Revolving loans,Working,30-39,falta,Laborers,426,29
+OCCUPATION_TYPE,Revolving loans,Working,30-39,falta,Managers,99,8
+OCCUPATION_TYPE,Revolving loans,Working,30-39,falta,Medicine staff,42,2
+OCCUPATION_TYPE,Revolving loans,Working,30-39,falta,Otros,68,10
+OCCUPATION_TYPE,Revolving loans,Working,30-39,falta,Sales staff,238,27
+OCCUPATION_TYPE,Revolving loans,Working,30-39,falta,Security staff,36,1
+OCCUPATION_TYPE,Revolving loans,Working,30-39,falta,Sin dato,258,23
+OCCUPATION_TYPE,Revolving loans,Working,30-39,presente,Accountants,116,3
+OCCUPATION_TYPE,Revolving loans,Working,30-39,presente,Cleaning staff,26,4
+OCCUPATION_TYPE,Revolving loans,Working,30-39,presente,Cooking staff,39,2
+OCCUPATION_TYPE,Revolving loans,Working,30-39,presente,Core staff,270,6
+OCCUPATION_TYPE,Revolving loans,Working,30-39,presente,Drivers,99,6
+OCCUPATION_TYPE,Revolving loans,Working,30-39,presente,High skill tech staff,142,7
+OCCUPATION_TYPE,Revolving loans,Working,30-39,presente,Laborers,536,33
+OCCUPATION_TYPE,Revolving loans,Working,30-39,presente,Managers,204,6
+OCCUPATION_TYPE,Revolving loans,Working,30-39,presente,Medicine staff,64,5
+OCCUPATION_TYPE,Revolving loans,Working,30-39,presente,Otros,86,4
+OCCUPATION_TYPE,Revolving loans,Working,30-39,presente,Sales staff,311,19
+OCCUPATION_TYPE,Revolving loans,Working,30-39,presente,Security staff,29,5
+OCCUPATION_TYPE,Revolving loans,Working,30-39,presente,Sin dato,326,22
+OCCUPATION_TYPE,Revolving loans,Working,40-49,falta,Accountants,53,1
+OCCUPATION_TYPE,Revolving loans,Working,40-49,falta,Cleaning staff,59,8
+OCCUPATION_TYPE,Revolving loans,Working,40-49,falta,Cooking staff,64,6
+OCCUPATION_TYPE,Revolving loans,Working,40-49,falta,Core staff,141,6
+OCCUPATION_TYPE,Revolving loans,Working,40-49,falta,Drivers,164,9
+OCCUPATION_TYPE,Revolving loans,Working,40-49,falta,High skill tech staff,73,3
+OCCUPATION_TYPE,Revolving loans,Working,40-49,falta,Laborers,513,40
+OCCUPATION_TYPE,Revolving loans,Working,40-49,falta,Managers,145,4
+OCCUPATION_TYPE,Revolving loans,Working,40-49,falta,Medicine staff,74,0
+OCCUPATION_TYPE,Revolving loans,Working,40-49,falta,Otros,61,1
+OCCUPATION_TYPE,Revolving loans,Working,40-49,falta,Sales staff,221,11
+OCCUPATION_TYPE,Revolving loans,Working,40-49,falta,Security staff,67,8
+OCCUPATION_TYPE,Revolving loans,Working,40-49,falta,Sin dato,295,17
+OCCUPATION_TYPE,Revolving loans,Working,40-49,presente,Accountants,90,3
+OCCUPATION_TYPE,Revolving loans,Working,40-49,presente,Cleaning staff,19,2
+OCCUPATION_TYPE,Revolving loans,Working,40-49,presente,Cooking staff,34,0
+OCCUPATION_TYPE,Revolving loans,Working,40-49,presente,Core staff,165,6
+OCCUPATION_TYPE,Revolving loans,Working,40-49,presente,Drivers,91,5
+OCCUPATION_TYPE,Revolving loans,Working,40-49,presente,High skill tech staff,66,2
+OCCUPATION_TYPE,Revolving loans,Working,40-49,presente,Laborers,338,16
+OCCUPATION_TYPE,Revolving loans,Working,40-49,presente,Managers,165,4
+OCCUPATION_TYPE,Revolving loans,Working,40-49,presente,Medicine staff,59,1
+OCCUPATION_TYPE,Revolving loans,Working,40-49,presente,Otros,46,3
+OCCUPATION_TYPE,Revolving loans,Working,40-49,presente,Sales staff,199,11
+OCCUPATION_TYPE,Revolving loans,Working,40-49,presente,Security staff,35,3
+OCCUPATION_TYPE,Revolving loans,Working,40-49,presente,Sin dato,233,17
+OCCUPATION_TYPE,Revolving loans,Working,50-59,falta,Accountants,31,0
+OCCUPATION_TYPE,Revolving loans,Working,50-59,falta,Cleaning staff,67,4
+OCCUPATION_TYPE,Revolving loans,Working,50-59,falta,Cooking staff,30,1
+OCCUPATION_TYPE,Revolving loans,Working,50-59,falta,Core staff,86,2
+OCCUPATION_TYPE,Revolving loans,Working,50-59,falta,Drivers,109,9
+OCCUPATION_TYPE,Revolving loans,Working,50-59,falta,High skill tech staff,48,1
+OCCUPATION_TYPE,Revolving loans,Working,50-59,falta,Laborers,323,23
+OCCUPATION_TYPE,Revolving loans,Working,50-59,falta,Managers,74,3
+OCCUPATION_TYPE,Revolving loans,Working,50-59,falta,Medicine staff,41,0
+OCCUPATION_TYPE,Revolving loans,Working,50-59,falta,Otros,44,2
+OCCUPATION_TYPE,Revolving loans,Working,50-59,falta,Sales staff,118,4
+OCCUPATION_TYPE,Revolving loans,Working,50-59,falta,Security staff,65,4
+OCCUPATION_TYPE,Revolving loans,Working,50-59,falta,Sin dato,198,6
+OCCUPATION_TYPE,Revolving loans,Working,50-59,presente,Accountants,29,0
+OCCUPATION_TYPE,Revolving loans,Working,50-59,presente,Cleaning staff,16,0
+OCCUPATION_TYPE,Revolving loans,Working,50-59,presente,Cooking staff,11,2
+OCCUPATION_TYPE,Revolving loans,Working,50-59,presente,Core staff,54,1
+OCCUPATION_TYPE,Revolving loans,Working,50-59,presente,Drivers,34,0
+OCCUPATION_TYPE,Revolving loans,Working,50-59,presente,High skill tech staff,38,1
+OCCUPATION_TYPE,Revolving loans,Working,50-59,presente,Laborers,114,3
+OCCUPATION_TYPE,Revolving loans,Working,50-59,presente,Managers,67,2
+OCCUPATION_TYPE,Revolving loans,Working,50-59,presente,Medicine staff,18,0
+OCCUPATION_TYPE,Revolving loans,Working,50-59,presente,Otros,20,0
+OCCUPATION_TYPE,Revolving loans,Working,50-59,presente,Sales staff,72,1
+OCCUPATION_TYPE,Revolving loans,Working,50-59,presente,Security staff,25,1
+OCCUPATION_TYPE,Revolving loans,Working,50-59,presente,Sin dato,95,2
+OCCUPATION_TYPE,Revolving loans,Working,60+,falta,Accountants,4,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,falta,Cleaning staff,19,1
+OCCUPATION_TYPE,Revolving loans,Working,60+,falta,Cooking staff,3,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,falta,Core staff,15,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,falta,Drivers,11,1
+OCCUPATION_TYPE,Revolving loans,Working,60+,falta,High skill tech staff,6,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,falta,Laborers,39,1
+OCCUPATION_TYPE,Revolving loans,Working,60+,falta,Managers,13,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,falta,Medicine staff,7,1
+OCCUPATION_TYPE,Revolving loans,Working,60+,falta,Otros,4,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,falta,Sales staff,5,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,falta,Security staff,17,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,falta,Sin dato,43,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,presente,Accountants,9,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,presente,Cleaning staff,3,1
+OCCUPATION_TYPE,Revolving loans,Working,60+,presente,Cooking staff,1,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,presente,Core staff,6,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,presente,Drivers,1,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,presente,High skill tech staff,5,1
+OCCUPATION_TYPE,Revolving loans,Working,60+,presente,Laborers,5,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,presente,Managers,11,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,presente,Medicine staff,3,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,presente,Otros,2,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,presente,Sales staff,4,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,presente,Security staff,7,0
+OCCUPATION_TYPE,Revolving loans,Working,60+,presente,Sin dato,10,0
+OCCUPATION_TYPE,Revolving loans,Working,<30,falta,Accountants,51,5
+OCCUPATION_TYPE,Revolving loans,Working,<30,falta,Cleaning staff,14,3
+OCCUPATION_TYPE,Revolving loans,Working,<30,falta,Cooking staff,45,6
+OCCUPATION_TYPE,Revolving loans,Working,<30,falta,Core staff,164,17
+OCCUPATION_TYPE,Revolving loans,Working,<30,falta,Drivers,79,7
+OCCUPATION_TYPE,Revolving loans,Working,<30,falta,High skill tech staff,55,4
+OCCUPATION_TYPE,Revolving loans,Working,<30,falta,Laborers,328,38
+OCCUPATION_TYPE,Revolving loans,Working,<30,falta,Managers,51,7
+OCCUPATION_TYPE,Revolving loans,Working,<30,falta,Medicine staff,24,3
+OCCUPATION_TYPE,Revolving loans,Working,<30,falta,Otros,85,9
+OCCUPATION_TYPE,Revolving loans,Working,<30,falta,Sales staff,317,36
+OCCUPATION_TYPE,Revolving loans,Working,<30,falta,Security staff,18,1
+OCCUPATION_TYPE,Revolving loans,Working,<30,falta,Sin dato,236,21
+OCCUPATION_TYPE,Revolving loans,Working,<30,presente,Accountants,91,3
+OCCUPATION_TYPE,Revolving loans,Working,<30,presente,Cleaning staff,7,1
+OCCUPATION_TYPE,Revolving loans,Working,<30,presente,Cooking staff,34,4
+OCCUPATION_TYPE,Revolving loans,Working,<30,presente,Core staff,292,12
+OCCUPATION_TYPE,Revolving loans,Working,<30,presente,Drivers,53,6
+OCCUPATION_TYPE,Revolving loans,Working,<30,presente,High skill tech staff,113,11
+OCCUPATION_TYPE,Revolving loans,Working,<30,presente,Laborers,351,25
+OCCUPATION_TYPE,Revolving loans,Working,<30,presente,Managers,99,4
+OCCUPATION_TYPE,Revolving loans,Working,<30,presente,Medicine staff,51,5
+OCCUPATION_TYPE,Revolving loans,Working,<30,presente,Otros,103,4
+OCCUPATION_TYPE,Revolving loans,Working,<30,presente,Sales staff,399,40
+OCCUPATION_TYPE,Revolving loans,Working,<30,presente,Security staff,13,1
+OCCUPATION_TYPE,Revolving loans,Working,<30,presente,Sin dato,319,27
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,falta,Business Entity Type 1,191,17
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,falta,Business Entity Type 2,247,32
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,falta,Business Entity Type 3,2376,243
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,falta,Construction,215,32
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,falta,Government,123,16
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,falta,Kindergarten,62,10
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,falta,Medicine,124,8
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,falta,Other,300,27
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,falta,Otros,1490,159
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,falta,School,68,1
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,falta,Self-employed,1204,154
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,falta,Trade: type 7,267,41
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,presente,Business Entity Type 1,287,22
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,presente,Business Entity Type 2,341,22
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,presente,Business Entity Type 3,3621,264
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,presente,Construction,265,26
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,presente,Government,207,8
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,presente,Kindergarten,115,8
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,presente,Medicine,149,13
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,presente,Other,449,35
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,presente,Otros,2068,130
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,presente,School,108,6
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,presente,Self-employed,1653,128
+ORGANIZATION_TYPE,Cash loans,Commercial associate,30-39,presente,Trade: type 7,339,24
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,falta,Business Entity Type 1,209,17
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,falta,Business Entity Type 2,323,28
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,falta,Business Entity Type 3,2754,221
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,falta,Construction,267,25
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,falta,Government,173,12
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,falta,Kindergarten,79,3
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,falta,Medicine,177,12
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,falta,Other,455,28
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,falta,Otros,1759,115
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,falta,School,135,9
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,falta,Self-employed,1476,126
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,falta,Trade: type 7,352,30
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,presente,Business Entity Type 1,209,16
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,presente,Business Entity Type 2,283,16
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,presente,Business Entity Type 3,2458,159
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,presente,Construction,176,11
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,presente,Government,172,12
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,presente,Kindergarten,73,2
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,presente,Medicine,158,11
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,presente,Other,410,22
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,presente,Otros,1527,93
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,presente,School,111,3
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,presente,Self-employed,1225,67
+ORGANIZATION_TYPE,Cash loans,Commercial associate,40-49,presente,Trade: type 7,288,14
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,falta,Business Entity Type 1,181,11
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,falta,Business Entity Type 2,323,17
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,falta,Business Entity Type 3,1837,107
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,falta,Construction,193,22
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,falta,Government,164,8
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,falta,Kindergarten,88,3
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,falta,Medicine,186,10
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,falta,Other,393,27
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,falta,Otros,1380,84
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,falta,School,103,6
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,falta,Self-employed,879,57
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,falta,Trade: type 7,196,19
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,presente,Business Entity Type 1,84,3
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,presente,Business Entity Type 2,104,4
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,presente,Business Entity Type 3,1055,63
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,presente,Construction,106,6
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,presente,Government,80,6
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,presente,Kindergarten,43,1
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,presente,Medicine,75,5
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,presente,Other,218,12
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,presente,Otros,660,35
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,presente,School,69,4
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,presente,Self-employed,482,47
+ORGANIZATION_TYPE,Cash loans,Commercial associate,50-59,presente,Trade: type 7,100,2
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,falta,Business Entity Type 1,28,2
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,falta,Business Entity Type 2,50,3
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,falta,Business Entity Type 3,259,15
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,falta,Construction,34,1
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,falta,Government,43,0
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,falta,Kindergarten,18,0
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,falta,Medicine,57,0
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,falta,Other,93,5
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,falta,Otros,209,12
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,falta,School,24,1
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,falta,Self-employed,82,5
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,falta,Trade: type 7,28,3
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,presente,Business Entity Type 1,11,0
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,presente,Business Entity Type 2,9,0
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,presente,Business Entity Type 3,92,2
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,presente,Construction,13,2
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,presente,Government,10,1
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,presente,Kindergarten,5,0
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,presente,Medicine,9,0
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,presente,Other,37,5
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,presente,Otros,67,4
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,presente,School,14,0
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,presente,Self-employed,32,0
+ORGANIZATION_TYPE,Cash loans,Commercial associate,60+,presente,Trade: type 7,4,0
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,falta,Business Entity Type 1,109,11
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,falta,Business Entity Type 2,144,13
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,falta,Business Entity Type 3,1293,150
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,falta,Construction,107,15
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,falta,Government,44,5
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,falta,Kindergarten,26,10
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,falta,Medicine,42,5
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,falta,Other,186,21
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,falta,Otros,1041,114
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,falta,School,30,2
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,falta,Self-employed,581,79
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,falta,Trade: type 7,139,17
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,presente,Business Entity Type 1,149,7
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,presente,Business Entity Type 2,187,13
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,presente,Business Entity Type 3,2010,172
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,presente,Construction,120,17
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,presente,Government,72,8
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,presente,Kindergarten,50,4
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,presente,Medicine,65,5
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,presente,Other,208,24
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,presente,Otros,1482,132
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,presente,School,54,3
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,presente,Self-employed,795,82
+ORGANIZATION_TYPE,Cash loans,Commercial associate,<30,presente,Trade: type 7,230,28
+ORGANIZATION_TYPE,Cash loans,Otros,30-39,falta,Business Entity Type 1,1,0
+ORGANIZATION_TYPE,Cash loans,Otros,30-39,presente,Business Entity Type 3,2,0
+ORGANIZATION_TYPE,Cash loans,Otros,30-39,presente,Medicine,1,0
+ORGANIZATION_TYPE,Cash loans,Otros,30-39,presente,XNA,2,1
+ORGANIZATION_TYPE,Cash loans,Otros,40-49,falta,Medicine,1,0
+ORGANIZATION_TYPE,Cash loans,Otros,40-49,falta,Otros,1,0
+ORGANIZATION_TYPE,Cash loans,Otros,40-49,falta,XNA,3,1
+ORGANIZATION_TYPE,Cash loans,Otros,40-49,presente,XNA,1,0
+ORGANIZATION_TYPE,Cash loans,Otros,50-59,falta,Other,1,0
+ORGANIZATION_TYPE,Cash loans,Otros,50-59,falta,Otros,1,0
+ORGANIZATION_TYPE,Cash loans,Otros,50-59,falta,XNA,1,0
+ORGANIZATION_TYPE,Cash loans,Otros,50-59,presente,School,1,0
+ORGANIZATION_TYPE,Cash loans,Otros,60+,falta,XNA,2,2
+ORGANIZATION_TYPE,Cash loans,Otros,60+,presente,XNA,1,0
+ORGANIZATION_TYPE,Cash loans,Otros,<30,falta,Otros,1,0
+ORGANIZATION_TYPE,Cash loans,Otros,<30,falta,XNA,1,1
+ORGANIZATION_TYPE,Cash loans,Pensioner,30-39,falta,XNA,193,30
+ORGANIZATION_TYPE,Cash loans,Pensioner,30-39,presente,XNA,169,16
+ORGANIZATION_TYPE,Cash loans,Pensioner,40-49,falta,XNA,833,79
+ORGANIZATION_TYPE,Cash loans,Pensioner,40-49,presente,XNA,529,41
+ORGANIZATION_TYPE,Cash loans,Pensioner,50-59,falta,XNA,12851,720
+ORGANIZATION_TYPE,Cash loans,Pensioner,50-59,presente,XNA,4576,242
+ORGANIZATION_TYPE,Cash loans,Pensioner,60+,falta,XNA,17996,919
+ORGANIZATION_TYPE,Cash loans,Pensioner,60+,presente,XNA,4170,205
+ORGANIZATION_TYPE,Cash loans,Pensioner,<30,falta,XNA,56,7
+ORGANIZATION_TYPE,Cash loans,Pensioner,<30,presente,XNA,44,7
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,falta,Business Entity Type 1,8,2
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,falta,Business Entity Type 2,21,0
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,falta,Business Entity Type 3,46,7
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,falta,Construction,9,3
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,falta,Government,292,31
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,falta,Kindergarten,184,19
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,falta,Medicine,277,21
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,falta,Other,240,21
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,falta,Otros,768,53
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,falta,School,206,18
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,falta,Self-employed,22,4
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,falta,Trade: type 7,9,0
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,presente,Business Entity Type 1,12,1
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,presente,Business Entity Type 2,35,1
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,presente,Business Entity Type 3,93,8
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,presente,Construction,5,0
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,presente,Government,448,15
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,presente,Kindergarten,336,24
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,presente,Medicine,436,41
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,presente,Other,368,23
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,presente,Otros,1048,58
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,presente,School,334,12
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,presente,Self-employed,24,0
+ORGANIZATION_TYPE,Cash loans,State servant,30-39,presente,Trade: type 7,10,1
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,falta,Business Entity Type 1,10,0
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,falta,Business Entity Type 2,33,2
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,falta,Business Entity Type 3,64,8
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,falta,Construction,7,0
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,falta,Government,355,18
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,falta,Kindergarten,245,8
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,falta,Medicine,438,29
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,falta,Other,353,16
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,falta,Otros,680,46
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,falta,School,346,25
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,falta,Self-employed,24,3
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,falta,Trade: type 7,4,0
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,presente,Business Entity Type 1,14,0
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,presente,Business Entity Type 2,24,2
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,presente,Business Entity Type 3,72,5
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,presente,Construction,12,1
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,presente,Government,303,18
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,presente,Kindergarten,212,9
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,presente,Medicine,327,16
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,presente,Other,286,14
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,presente,Otros,653,35
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,presente,School,380,9
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,presente,Self-employed,16,0
+ORGANIZATION_TYPE,Cash loans,State servant,40-49,presente,Trade: type 7,9,0
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,falta,Business Entity Type 1,9,1
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,falta,Business Entity Type 2,27,0
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,falta,Business Entity Type 3,61,4
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,falta,Construction,8,0
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,falta,Government,305,15
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,falta,Kindergarten,169,10
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,falta,Medicine,376,18
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,falta,Other,262,8
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,falta,Otros,411,14
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,falta,School,286,14
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,falta,Self-employed,6,1
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,falta,Trade: type 7,6,0
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,presente,Business Entity Type 1,4,0
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,presente,Business Entity Type 2,13,1
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,presente,Business Entity Type 3,29,1
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,presente,Construction,4,0
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,presente,Government,164,5
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,presente,Kindergarten,84,4
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,presente,Medicine,168,3
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,presente,Other,195,9
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,presente,Otros,251,7
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,presente,School,212,8
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,presente,Self-employed,4,0
+ORGANIZATION_TYPE,Cash loans,State servant,50-59,presente,Trade: type 7,3,0
+ORGANIZATION_TYPE,Cash loans,State servant,60+,falta,Business Entity Type 1,1,0
+ORGANIZATION_TYPE,Cash loans,State servant,60+,falta,Business Entity Type 2,10,0
+ORGANIZATION_TYPE,Cash loans,State servant,60+,falta,Business Entity Type 3,5,0
+ORGANIZATION_TYPE,Cash loans,State servant,60+,falta,Construction,4,0
+ORGANIZATION_TYPE,Cash loans,State servant,60+,falta,Government,52,2
+ORGANIZATION_TYPE,Cash loans,State servant,60+,falta,Kindergarten,36,2
+ORGANIZATION_TYPE,Cash loans,State servant,60+,falta,Medicine,122,3
+ORGANIZATION_TYPE,Cash loans,State servant,60+,falta,Other,58,2
+ORGANIZATION_TYPE,Cash loans,State servant,60+,falta,Otros,79,3
+ORGANIZATION_TYPE,Cash loans,State servant,60+,falta,School,71,2
+ORGANIZATION_TYPE,Cash loans,State servant,60+,falta,Self-employed,1,0
+ORGANIZATION_TYPE,Cash loans,State servant,60+,falta,Trade: type 7,3,0
+ORGANIZATION_TYPE,Cash loans,State servant,60+,presente,Business Entity Type 3,6,0
+ORGANIZATION_TYPE,Cash loans,State servant,60+,presente,Construction,2,0
+ORGANIZATION_TYPE,Cash loans,State servant,60+,presente,Government,23,2
+ORGANIZATION_TYPE,Cash loans,State servant,60+,presente,Kindergarten,9,1
+ORGANIZATION_TYPE,Cash loans,State servant,60+,presente,Medicine,17,0
+ORGANIZATION_TYPE,Cash loans,State servant,60+,presente,Other,17,0
+ORGANIZATION_TYPE,Cash loans,State servant,60+,presente,Otros,35,4
+ORGANIZATION_TYPE,Cash loans,State servant,60+,presente,School,32,0
+ORGANIZATION_TYPE,Cash loans,State servant,<30,falta,Business Entity Type 1,3,0
+ORGANIZATION_TYPE,Cash loans,State servant,<30,falta,Business Entity Type 2,10,1
+ORGANIZATION_TYPE,Cash loans,State servant,<30,falta,Business Entity Type 3,31,1
+ORGANIZATION_TYPE,Cash loans,State servant,<30,falta,Government,91,9
+ORGANIZATION_TYPE,Cash loans,State servant,<30,falta,Kindergarten,64,10
+ORGANIZATION_TYPE,Cash loans,State servant,<30,falta,Medicine,98,12
+ORGANIZATION_TYPE,Cash loans,State servant,<30,falta,Other,92,10
+ORGANIZATION_TYPE,Cash loans,State servant,<30,falta,Otros,382,37
+ORGANIZATION_TYPE,Cash loans,State servant,<30,falta,School,78,3
+ORGANIZATION_TYPE,Cash loans,State servant,<30,falta,Self-employed,7,1
+ORGANIZATION_TYPE,Cash loans,State servant,<30,falta,Trade: type 7,7,2
+ORGANIZATION_TYPE,Cash loans,State servant,<30,presente,Business Entity Type 1,1,0
+ORGANIZATION_TYPE,Cash loans,State servant,<30,presente,Business Entity Type 2,15,1
+ORGANIZATION_TYPE,Cash loans,State servant,<30,presente,Business Entity Type 3,50,9
+ORGANIZATION_TYPE,Cash loans,State servant,<30,presente,Construction,2,0
+ORGANIZATION_TYPE,Cash loans,State servant,<30,presente,Government,191,14
+ORGANIZATION_TYPE,Cash loans,State servant,<30,presente,Kindergarten,132,11
+ORGANIZATION_TYPE,Cash loans,State servant,<30,presente,Medicine,157,11
+ORGANIZATION_TYPE,Cash loans,State servant,<30,presente,Other,153,10
+ORGANIZATION_TYPE,Cash loans,State servant,<30,presente,Otros,551,42
+ORGANIZATION_TYPE,Cash loans,State servant,<30,presente,School,129,10
+ORGANIZATION_TYPE,Cash loans,State servant,<30,presente,Self-employed,13,4
+ORGANIZATION_TYPE,Cash loans,State servant,<30,presente,Trade: type 7,7,1
+ORGANIZATION_TYPE,Cash loans,Working,30-39,falta,Business Entity Type 1,432,48
+ORGANIZATION_TYPE,Cash loans,Working,30-39,falta,Business Entity Type 2,829,115
+ORGANIZATION_TYPE,Cash loans,Working,30-39,falta,Business Entity Type 3,4633,650
+ORGANIZATION_TYPE,Cash loans,Working,30-39,falta,Construction,535,87
+ORGANIZATION_TYPE,Cash loans,Working,30-39,falta,Government,501,60
+ORGANIZATION_TYPE,Cash loans,Working,30-39,falta,Kindergarten,438,35
+ORGANIZATION_TYPE,Cash loans,Working,30-39,falta,Medicine,578,60
+ORGANIZATION_TYPE,Cash loans,Working,30-39,falta,Other,973,107
+ORGANIZATION_TYPE,Cash loans,Working,30-39,falta,Otros,3832,470
+ORGANIZATION_TYPE,Cash loans,Working,30-39,falta,School,474,54
+ORGANIZATION_TYPE,Cash loans,Working,30-39,falta,Self-employed,3053,402
+ORGANIZATION_TYPE,Cash loans,Working,30-39,falta,Trade: type 7,563,64
+ORGANIZATION_TYPE,Cash loans,Working,30-39,presente,Business Entity Type 1,463,34
+ORGANIZATION_TYPE,Cash loans,Working,30-39,presente,Business Entity Type 2,936,90
+ORGANIZATION_TYPE,Cash loans,Working,30-39,presente,Business Entity Type 3,5689,584
+ORGANIZATION_TYPE,Cash loans,Working,30-39,presente,Construction,572,64
+ORGANIZATION_TYPE,Cash loans,Working,30-39,presente,Government,791,56
+ORGANIZATION_TYPE,Cash loans,Working,30-39,presente,Kindergarten,610,46
+ORGANIZATION_TYPE,Cash loans,Working,30-39,presente,Medicine,767,50
+ORGANIZATION_TYPE,Cash loans,Working,30-39,presente,Other,1148,97
+ORGANIZATION_TYPE,Cash loans,Working,30-39,presente,Otros,4781,433
+ORGANIZATION_TYPE,Cash loans,Working,30-39,presente,School,592,45
+ORGANIZATION_TYPE,Cash loans,Working,30-39,presente,Self-employed,3741,392
+ORGANIZATION_TYPE,Cash loans,Working,30-39,presente,Trade: type 7,667,75
+ORGANIZATION_TYPE,Cash loans,Working,40-49,falta,Business Entity Type 1,433,36
+ORGANIZATION_TYPE,Cash loans,Working,40-49,falta,Business Entity Type 2,918,79
+ORGANIZATION_TYPE,Cash loans,Working,40-49,falta,Business Entity Type 3,4978,537
+ORGANIZATION_TYPE,Cash loans,Working,40-49,falta,Construction,602,91
+ORGANIZATION_TYPE,Cash loans,Working,40-49,falta,Government,772,54
+ORGANIZATION_TYPE,Cash loans,Working,40-49,falta,Kindergarten,485,33
+ORGANIZATION_TYPE,Cash loans,Working,40-49,falta,Medicine,862,58
+ORGANIZATION_TYPE,Cash loans,Working,40-49,falta,Other,1315,119
+ORGANIZATION_TYPE,Cash loans,Working,40-49,falta,Otros,4600,429
+ORGANIZATION_TYPE,Cash loans,Working,40-49,falta,School,672,46
+ORGANIZATION_TYPE,Cash loans,Working,40-49,falta,Self-employed,3396,363
+ORGANIZATION_TYPE,Cash loans,Working,40-49,falta,Trade: type 7,638,62
+ORGANIZATION_TYPE,Cash loans,Working,40-49,presente,Business Entity Type 1,333,24
+ORGANIZATION_TYPE,Cash loans,Working,40-49,presente,Business Entity Type 2,595,42
+ORGANIZATION_TYPE,Cash loans,Working,40-49,presente,Business Entity Type 3,3753,308
+ORGANIZATION_TYPE,Cash loans,Working,40-49,presente,Construction,418,37
+ORGANIZATION_TYPE,Cash loans,Working,40-49,presente,Government,580,39
+ORGANIZATION_TYPE,Cash loans,Working,40-49,presente,Kindergarten,388,17
+ORGANIZATION_TYPE,Cash loans,Working,40-49,presente,Medicine,683,44
+ORGANIZATION_TYPE,Cash loans,Working,40-49,presente,Other,939,60
+ORGANIZATION_TYPE,Cash loans,Working,40-49,presente,Otros,3248,214
+ORGANIZATION_TYPE,Cash loans,Working,40-49,presente,School,571,31
+ORGANIZATION_TYPE,Cash loans,Working,40-49,presente,Self-employed,2518,224
+ORGANIZATION_TYPE,Cash loans,Working,40-49,presente,Trade: type 7,460,34
+ORGANIZATION_TYPE,Cash loans,Working,50-59,falta,Business Entity Type 1,341,20
+ORGANIZATION_TYPE,Cash loans,Working,50-59,falta,Business Entity Type 2,700,51
+ORGANIZATION_TYPE,Cash loans,Working,50-59,falta,Business Entity Type 3,3392,287
+ORGANIZATION_TYPE,Cash loans,Working,50-59,falta,Construction,405,55
+ORGANIZATION_TYPE,Cash loans,Working,50-59,falta,Government,696,48
+ORGANIZATION_TYPE,Cash loans,Working,50-59,falta,Kindergarten,362,18
+ORGANIZATION_TYPE,Cash loans,Working,50-59,falta,Medicine,747,43
+ORGANIZATION_TYPE,Cash loans,Working,50-59,falta,Other,1152,87
+ORGANIZATION_TYPE,Cash loans,Working,50-59,falta,Otros,3499,273
+ORGANIZATION_TYPE,Cash loans,Working,50-59,falta,School,557,22
+ORGANIZATION_TYPE,Cash loans,Working,50-59,falta,Self-employed,2011,187
+ORGANIZATION_TYPE,Cash loans,Working,50-59,falta,Trade: type 7,437,38
+ORGANIZATION_TYPE,Cash loans,Working,50-59,presente,Business Entity Type 1,137,10
+ORGANIZATION_TYPE,Cash loans,Working,50-59,presente,Business Entity Type 2,278,12
+ORGANIZATION_TYPE,Cash loans,Working,50-59,presente,Business Entity Type 3,1590,110
+ORGANIZATION_TYPE,Cash loans,Working,50-59,presente,Construction,189,16
+ORGANIZATION_TYPE,Cash loans,Working,50-59,presente,Government,303,15
+ORGANIZATION_TYPE,Cash loans,Working,50-59,presente,Kindergarten,174,5
+ORGANIZATION_TYPE,Cash loans,Working,50-59,presente,Medicine,314,11
+ORGANIZATION_TYPE,Cash loans,Working,50-59,presente,Other,497,21
+ORGANIZATION_TYPE,Cash loans,Working,50-59,presente,Otros,1480,87
+ORGANIZATION_TYPE,Cash loans,Working,50-59,presente,School,309,14
+ORGANIZATION_TYPE,Cash loans,Working,50-59,presente,Self-employed,882,62
+ORGANIZATION_TYPE,Cash loans,Working,50-59,presente,Trade: type 7,187,12
+ORGANIZATION_TYPE,Cash loans,Working,60+,falta,Business Entity Type 1,42,2
+ORGANIZATION_TYPE,Cash loans,Working,60+,falta,Business Entity Type 2,98,5
+ORGANIZATION_TYPE,Cash loans,Working,60+,falta,Business Entity Type 3,357,21
+ORGANIZATION_TYPE,Cash loans,Working,60+,falta,Construction,48,2
+ORGANIZATION_TYPE,Cash loans,Working,60+,falta,Government,112,5
+ORGANIZATION_TYPE,Cash loans,Working,60+,falta,Kindergarten,97,3
+ORGANIZATION_TYPE,Cash loans,Working,60+,falta,Medicine,190,9
+ORGANIZATION_TYPE,Cash loans,Working,60+,falta,Other,206,6
+ORGANIZATION_TYPE,Cash loans,Working,60+,falta,Otros,431,18
+ORGANIZATION_TYPE,Cash loans,Working,60+,falta,School,139,7
+ORGANIZATION_TYPE,Cash loans,Working,60+,falta,Self-employed,172,13
+ORGANIZATION_TYPE,Cash loans,Working,60+,falta,Trade: type 7,30,5
+ORGANIZATION_TYPE,Cash loans,Working,60+,presente,Business Entity Type 1,10,0
+ORGANIZATION_TYPE,Cash loans,Working,60+,presente,Business Entity Type 2,26,1
+ORGANIZATION_TYPE,Cash loans,Working,60+,presente,Business Entity Type 3,136,7
+ORGANIZATION_TYPE,Cash loans,Working,60+,presente,Construction,13,2
+ORGANIZATION_TYPE,Cash loans,Working,60+,presente,Government,27,2
+ORGANIZATION_TYPE,Cash loans,Working,60+,presente,Kindergarten,20,0
+ORGANIZATION_TYPE,Cash loans,Working,60+,presente,Medicine,46,2
+ORGANIZATION_TYPE,Cash loans,Working,60+,presente,Other,58,3
+ORGANIZATION_TYPE,Cash loans,Working,60+,presente,Otros,113,6
+ORGANIZATION_TYPE,Cash loans,Working,60+,presente,School,50,1
+ORGANIZATION_TYPE,Cash loans,Working,60+,presente,Self-employed,52,3
+ORGANIZATION_TYPE,Cash loans,Working,60+,presente,Trade: type 7,17,0
+ORGANIZATION_TYPE,Cash loans,Working,<30,falta,Business Entity Type 1,239,40
+ORGANIZATION_TYPE,Cash loans,Working,<30,falta,Business Entity Type 2,416,62
+ORGANIZATION_TYPE,Cash loans,Working,<30,falta,Business Entity Type 3,2599,406
+ORGANIZATION_TYPE,Cash loans,Working,<30,falta,Construction,296,48
+ORGANIZATION_TYPE,Cash loans,Working,<30,falta,Government,190,26
+ORGANIZATION_TYPE,Cash loans,Working,<30,falta,Kindergarten,173,35
+ORGANIZATION_TYPE,Cash loans,Working,<30,falta,Medicine,194,28
+ORGANIZATION_TYPE,Cash loans,Working,<30,falta,Other,400,66
+ORGANIZATION_TYPE,Cash loans,Working,<30,falta,Otros,2091,284
+ORGANIZATION_TYPE,Cash loans,Working,<30,falta,School,135,13
+ORGANIZATION_TYPE,Cash loans,Working,<30,falta,Self-employed,1324,234
+ORGANIZATION_TYPE,Cash loans,Working,<30,falta,Trade: type 7,277,39
+ORGANIZATION_TYPE,Cash loans,Working,<30,presente,Business Entity Type 1,289,37
+ORGANIZATION_TYPE,Cash loans,Working,<30,presente,Business Entity Type 2,482,62
+ORGANIZATION_TYPE,Cash loans,Working,<30,presente,Business Entity Type 3,3293,366
+ORGANIZATION_TYPE,Cash loans,Working,<30,presente,Construction,266,45
+ORGANIZATION_TYPE,Cash loans,Working,<30,presente,Government,299,27
+ORGANIZATION_TYPE,Cash loans,Working,<30,presente,Kindergarten,272,44
+ORGANIZATION_TYPE,Cash loans,Working,<30,presente,Medicine,295,39
+ORGANIZATION_TYPE,Cash loans,Working,<30,presente,Other,544,48
+ORGANIZATION_TYPE,Cash loans,Working,<30,presente,Otros,2867,320
+ORGANIZATION_TYPE,Cash loans,Working,<30,presente,School,229,19
+ORGANIZATION_TYPE,Cash loans,Working,<30,presente,Self-employed,1791,239
+ORGANIZATION_TYPE,Cash loans,Working,<30,presente,Trade: type 7,366,43
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Business Entity Type 1,42,2
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Business Entity Type 2,38,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Business Entity Type 3,313,24
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Construction,23,2
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Government,13,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Kindergarten,7,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Medicine,4,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Other,52,5
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Otros,192,10
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,falta,School,12,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Self-employed,132,7
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,falta,Trade: type 7,36,2
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Business Entity Type 1,40,2
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Business Entity Type 2,41,3
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Business Entity Type 3,412,12
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Construction,31,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Government,26,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Kindergarten,13,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Medicine,19,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Other,43,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Otros,277,7
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,presente,School,12,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Self-employed,164,8
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,30-39,presente,Trade: type 7,41,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Business Entity Type 1,34,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Business Entity Type 2,45,2
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Business Entity Type 3,287,15
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Construction,28,3
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Government,14,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Kindergarten,8,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Medicine,17,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Other,42,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Otros,173,4
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,falta,School,16,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Self-employed,159,9
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,falta,Trade: type 7,31,2
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Business Entity Type 1,29,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Business Entity Type 2,29,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Business Entity Type 3,285,6
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Construction,21,4
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Government,12,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Kindergarten,6,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Medicine,24,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Other,45,3
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Otros,187,7
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,presente,School,12,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Self-employed,125,5
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,40-49,presente,Trade: type 7,19,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Business Entity Type 1,21,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Business Entity Type 2,32,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Business Entity Type 3,206,5
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Construction,12,3
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Government,16,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Kindergarten,6,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Medicine,13,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Other,43,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Otros,139,2
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,falta,School,9,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Self-employed,82,6
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,falta,Trade: type 7,14,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Business Entity Type 1,15,2
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Business Entity Type 2,15,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Business Entity Type 3,111,2
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Construction,10,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Government,10,2
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Kindergarten,1,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Medicine,8,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Other,20,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Otros,64,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,presente,School,6,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Self-employed,61,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,50-59,presente,Trade: type 7,8,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,falta,Business Entity Type 1,3,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,falta,Business Entity Type 2,6,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,falta,Business Entity Type 3,26,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,falta,Construction,2,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,falta,Government,5,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,falta,Kindergarten,1,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,falta,Medicine,2,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,falta,Other,9,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,falta,Otros,24,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,falta,School,5,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,falta,Self-employed,11,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,falta,Trade: type 7,6,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,presente,Business Entity Type 1,2,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,presente,Business Entity Type 2,2,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,presente,Business Entity Type 3,12,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,presente,Construction,4,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,presente,Medicine,2,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,presente,Other,5,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,presente,Otros,9,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,presente,School,1,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,60+,presente,Self-employed,9,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,falta,Business Entity Type 1,24,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,falta,Business Entity Type 2,28,2
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,falta,Business Entity Type 3,254,22
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,falta,Construction,12,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,falta,Government,9,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,falta,Kindergarten,3,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,falta,Medicine,12,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,falta,Other,31,5
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,falta,Otros,193,17
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,falta,School,7,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,falta,Self-employed,92,9
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,falta,Trade: type 7,36,3
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,presente,Business Entity Type 1,31,2
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,presente,Business Entity Type 2,35,2
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,presente,Business Entity Type 3,362,22
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,presente,Construction,21,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,presente,Government,10,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,presente,Kindergarten,20,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,presente,Medicine,25,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,presente,Other,29,1
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,presente,Otros,276,24
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,presente,School,7,0
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,presente,Self-employed,126,8
+ORGANIZATION_TYPE,Revolving loans,Commercial associate,<30,presente,Trade: type 7,22,2
+ORGANIZATION_TYPE,Revolving loans,Otros,30-39,falta,Otros,1,0
+ORGANIZATION_TYPE,Revolving loans,Otros,30-39,falta,XNA,1,0
+ORGANIZATION_TYPE,Revolving loans,Otros,40-49,presente,Self-employed,3,0
+ORGANIZATION_TYPE,Revolving loans,Otros,40-49,presente,XNA,2,0
+ORGANIZATION_TYPE,Revolving loans,Otros,50-59,falta,Self-employed,3,0
+ORGANIZATION_TYPE,Revolving loans,Otros,50-59,falta,XNA,1,0
+ORGANIZATION_TYPE,Revolving loans,Otros,50-59,presente,Government,1,0
+ORGANIZATION_TYPE,Revolving loans,Otros,50-59,presente,Self-employed,1,0
+ORGANIZATION_TYPE,Revolving loans,Otros,60+,presente,Business Entity Type 1,1,0
+ORGANIZATION_TYPE,Revolving loans,Otros,<30,falta,Self-employed,1,0
+ORGANIZATION_TYPE,Revolving loans,Otros,<30,falta,XNA,2,0
+ORGANIZATION_TYPE,Revolving loans,Otros,<30,presente,Business Entity Type 3,1,0
+ORGANIZATION_TYPE,Revolving loans,Otros,<30,presente,Otros,1,0
+ORGANIZATION_TYPE,Revolving loans,Pensioner,30-39,falta,XNA,19,0
+ORGANIZATION_TYPE,Revolving loans,Pensioner,30-39,presente,XNA,12,0
+ORGANIZATION_TYPE,Revolving loans,Pensioner,40-49,falta,Otros,1,0
+ORGANIZATION_TYPE,Revolving loans,Pensioner,40-49,falta,XNA,62,4
+ORGANIZATION_TYPE,Revolving loans,Pensioner,40-49,presente,XNA,51,4
+ORGANIZATION_TYPE,Revolving loans,Pensioner,50-59,falta,Business Entity Type 2,1,0
+ORGANIZATION_TYPE,Revolving loans,Pensioner,50-59,falta,Business Entity Type 3,1,0
+ORGANIZATION_TYPE,Revolving loans,Pensioner,50-59,falta,Medicine,1,0
+ORGANIZATION_TYPE,Revolving loans,Pensioner,50-59,falta,Otros,1,0
+ORGANIZATION_TYPE,Revolving loans,Pensioner,50-59,falta,School,1,0
+ORGANIZATION_TYPE,Revolving loans,Pensioner,50-59,falta,Trade: type 7,1,0
+ORGANIZATION_TYPE,Revolving loans,Pensioner,50-59,falta,XNA,965,40
+ORGANIZATION_TYPE,Revolving loans,Pensioner,50-59,presente,XNA,383,12
+ORGANIZATION_TYPE,Revolving loans,Pensioner,60+,falta,Business Entity Type 3,1,0
+ORGANIZATION_TYPE,Revolving loans,Pensioner,60+,falta,XNA,897,26
+ORGANIZATION_TYPE,Revolving loans,Pensioner,60+,presente,XNA,306,10
+ORGANIZATION_TYPE,Revolving loans,Pensioner,<30,falta,XNA,4,0
+ORGANIZATION_TYPE,Revolving loans,Pensioner,<30,presente,XNA,10,3
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,falta,Business Entity Type 3,6,0
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,falta,Government,33,0
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,falta,Kindergarten,17,2
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,falta,Medicine,17,2
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,falta,Other,20,0
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,falta,Otros,86,4
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,falta,School,22,3
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,falta,Trade: type 7,1,0
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,presente,Business Entity Type 1,1,0
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,presente,Business Entity Type 2,2,0
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,presente,Business Entity Type 3,12,0
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,presente,Construction,1,0
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,presente,Government,33,1
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,presente,Kindergarten,17,0
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,presente,Medicine,34,1
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,presente,Other,37,1
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,presente,Otros,107,2
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,presente,School,24,1
+ORGANIZATION_TYPE,Revolving loans,State servant,30-39,presente,Self-employed,2,0
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,falta,Business Entity Type 1,1,0
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,falta,Business Entity Type 2,2,0
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,falta,Business Entity Type 3,5,0
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,falta,Construction,1,0
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,falta,Government,37,3
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,falta,Kindergarten,22,1
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,falta,Medicine,35,4
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,falta,Other,29,0
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,falta,Otros,61,2
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,falta,School,27,1
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,falta,Self-employed,2,0
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,presente,Business Entity Type 2,3,0
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,presente,Business Entity Type 3,6,1
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,presente,Government,21,1
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,presente,Kindergarten,13,0
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,presente,Medicine,28,0
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,presente,Other,29,1
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,presente,Otros,60,0
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,presente,School,33,1
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,presente,Self-employed,2,0
+ORGANIZATION_TYPE,Revolving loans,State servant,40-49,presente,Trade: type 7,1,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,falta,Business Entity Type 1,1,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,falta,Business Entity Type 2,3,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,falta,Business Entity Type 3,7,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,falta,Government,22,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,falta,Kindergarten,8,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,falta,Medicine,35,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,falta,Other,21,1
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,falta,Otros,42,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,falta,School,29,2
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,presente,Business Entity Type 2,2,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,presente,Business Entity Type 3,3,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,presente,Government,15,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,presente,Kindergarten,5,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,presente,Medicine,14,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,presente,Other,6,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,presente,Otros,18,0
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,presente,School,10,1
+ORGANIZATION_TYPE,Revolving loans,State servant,50-59,presente,Self-employed,1,0
+ORGANIZATION_TYPE,Revolving loans,State servant,60+,falta,Business Entity Type 3,1,0
+ORGANIZATION_TYPE,Revolving loans,State servant,60+,falta,Government,6,0
+ORGANIZATION_TYPE,Revolving loans,State servant,60+,falta,Kindergarten,3,0
+ORGANIZATION_TYPE,Revolving loans,State servant,60+,falta,Medicine,5,0
+ORGANIZATION_TYPE,Revolving loans,State servant,60+,falta,Other,4,0
+ORGANIZATION_TYPE,Revolving loans,State servant,60+,falta,Otros,6,0
+ORGANIZATION_TYPE,Revolving loans,State servant,60+,falta,School,2,0
+ORGANIZATION_TYPE,Revolving loans,State servant,60+,presente,Government,3,0
+ORGANIZATION_TYPE,Revolving loans,State servant,60+,presente,Other,4,0
+ORGANIZATION_TYPE,Revolving loans,State servant,60+,presente,Otros,1,0
+ORGANIZATION_TYPE,Revolving loans,State servant,60+,presente,School,1,0
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,falta,Business Entity Type 1,1,0
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,falta,Business Entity Type 2,3,0
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,falta,Business Entity Type 3,7,0
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,falta,Government,17,1
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,falta,Kindergarten,12,2
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,falta,Medicine,21,3
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,falta,Other,19,1
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,falta,Otros,52,1
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,falta,School,12,0
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,presente,Business Entity Type 1,3,0
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,presente,Business Entity Type 3,6,0
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,presente,Government,33,3
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,presente,Kindergarten,24,1
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,presente,Medicine,36,4
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,presente,Other,18,0
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,presente,Otros,67,1
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,presente,School,14,1
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,presente,Self-employed,2,0
+ORGANIZATION_TYPE,Revolving loans,State servant,<30,presente,Trade: type 7,1,0
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,falta,Business Entity Type 1,45,2
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,falta,Business Entity Type 2,88,6
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,falta,Business Entity Type 3,433,33
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,falta,Construction,46,5
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,falta,Government,54,5
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,falta,Kindergarten,45,6
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,falta,Medicine,60,2
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,falta,Other,99,9
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,falta,Otros,384,24
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,falta,School,25,2
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,falta,Self-employed,313,37
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,falta,Trade: type 7,50,4
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,presente,Business Entity Type 1,56,3
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,presente,Business Entity Type 2,110,6
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,presente,Business Entity Type 3,666,42
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,presente,Construction,62,5
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,presente,Government,73,2
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,presente,Kindergarten,67,0
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,presente,Medicine,77,7
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,presente,Other,127,3
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,presente,Otros,527,23
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,presente,School,55,4
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,presente,Self-employed,378,27
+ORGANIZATION_TYPE,Revolving loans,Working,30-39,presente,Trade: type 7,50,0
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,falta,Business Entity Type 1,46,3
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,falta,Business Entity Type 2,114,10
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,falta,Business Entity Type 3,469,29
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,falta,Construction,60,1
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,falta,Government,54,2
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,falta,Kindergarten,45,0
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,falta,Medicine,96,0
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,falta,Other,128,3
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,falta,Otros,473,30
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,falta,School,69,3
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,falta,Self-employed,316,29
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,falta,Trade: type 7,60,4
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,presente,Business Entity Type 1,39,3
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,presente,Business Entity Type 2,69,4
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,presente,Business Entity Type 3,414,18
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,presente,Construction,43,0
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,presente,Government,62,4
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,presente,Kindergarten,32,1
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,presente,Medicine,72,1
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,presente,Other,83,2
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,presente,Otros,346,19
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,presente,School,63,3
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,presente,Self-employed,254,12
+ORGANIZATION_TYPE,Revolving loans,Working,40-49,presente,Trade: type 7,63,6
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,falta,Business Entity Type 1,33,0
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,falta,Business Entity Type 2,61,2
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,falta,Business Entity Type 3,312,18
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,falta,Construction,37,2
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,falta,Government,63,3
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,falta,Kindergarten,27,0
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,falta,Medicine,62,2
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,falta,Other,92,3
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,falta,Otros,294,12
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,falta,School,56,3
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,falta,Self-employed,160,12
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,falta,Trade: type 7,37,2
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,presente,Business Entity Type 1,13,0
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,presente,Business Entity Type 2,41,0
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,presente,Business Entity Type 3,137,5
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,presente,Construction,14,0
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,presente,Government,30,1
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,presente,Kindergarten,15,0
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,presente,Medicine,27,0
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,presente,Other,55,1
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,presente,Otros,114,4
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,presente,School,29,0
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,presente,Self-employed,94,2
+ORGANIZATION_TYPE,Revolving loans,Working,50-59,presente,Trade: type 7,24,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,falta,Business Entity Type 1,4,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,falta,Business Entity Type 2,11,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,falta,Business Entity Type 3,41,1
+ORGANIZATION_TYPE,Revolving loans,Working,60+,falta,Construction,3,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,falta,Government,8,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,falta,Kindergarten,4,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,falta,Medicine,14,1
+ORGANIZATION_TYPE,Revolving loans,Working,60+,falta,Other,19,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,falta,Otros,51,1
+ORGANIZATION_TYPE,Revolving loans,Working,60+,falta,School,19,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,falta,Self-employed,8,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,falta,Trade: type 7,4,1
+ORGANIZATION_TYPE,Revolving loans,Working,60+,presente,Business Entity Type 1,1,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,presente,Business Entity Type 2,4,1
+ORGANIZATION_TYPE,Revolving loans,Working,60+,presente,Business Entity Type 3,17,1
+ORGANIZATION_TYPE,Revolving loans,Working,60+,presente,Construction,3,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,presente,Government,4,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,presente,Medicine,5,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,presente,Other,8,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,presente,Otros,13,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,presente,School,5,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,presente,Self-employed,5,0
+ORGANIZATION_TYPE,Revolving loans,Working,60+,presente,Trade: type 7,2,0
+ORGANIZATION_TYPE,Revolving loans,Working,<30,falta,Business Entity Type 1,35,4
+ORGANIZATION_TYPE,Revolving loans,Working,<30,falta,Business Entity Type 2,79,7
+ORGANIZATION_TYPE,Revolving loans,Working,<30,falta,Business Entity Type 3,455,36
+ORGANIZATION_TYPE,Revolving loans,Working,<30,falta,Construction,33,6
+ORGANIZATION_TYPE,Revolving loans,Working,<30,falta,Government,29,3
+ORGANIZATION_TYPE,Revolving loans,Working,<30,falta,Kindergarten,35,5
+ORGANIZATION_TYPE,Revolving loans,Working,<30,falta,Medicine,28,3
+ORGANIZATION_TYPE,Revolving loans,Working,<30,falta,Other,69,8
+ORGANIZATION_TYPE,Revolving loans,Working,<30,falta,Otros,373,38
+ORGANIZATION_TYPE,Revolving loans,Working,<30,falta,School,30,2
+ORGANIZATION_TYPE,Revolving loans,Working,<30,falta,Self-employed,257,40
+ORGANIZATION_TYPE,Revolving loans,Working,<30,falta,Trade: type 7,44,5
+ORGANIZATION_TYPE,Revolving loans,Working,<30,presente,Business Entity Type 1,59,3
+ORGANIZATION_TYPE,Revolving loans,Working,<30,presente,Business Entity Type 2,90,6
+ORGANIZATION_TYPE,Revolving loans,Working,<30,presente,Business Entity Type 3,534,40
+ORGANIZATION_TYPE,Revolving loans,Working,<30,presente,Construction,39,3
+ORGANIZATION_TYPE,Revolving loans,Working,<30,presente,Government,45,3
+ORGANIZATION_TYPE,Revolving loans,Working,<30,presente,Kindergarten,47,0
+ORGANIZATION_TYPE,Revolving loans,Working,<30,presente,Medicine,56,6
+ORGANIZATION_TYPE,Revolving loans,Working,<30,presente,Other,115,12
+ORGANIZATION_TYPE,Revolving loans,Working,<30,presente,Otros,480,32
+ORGANIZATION_TYPE,Revolving loans,Working,<30,presente,School,47,1
+ORGANIZATION_TYPE,Revolving loans,Working,<30,presente,Self-employed,343,33
+ORGANIZATION_TYPE,Revolving loans,Working,<30,presente,Trade: type 7,70,4
+NAME_INCOME_TYPE,Cash loans,Commercial associate,30-39,falta,Commercial associate,6667,740
+NAME_INCOME_TYPE,Cash loans,Commercial associate,30-39,presente,Commercial associate,9602,686
+NAME_INCOME_TYPE,Cash loans,Commercial associate,40-49,falta,Commercial associate,8159,626
+NAME_INCOME_TYPE,Cash loans,Commercial associate,40-49,presente,Commercial associate,7090,426
+NAME_INCOME_TYPE,Cash loans,Commercial associate,50-59,falta,Commercial associate,5923,371
+NAME_INCOME_TYPE,Cash loans,Commercial associate,50-59,presente,Commercial associate,3076,188
+NAME_INCOME_TYPE,Cash loans,Commercial associate,60+,falta,Commercial associate,925,47
+NAME_INCOME_TYPE,Cash loans,Commercial associate,60+,presente,Commercial associate,303,14
+NAME_INCOME_TYPE,Cash loans,Commercial associate,<30,falta,Commercial associate,3742,442
+NAME_INCOME_TYPE,Cash loans,Commercial associate,<30,presente,Commercial associate,5422,495
+NAME_INCOME_TYPE,Cash loans,Otros,30-39,falta,Student,1,0
+NAME_INCOME_TYPE,Cash loans,Otros,30-39,presente,Student,3,0
+NAME_INCOME_TYPE,Cash loans,Otros,30-39,presente,Unemployed,2,1
+NAME_INCOME_TYPE,Cash loans,Otros,40-49,falta,Student,2,0
+NAME_INCOME_TYPE,Cash loans,Otros,40-49,falta,Unemployed,3,1
+NAME_INCOME_TYPE,Cash loans,Otros,40-49,presente,Unemployed,1,0
+NAME_INCOME_TYPE,Cash loans,Otros,50-59,falta,Student,2,0
+NAME_INCOME_TYPE,Cash loans,Otros,50-59,falta,Unemployed,1,0
+NAME_INCOME_TYPE,Cash loans,Otros,50-59,presente,Student,1,0
+NAME_INCOME_TYPE,Cash loans,Otros,60+,falta,Unemployed,2,2
+NAME_INCOME_TYPE,Cash loans,Otros,60+,presente,Unemployed,1,0
+NAME_INCOME_TYPE,Cash loans,Otros,<30,falta,Student,1,0
+NAME_INCOME_TYPE,Cash loans,Otros,<30,falta,Unemployed,1,1
+NAME_INCOME_TYPE,Cash loans,Pensioner,30-39,falta,Pensioner,193,30
+NAME_INCOME_TYPE,Cash loans,Pensioner,30-39,presente,Pensioner,169,16
+NAME_INCOME_TYPE,Cash loans,Pensioner,40-49,falta,Pensioner,833,79
+NAME_INCOME_TYPE,Cash loans,Pensioner,40-49,presente,Pensioner,529,41
+NAME_INCOME_TYPE,Cash loans,Pensioner,50-59,falta,Pensioner,12851,720
+NAME_INCOME_TYPE,Cash loans,Pensioner,50-59,presente,Pensioner,4576,242
+NAME_INCOME_TYPE,Cash loans,Pensioner,60+,falta,Pensioner,17996,919
+NAME_INCOME_TYPE,Cash loans,Pensioner,60+,presente,Pensioner,4170,205
+NAME_INCOME_TYPE,Cash loans,Pensioner,<30,falta,Pensioner,56,7
+NAME_INCOME_TYPE,Cash loans,Pensioner,<30,presente,Pensioner,44,7
+NAME_INCOME_TYPE,Cash loans,State servant,30-39,falta,State servant,2082,179
+NAME_INCOME_TYPE,Cash loans,State servant,30-39,presente,State servant,3149,184
+NAME_INCOME_TYPE,Cash loans,State servant,40-49,falta,State servant,2559,155
+NAME_INCOME_TYPE,Cash loans,State servant,40-49,presente,State servant,2308,109
+NAME_INCOME_TYPE,Cash loans,State servant,50-59,falta,State servant,1926,85
+NAME_INCOME_TYPE,Cash loans,State servant,50-59,presente,State servant,1131,38
+NAME_INCOME_TYPE,Cash loans,State servant,60+,falta,State servant,442,14
+NAME_INCOME_TYPE,Cash loans,State servant,60+,presente,State servant,141,7
+NAME_INCOME_TYPE,Cash loans,State servant,<30,falta,State servant,863,86
+NAME_INCOME_TYPE,Cash loans,State servant,<30,presente,State servant,1401,113
+NAME_INCOME_TYPE,Cash loans,Working,30-39,falta,Working,16841,2152
+NAME_INCOME_TYPE,Cash loans,Working,30-39,presente,Working,20757,1966
+NAME_INCOME_TYPE,Cash loans,Working,40-49,falta,Working,19671,1907
+NAME_INCOME_TYPE,Cash loans,Working,40-49,presente,Working,14486,1074
+NAME_INCOME_TYPE,Cash loans,Working,50-59,falta,Working,14299,1129
+NAME_INCOME_TYPE,Cash loans,Working,50-59,presente,Working,6340,375
+NAME_INCOME_TYPE,Cash loans,Working,60+,falta,Working,1922,96
+NAME_INCOME_TYPE,Cash loans,Working,60+,presente,Working,568,27
+NAME_INCOME_TYPE,Cash loans,Working,<30,falta,Working,8334,1281
+NAME_INCOME_TYPE,Cash loans,Working,<30,presente,Working,10993,1289
+NAME_INCOME_TYPE,Revolving loans,Commercial associate,30-39,falta,Commercial associate,864,54
+NAME_INCOME_TYPE,Revolving loans,Commercial associate,30-39,presente,Commercial associate,1119,37
+NAME_INCOME_TYPE,Revolving loans,Commercial associate,40-49,falta,Commercial associate,854,37
+NAME_INCOME_TYPE,Revolving loans,Commercial associate,40-49,presente,Commercial associate,794,28
+NAME_INCOME_TYPE,Revolving loans,Commercial associate,50-59,falta,Commercial associate,593,18
+NAME_INCOME_TYPE,Revolving loans,Commercial associate,50-59,presente,Commercial associate,329,10
+NAME_INCOME_TYPE,Revolving loans,Commercial associate,60+,falta,Commercial associate,100,5
+NAME_INCOME_TYPE,Revolving loans,Commercial associate,60+,presente,Commercial associate,46,1
+NAME_INCOME_TYPE,Revolving loans,Commercial associate,<30,falta,Commercial associate,701,60
+NAME_INCOME_TYPE,Revolving loans,Commercial associate,<30,presente,Commercial associate,964,63
+NAME_INCOME_TYPE,Revolving loans,Otros,30-39,falta,Businessman,1,0
+NAME_INCOME_TYPE,Revolving loans,Otros,30-39,falta,Unemployed,1,0
+NAME_INCOME_TYPE,Revolving loans,Otros,40-49,presente,Businessman,2,0
+NAME_INCOME_TYPE,Revolving loans,Otros,40-49,presente,Maternity leave,1,0
+NAME_INCOME_TYPE,Revolving loans,Otros,40-49,presente,Unemployed,2,0
+NAME_INCOME_TYPE,Revolving loans,Otros,50-59,falta,Businessman,3,0
+NAME_INCOME_TYPE,Revolving loans,Otros,50-59,falta,Unemployed,1,0
+NAME_INCOME_TYPE,Revolving loans,Otros,50-59,presente,Businessman,1,0
+NAME_INCOME_TYPE,Revolving loans,Otros,50-59,presente,Student,1,0
+NAME_INCOME_TYPE,Revolving loans,Otros,60+,presente,Maternity leave,1,0
+NAME_INCOME_TYPE,Revolving loans,Otros,<30,falta,Businessman,1,0
+NAME_INCOME_TYPE,Revolving loans,Otros,<30,falta,Unemployed,2,0
+NAME_INCOME_TYPE,Revolving loans,Otros,<30,presente,Businessman,1,0
+NAME_INCOME_TYPE,Revolving loans,Otros,<30,presente,Maternity leave,1,0
+NAME_INCOME_TYPE,Revolving loans,Pensioner,30-39,falta,Pensioner,19,0
+NAME_INCOME_TYPE,Revolving loans,Pensioner,30-39,presente,Pensioner,12,0
+NAME_INCOME_TYPE,Revolving loans,Pensioner,40-49,falta,Pensioner,63,4
+NAME_INCOME_TYPE,Revolving loans,Pensioner,40-49,presente,Pensioner,51,4
+NAME_INCOME_TYPE,Revolving loans,Pensioner,50-59,falta,Pensioner,971,40
+NAME_INCOME_TYPE,Revolving loans,Pensioner,50-59,presente,Pensioner,383,12
+NAME_INCOME_TYPE,Revolving loans,Pensioner,60+,falta,Pensioner,898,26
+NAME_INCOME_TYPE,Revolving loans,Pensioner,60+,presente,Pensioner,306,10
+NAME_INCOME_TYPE,Revolving loans,Pensioner,<30,falta,Pensioner,4,0
+NAME_INCOME_TYPE,Revolving loans,Pensioner,<30,presente,Pensioner,10,3
+NAME_INCOME_TYPE,Revolving loans,State servant,30-39,falta,State servant,202,11
+NAME_INCOME_TYPE,Revolving loans,State servant,30-39,presente,State servant,270,6
+NAME_INCOME_TYPE,Revolving loans,State servant,40-49,falta,State servant,222,11
+NAME_INCOME_TYPE,Revolving loans,State servant,40-49,presente,State servant,196,4
+NAME_INCOME_TYPE,Revolving loans,State servant,50-59,falta,State servant,168,3
+NAME_INCOME_TYPE,Revolving loans,State servant,50-59,presente,State servant,74,1
+NAME_INCOME_TYPE,Revolving loans,State servant,60+,falta,State servant,27,0
+NAME_INCOME_TYPE,Revolving loans,State servant,60+,presente,State servant,9,0
+NAME_INCOME_TYPE,Revolving loans,State servant,<30,falta,State servant,144,8
+NAME_INCOME_TYPE,Revolving loans,State servant,<30,presente,State servant,204,10
+NAME_INCOME_TYPE,Revolving loans,Working,30-39,falta,Working,1642,135
+NAME_INCOME_TYPE,Revolving loans,Working,30-39,presente,Working,2248,122
+NAME_INCOME_TYPE,Revolving loans,Working,40-49,falta,Working,1930,114
+NAME_INCOME_TYPE,Revolving loans,Working,40-49,presente,Working,1540,73
+NAME_INCOME_TYPE,Revolving loans,Working,50-59,falta,Working,1234,59
+NAME_INCOME_TYPE,Revolving loans,Working,50-59,presente,Working,593,13
+NAME_INCOME_TYPE,Revolving loans,Working,60+,falta,Working,186,4
+NAME_INCOME_TYPE,Revolving loans,Working,60+,presente,Working,67,2
+NAME_INCOME_TYPE,Revolving loans,Working,<30,falta,Working,1467,157
+NAME_INCOME_TYPE,Revolving loans,Working,<30,presente,Working,1925,143
+NAME_CONTRACT_TYPE,Cash loans,Commercial associate,30-39,falta,Cash loans,6667,740
+NAME_CONTRACT_TYPE,Cash loans,Commercial associate,30-39,presente,Cash loans,9602,686
+NAME_CONTRACT_TYPE,Cash loans,Commercial associate,40-49,falta,Cash loans,8159,626
+NAME_CONTRACT_TYPE,Cash loans,Commercial associate,40-49,presente,Cash loans,7090,426
+NAME_CONTRACT_TYPE,Cash loans,Commercial associate,50-59,falta,Cash loans,5923,371
+NAME_CONTRACT_TYPE,Cash loans,Commercial associate,50-59,presente,Cash loans,3076,188
+NAME_CONTRACT_TYPE,Cash loans,Commercial associate,60+,falta,Cash loans,925,47
+NAME_CONTRACT_TYPE,Cash loans,Commercial associate,60+,presente,Cash loans,303,14
+NAME_CONTRACT_TYPE,Cash loans,Commercial associate,<30,falta,Cash loans,3742,442
+NAME_CONTRACT_TYPE,Cash loans,Commercial associate,<30,presente,Cash loans,5422,495
+NAME_CONTRACT_TYPE,Cash loans,Otros,30-39,falta,Cash loans,1,0
+NAME_CONTRACT_TYPE,Cash loans,Otros,30-39,presente,Cash loans,5,1
+NAME_CONTRACT_TYPE,Cash loans,Otros,40-49,falta,Cash loans,5,1
+NAME_CONTRACT_TYPE,Cash loans,Otros,40-49,presente,Cash loans,1,0
+NAME_CONTRACT_TYPE,Cash loans,Otros,50-59,falta,Cash loans,3,0
+NAME_CONTRACT_TYPE,Cash loans,Otros,50-59,presente,Cash loans,1,0
+NAME_CONTRACT_TYPE,Cash loans,Otros,60+,falta,Cash loans,2,2
+NAME_CONTRACT_TYPE,Cash loans,Otros,60+,presente,Cash loans,1,0
+NAME_CONTRACT_TYPE,Cash loans,Otros,<30,falta,Cash loans,2,1
+NAME_CONTRACT_TYPE,Cash loans,Pensioner,30-39,falta,Cash loans,193,30
+NAME_CONTRACT_TYPE,Cash loans,Pensioner,30-39,presente,Cash loans,169,16
+NAME_CONTRACT_TYPE,Cash loans,Pensioner,40-49,falta,Cash loans,833,79
+NAME_CONTRACT_TYPE,Cash loans,Pensioner,40-49,presente,Cash loans,529,41
+NAME_CONTRACT_TYPE,Cash loans,Pensioner,50-59,falta,Cash loans,12851,720
+NAME_CONTRACT_TYPE,Cash loans,Pensioner,50-59,presente,Cash loans,4576,242
+NAME_CONTRACT_TYPE,Cash loans,Pensioner,60+,falta,Cash loans,17996,919
+NAME_CONTRACT_TYPE,Cash loans,Pensioner,60+,presente,Cash loans,4170,205
+NAME_CONTRACT_TYPE,Cash loans,Pensioner,<30,falta,Cash loans,56,7
+NAME_CONTRACT_TYPE,Cash loans,Pensioner,<30,presente,Cash loans,44,7
+NAME_CONTRACT_TYPE,Cash loans,State servant,30-39,falta,Cash loans,2082,179
+NAME_CONTRACT_TYPE,Cash loans,State servant,30-39,presente,Cash loans,3149,184
+NAME_CONTRACT_TYPE,Cash loans,State servant,40-49,falta,Cash loans,2559,155
+NAME_CONTRACT_TYPE,Cash loans,State servant,40-49,presente,Cash loans,2308,109
+NAME_CONTRACT_TYPE,Cash loans,State servant,50-59,falta,Cash loans,1926,85
+NAME_CONTRACT_TYPE,Cash loans,State servant,50-59,presente,Cash loans,1131,38
+NAME_CONTRACT_TYPE,Cash loans,State servant,60+,falta,Cash loans,442,14
+NAME_CONTRACT_TYPE,Cash loans,State servant,60+,presente,Cash loans,141,7
+NAME_CONTRACT_TYPE,Cash loans,State servant,<30,falta,Cash loans,863,86
+NAME_CONTRACT_TYPE,Cash loans,State servant,<30,presente,Cash loans,1401,113
+NAME_CONTRACT_TYPE,Cash loans,Working,30-39,falta,Cash loans,16841,2152
+NAME_CONTRACT_TYPE,Cash loans,Working,30-39,presente,Cash loans,20757,1966
+NAME_CONTRACT_TYPE,Cash loans,Working,40-49,falta,Cash loans,19671,1907
+NAME_CONTRACT_TYPE,Cash loans,Working,40-49,presente,Cash loans,14486,1074
+NAME_CONTRACT_TYPE,Cash loans,Working,50-59,falta,Cash loans,14299,1129
+NAME_CONTRACT_TYPE,Cash loans,Working,50-59,presente,Cash loans,6340,375
+NAME_CONTRACT_TYPE,Cash loans,Working,60+,falta,Cash loans,1922,96
+NAME_CONTRACT_TYPE,Cash loans,Working,60+,presente,Cash loans,568,27
+NAME_CONTRACT_TYPE,Cash loans,Working,<30,falta,Cash loans,8334,1281
+NAME_CONTRACT_TYPE,Cash loans,Working,<30,presente,Cash loans,10993,1289
+NAME_CONTRACT_TYPE,Revolving loans,Commercial associate,30-39,falta,Revolving loans,864,54
+NAME_CONTRACT_TYPE,Revolving loans,Commercial associate,30-39,presente,Revolving loans,1119,37
+NAME_CONTRACT_TYPE,Revolving loans,Commercial associate,40-49,falta,Revolving loans,854,37
+NAME_CONTRACT_TYPE,Revolving loans,Commercial associate,40-49,presente,Revolving loans,794,28
+NAME_CONTRACT_TYPE,Revolving loans,Commercial associate,50-59,falta,Revolving loans,593,18
+NAME_CONTRACT_TYPE,Revolving loans,Commercial associate,50-59,presente,Revolving loans,329,10
+NAME_CONTRACT_TYPE,Revolving loans,Commercial associate,60+,falta,Revolving loans,100,5
+NAME_CONTRACT_TYPE,Revolving loans,Commercial associate,60+,presente,Revolving loans,46,1
+NAME_CONTRACT_TYPE,Revolving loans,Commercial associate,<30,falta,Revolving loans,701,60
+NAME_CONTRACT_TYPE,Revolving loans,Commercial associate,<30,presente,Revolving loans,964,63
+NAME_CONTRACT_TYPE,Revolving loans,Otros,30-39,falta,Revolving loans,2,0
+NAME_CONTRACT_TYPE,Revolving loans,Otros,40-49,presente,Revolving loans,5,0
+NAME_CONTRACT_TYPE,Revolving loans,Otros,50-59,falta,Revolving loans,4,0
+NAME_CONTRACT_TYPE,Revolving loans,Otros,50-59,presente,Revolving loans,2,0
+NAME_CONTRACT_TYPE,Revolving loans,Otros,60+,presente,Revolving loans,1,0
+NAME_CONTRACT_TYPE,Revolving loans,Otros,<30,falta,Revolving loans,3,0
+NAME_CONTRACT_TYPE,Revolving loans,Otros,<30,presente,Revolving loans,2,0
+NAME_CONTRACT_TYPE,Revolving loans,Pensioner,30-39,falta,Revolving loans,19,0
+NAME_CONTRACT_TYPE,Revolving loans,Pensioner,30-39,presente,Revolving loans,12,0
+NAME_CONTRACT_TYPE,Revolving loans,Pensioner,40-49,falta,Revolving loans,63,4
+NAME_CONTRACT_TYPE,Revolving loans,Pensioner,40-49,presente,Revolving loans,51,4
+NAME_CONTRACT_TYPE,Revolving loans,Pensioner,50-59,falta,Revolving loans,971,40
+NAME_CONTRACT_TYPE,Revolving loans,Pensioner,50-59,presente,Revolving loans,383,12
+NAME_CONTRACT_TYPE,Revolving loans,Pensioner,60+,falta,Revolving loans,898,26
+NAME_CONTRACT_TYPE,Revolving loans,Pensioner,60+,presente,Revolving loans,306,10
+NAME_CONTRACT_TYPE,Revolving loans,Pensioner,<30,falta,Revolving loans,4,0
+NAME_CONTRACT_TYPE,Revolving loans,Pensioner,<30,presente,Revolving loans,10,3
+NAME_CONTRACT_TYPE,Revolving loans,State servant,30-39,falta,Revolving loans,202,11
+NAME_CONTRACT_TYPE,Revolving loans,State servant,30-39,presente,Revolving loans,270,6
+NAME_CONTRACT_TYPE,Revolving loans,State servant,40-49,falta,Revolving loans,222,11
+NAME_CONTRACT_TYPE,Revolving loans,State servant,40-49,presente,Revolving loans,196,4
+NAME_CONTRACT_TYPE,Revolving loans,State servant,50-59,falta,Revolving loans,168,3
+NAME_CONTRACT_TYPE,Revolving loans,State servant,50-59,presente,Revolving loans,74,1
+NAME_CONTRACT_TYPE,Revolving loans,State servant,60+,falta,Revolving loans,27,0
+NAME_CONTRACT_TYPE,Revolving loans,State servant,60+,presente,Revolving loans,9,0
+NAME_CONTRACT_TYPE,Revolving loans,State servant,<30,falta,Revolving loans,144,8
+NAME_CONTRACT_TYPE,Revolving loans,State servant,<30,presente,Revolving loans,204,10
+NAME_CONTRACT_TYPE,Revolving loans,Working,30-39,falta,Revolving loans,1642,135
+NAME_CONTRACT_TYPE,Revolving loans,Working,30-39,presente,Revolving loans,2248,122
+NAME_CONTRACT_TYPE,Revolving loans,Working,40-49,falta,Revolving loans,1930,114
+NAME_CONTRACT_TYPE,Revolving loans,Working,40-49,presente,Revolving loans,1540,73
+NAME_CONTRACT_TYPE,Revolving loans,Working,50-59,falta,Revolving loans,1234,59
+NAME_CONTRACT_TYPE,Revolving loans,Working,50-59,presente,Revolving loans,593,13
+NAME_CONTRACT_TYPE,Revolving loans,Working,60+,falta,Revolving loans,186,4
+NAME_CONTRACT_TYPE,Revolving loans,Working,60+,presente,Revolving loans,67,2
+NAME_CONTRACT_TYPE,Revolving loans,Working,<30,falta,Revolving loans,1467,157
+NAME_CONTRACT_TYPE,Revolving loans,Working,<30,presente,Revolving loans,1925,143

@@ -1,0 +1,130 @@
+{
+ "nombre": "Stacking ponderado por desacuerdo (modelo original)",
+ "clase": "StackingDesacuerdo",
+ "clave": "elar",
+ "particion": {
+  "n_total": 307507,
+  "n_desarrollo": 246005,
+  "n_prueba": 61502,
+  "variables": 787,
+  "semilla": 2026,
+  "pliegues": 5,
+  "repeticiones": 2,
+  "prevalencia": 0.0807
+ },
+ "miembros": 24,
+ "p_disenio": 100,
+ "trials": {
+  "stacking": 620,
+  "benchmarks": 20,
+  "xgb500": 500,
+  "meta_aprendiz": 220
+ },
+ "hp_final": {
+  "lam_w": 22.534094074542754,
+  "lam_g": 5821.54473567749
+ },
+ "iteraciones_irls": 3,
+ "normas": {
+  "w": 1.0439856637688931,
+  "Gamma": 0.03839572277995374
+ },
+ "t_ajuste_meta_s": 441.0175721645355,
+ "t_inferencia_meta_s": 1.2394154071807861,
+ "recall_top10": {
+  "elar": 0.3863041289023162,
+  "xgboost": 0.3830815709969788
+ },
+ "frente_a_xgboost": {
+  "dif_media": 0.001544003819257278,
+  "dif_oof": 0.0016295961669557935,
+  "dif_prueba": 0.001624780613595611,
+  "bca": {
+   "dif": 0.001624780613595611,
+   "lo": 0.0008922585662571363,
+   "hi": 0.0023903836823536604
+  },
+  "pliegues_ganados": 10,
+  "cliff": 0.3,
+  "cohen_d": 2.0537334217182996,
+  "pruebas": {
+   "delong_oof": {
+    "est": 5.873551502647908,
+    "p": 4.265564266635604e-09,
+    "signo": 1.0,
+    "p_holm": 6.398346399953405e-08
+   },
+   "delong_test": {
+    "est": 4.227557887635044,
+    "p": 2.3624140768848803e-05,
+    "signo": 1.0,
+    "p_holm": 0.0003071138299950344
+   },
+   "nadeau_bengio": {
+    "est": 3.4714430788867516,
+    "p": 0.007032750191362566,
+    "signo": 1.0,
+    "p_holm": 0.01953125
+   },
+   "wilcoxon": {
+    "est": 0.0,
+    "p": 0.001953125,
+    "signo": 1.0,
+    "p_holm": 0.01953125
+   }
+  },
+  "familia_holm": 36
+ },
+ "friedman_home_credit": {
+  "chi2": 434.05090909090904,
+  "gl": 9,
+  "p": 7.34875486819041e-88,
+  "F_iman_davenport": 1333.5239398084777,
+  "N": 50,
+  "k": 10,
+  "cd_nemenyi": 1.9157055404636125,
+  "dif_rango_xgboost": 0.8400000000000001,
+  "nemenyi_significativo": false
+ },
+ "entre_conjuntos": {
+  "cd_nemenyi": 7.820835119264205,
+  "N": 3,
+  "k": 10,
+  "friedman": {
+   "chi2": 17.690909090909088,
+   "gl": 9,
+   "p": 0.03893367106340141,
+   "F_iman_davenport": 3.8007812499999982,
+   "p_F": 0.007672215584898992
+  },
+  "H2": {
+   "conjuntos_evaluados": 3,
+   "m2_mejor_en": 2,
+   "m2_significativamente_peor_en": 0,
+   "cumple": true
+  }
+ },
+ "ablacion_gamma_hc": {
+  "aporte_demostrado": false,
+  "dif_auc_prueba_vs_A2": 8.932114628534826e-05
+ },
+ "superficie_lambdas": {
+  "mejor_benchmark_auc_media": 0.7900430161298229,
+  "xgb20_auc_media": 0.7900430161298229,
+  "A2_auc_media": 0.7915402655974919,
+  "fraccion_que_supera_mejor": 1.0,
+  "fraccion_que_supera_A2": 0.4666666666666667,
+  "rango": 0.0004997200438889848
+ },
+ "complejidad": {
+  "exponente_n_M24": 1.0475182040722915,
+  "r2": 0.9999330169114157,
+  "exponente_p": 1.1131332356399077
+ },
+ "benchmarks_pendientes": [
+  "svm"
+ ],
+ "robustez_conjunto": "taiwan_default",
+ "robustez_rival": "random_forest",
+ "fuente": "modelo2/resultados: hc/, conjuntos/, robustez/ y b_complejidad_exponentes.json"
+}

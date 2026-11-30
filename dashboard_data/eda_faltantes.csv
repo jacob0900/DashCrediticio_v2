@@ -1,0 +1,2017 @@
+contrato,ingreso,edad,ext1,variable,n_faltantes
+Cash loans,Commercial associate,30-39,falta,FONDKAPREMONT_MODE,4436
+Cash loans,Commercial associate,30-39,presente,FONDKAPREMONT_MODE,6123
+Cash loans,Commercial associate,40-49,falta,FONDKAPREMONT_MODE,5240
+Cash loans,Commercial associate,40-49,presente,FONDKAPREMONT_MODE,4381
+Cash loans,Commercial associate,50-59,falta,FONDKAPREMONT_MODE,3737
+Cash loans,Commercial associate,50-59,presente,FONDKAPREMONT_MODE,1907
+Cash loans,Commercial associate,60+,falta,FONDKAPREMONT_MODE,529
+Cash loans,Commercial associate,60+,presente,FONDKAPREMONT_MODE,167
+Cash loans,Commercial associate,<30,falta,FONDKAPREMONT_MODE,2563
+Cash loans,Commercial associate,<30,presente,FONDKAPREMONT_MODE,3603
+Cash loans,Otros,30-39,falta,FONDKAPREMONT_MODE,1
+Cash loans,Otros,30-39,presente,FONDKAPREMONT_MODE,4
+Cash loans,Otros,40-49,falta,FONDKAPREMONT_MODE,3
+Cash loans,Otros,40-49,presente,FONDKAPREMONT_MODE,1
+Cash loans,Otros,50-59,falta,FONDKAPREMONT_MODE,2
+Cash loans,Otros,50-59,presente,FONDKAPREMONT_MODE,1
+Cash loans,Otros,60+,falta,FONDKAPREMONT_MODE,2
+Cash loans,Otros,60+,presente,FONDKAPREMONT_MODE,1
+Cash loans,Otros,<30,falta,FONDKAPREMONT_MODE,1
+Cash loans,Pensioner,30-39,falta,FONDKAPREMONT_MODE,148
+Cash loans,Pensioner,30-39,presente,FONDKAPREMONT_MODE,116
+Cash loans,Pensioner,40-49,falta,FONDKAPREMONT_MODE,613
+Cash loans,Pensioner,40-49,presente,FONDKAPREMONT_MODE,341
+Cash loans,Pensioner,50-59,falta,FONDKAPREMONT_MODE,9309
+Cash loans,Pensioner,50-59,presente,FONDKAPREMONT_MODE,3094
+Cash loans,Pensioner,60+,falta,FONDKAPREMONT_MODE,12269
+Cash loans,Pensioner,60+,presente,FONDKAPREMONT_MODE,2762
+Cash loans,Pensioner,<30,falta,FONDKAPREMONT_MODE,45
+Cash loans,Pensioner,<30,presente,FONDKAPREMONT_MODE,35
+Cash loans,State servant,30-39,falta,FONDKAPREMONT_MODE,1507
+Cash loans,State servant,30-39,presente,FONDKAPREMONT_MODE,2131
+Cash loans,State servant,40-49,falta,FONDKAPREMONT_MODE,1834
+Cash loans,State servant,40-49,presente,FONDKAPREMONT_MODE,1585
+Cash loans,State servant,50-59,falta,FONDKAPREMONT_MODE,1335
+Cash loans,State servant,50-59,presente,FONDKAPREMONT_MODE,746
+Cash loans,State servant,60+,falta,FONDKAPREMONT_MODE,272
+Cash loans,State servant,60+,presente,FONDKAPREMONT_MODE,88
+Cash loans,State servant,<30,falta,FONDKAPREMONT_MODE,664
+Cash loans,State servant,<30,presente,FONDKAPREMONT_MODE,1010
+Cash loans,Working,30-39,falta,FONDKAPREMONT_MODE,12448
+Cash loans,Working,30-39,presente,FONDKAPREMONT_MODE,14102
+Cash loans,Working,40-49,falta,FONDKAPREMONT_MODE,14258
+Cash loans,Working,40-49,presente,FONDKAPREMONT_MODE,9829
+Cash loans,Working,50-59,falta,FONDKAPREMONT_MODE,10153
+Cash loans,Working,50-59,presente,FONDKAPREMONT_MODE,4216
+Cash loans,Working,60+,falta,FONDKAPREMONT_MODE,1231
+Cash loans,Working,60+,presente,FONDKAPREMONT_MODE,337
+Cash loans,Working,<30,falta,FONDKAPREMONT_MODE,6050
+Cash loans,Working,<30,presente,FONDKAPREMONT_MODE,7706
+Revolving loans,Commercial associate,30-39,falta,FONDKAPREMONT_MODE,545
+Revolving loans,Commercial associate,30-39,presente,FONDKAPREMONT_MODE,644
+Revolving loans,Commercial associate,40-49,falta,FONDKAPREMONT_MODE,557
+Revolving loans,Commercial associate,40-49,presente,FONDKAPREMONT_MODE,438
+Revolving loans,Commercial associate,50-59,falta,FONDKAPREMONT_MODE,348
+Revolving loans,Commercial associate,50-59,presente,FONDKAPREMONT_MODE,195
+Revolving loans,Commercial associate,60+,falta,FONDKAPREMONT_MODE,60
+Revolving loans,Commercial associate,60+,presente,FONDKAPREMONT_MODE,28
+Revolving loans,Commercial associate,<30,falta,FONDKAPREMONT_MODE,427
+Revolving loans,Commercial associate,<30,presente,FONDKAPREMONT_MODE,605
+Revolving loans,Otros,30-39,falta,FONDKAPREMONT_MODE,2
+Revolving loans,Otros,40-49,presente,FONDKAPREMONT_MODE,2
+Revolving loans,Otros,50-59,falta,FONDKAPREMONT_MODE,2
+Revolving loans,Otros,50-59,presente,FONDKAPREMONT_MODE,2
+Revolving loans,Otros,60+,presente,FONDKAPREMONT_MODE,0
+Revolving loans,Otros,<30,falta,FONDKAPREMONT_MODE,2
+Revolving loans,Otros,<30,presente,FONDKAPREMONT_MODE,1
+Revolving loans,Pensioner,30-39,falta,FONDKAPREMONT_MODE,14
+Revolving loans,Pensioner,30-39,presente,FONDKAPREMONT_MODE,8
+Revolving loans,Pensioner,40-49,falta,FONDKAPREMONT_MODE,43
+Revolving loans,Pensioner,40-49,presente,FONDKAPREMONT_MODE,32
+Revolving loans,Pensioner,50-59,falta,FONDKAPREMONT_MODE,621
+Revolving loans,Pensioner,50-59,presente,FONDKAPREMONT_MODE,237
+Revolving loans,Pensioner,60+,falta,FONDKAPREMONT_MODE,587
+Revolving loans,Pensioner,60+,presente,FONDKAPREMONT_MODE,201
+Revolving loans,Pensioner,<30,falta,FONDKAPREMONT_MODE,4
+Revolving loans,Pensioner,<30,presente,FONDKAPREMONT_MODE,7
+Revolving loans,State servant,30-39,falta,FONDKAPREMONT_MODE,153
+Revolving loans,State servant,30-39,presente,FONDKAPREMONT_MODE,174
+Revolving loans,State servant,40-49,falta,FONDKAPREMONT_MODE,161
+Revolving loans,State servant,40-49,presente,FONDKAPREMONT_MODE,116
+Revolving loans,State servant,50-59,falta,FONDKAPREMONT_MODE,115
+Revolving loans,State servant,50-59,presente,FONDKAPREMONT_MODE,52
+Revolving loans,State servant,60+,falta,FONDKAPREMONT_MODE,16
+Revolving loans,State servant,60+,presente,FONDKAPREMONT_MODE,4
+Revolving loans,State servant,<30,falta,FONDKAPREMONT_MODE,106
+Revolving loans,State servant,<30,presente,FONDKAPREMONT_MODE,133
+Revolving loans,Working,30-39,falta,FONDKAPREMONT_MODE,1155
+Revolving loans,Working,30-39,presente,FONDKAPREMONT_MODE,1474
+Revolving loans,Working,40-49,falta,FONDKAPREMONT_MODE,1322
+Revolving loans,Working,40-49,presente,FONDKAPREMONT_MODE,967
+Revolving loans,Working,50-59,falta,FONDKAPREMONT_MODE,819
+Revolving loans,Working,50-59,presente,FONDKAPREMONT_MODE,387
+Revolving loans,Working,60+,falta,FONDKAPREMONT_MODE,116
+Revolving loans,Working,60+,presente,FONDKAPREMONT_MODE,37
+Revolving loans,Working,<30,falta,FONDKAPREMONT_MODE,995
+Revolving loans,Working,<30,presente,FONDKAPREMONT_MODE,1365
+Cash loans,Commercial associate,30-39,falta,WALLSMATERIAL_MODE,3197
+Cash loans,Commercial associate,30-39,presente,WALLSMATERIAL_MODE,4218
+Cash loans,Commercial associate,40-49,falta,WALLSMATERIAL_MODE,3679
+Cash loans,Commercial associate,40-49,presente,WALLSMATERIAL_MODE,2926
+Cash loans,Commercial associate,50-59,falta,WALLSMATERIAL_MODE,2595
+Cash loans,Commercial associate,50-59,presente,WALLSMATERIAL_MODE,1309
+Cash loans,Commercial associate,60+,falta,WALLSMATERIAL_MODE,352
+Cash loans,Commercial associate,60+,presente,WALLSMATERIAL_MODE,106
+Cash loans,Commercial associate,<30,falta,WALLSMATERIAL_MODE,1839
+Cash loans,Commercial associate,<30,presente,WALLSMATERIAL_MODE,2589
+Cash loans,Otros,30-39,falta,WALLSMATERIAL_MODE,0
+Cash loans,Otros,30-39,presente,WALLSMATERIAL_MODE,4
+Cash loans,Otros,40-49,falta,WALLSMATERIAL_MODE,1
+Cash loans,Otros,40-49,presente,WALLSMATERIAL_MODE,1
+Cash loans,Otros,50-59,falta,WALLSMATERIAL_MODE,2
+Cash loans,Otros,50-59,presente,WALLSMATERIAL_MODE,0
+Cash loans,Otros,60+,falta,WALLSMATERIAL_MODE,2
+Cash loans,Otros,60+,presente,WALLSMATERIAL_MODE,1
+Cash loans,Otros,<30,falta,WALLSMATERIAL_MODE,1
+Cash loans,Pensioner,30-39,falta,WALLSMATERIAL_MODE,129
+Cash loans,Pensioner,30-39,presente,WALLSMATERIAL_MODE,95
+Cash loans,Pensioner,40-49,falta,WALLSMATERIAL_MODE,480
+Cash loans,Pensioner,40-49,presente,WALLSMATERIAL_MODE,261
+Cash loans,Pensioner,50-59,falta,WALLSMATERIAL_MODE,7216
+Cash loans,Pensioner,50-59,presente,WALLSMATERIAL_MODE,2315
+Cash loans,Pensioner,60+,falta,WALLSMATERIAL_MODE,9080
+Cash loans,Pensioner,60+,presente,WALLSMATERIAL_MODE,2008
+Cash loans,Pensioner,<30,falta,WALLSMATERIAL_MODE,42
+Cash loans,Pensioner,<30,presente,WALLSMATERIAL_MODE,30
+Cash loans,State servant,30-39,falta,WALLSMATERIAL_MODE,1158
+Cash loans,State servant,30-39,presente,WALLSMATERIAL_MODE,1619
+Cash loans,State servant,40-49,falta,WALLSMATERIAL_MODE,1421
+Cash loans,State servant,40-49,presente,WALLSMATERIAL_MODE,1208
+Cash loans,State servant,50-59,falta,WALLSMATERIAL_MODE,1018
+Cash loans,State servant,50-59,presente,WALLSMATERIAL_MODE,558
+Cash loans,State servant,60+,falta,WALLSMATERIAL_MODE,174
+Cash loans,State servant,60+,presente,WALLSMATERIAL_MODE,58
+Cash loans,State servant,<30,falta,WALLSMATERIAL_MODE,541
+Cash loans,State servant,<30,presente,WALLSMATERIAL_MODE,779
+Cash loans,Working,30-39,falta,WALLSMATERIAL_MODE,9699
+Cash loans,Working,30-39,presente,WALLSMATERIAL_MODE,10543
+Cash loans,Working,40-49,falta,WALLSMATERIAL_MODE,11039
+Cash loans,Working,40-49,presente,WALLSMATERIAL_MODE,7303
+Cash loans,Working,50-59,falta,WALLSMATERIAL_MODE,7727
+Cash loans,Working,50-59,presente,WALLSMATERIAL_MODE,3087
+Cash loans,Working,60+,falta,WALLSMATERIAL_MODE,792
+Cash loans,Working,60+,presente,WALLSMATERIAL_MODE,215
+Cash loans,Working,<30,falta,WALLSMATERIAL_MODE,4657
+Cash loans,Working,<30,presente,WALLSMATERIAL_MODE,5943
+Revolving loans,Commercial associate,30-39,falta,WALLSMATERIAL_MODE,358
+Revolving loans,Commercial associate,30-39,presente,WALLSMATERIAL_MODE,451
+Revolving loans,Commercial associate,40-49,falta,WALLSMATERIAL_MODE,377
+Revolving loans,Commercial associate,40-49,presente,WALLSMATERIAL_MODE,275
+Revolving loans,Commercial associate,50-59,falta,WALLSMATERIAL_MODE,261
+Revolving loans,Commercial associate,50-59,presente,WALLSMATERIAL_MODE,124
+Revolving loans,Commercial associate,60+,falta,WALLSMATERIAL_MODE,36
+Revolving loans,Commercial associate,60+,presente,WALLSMATERIAL_MODE,16
+Revolving loans,Commercial associate,<30,falta,WALLSMATERIAL_MODE,282
+Revolving loans,Commercial associate,<30,presente,WALLSMATERIAL_MODE,451
+Revolving loans,Otros,30-39,falta,WALLSMATERIAL_MODE,1
+Revolving loans,Otros,40-49,presente,WALLSMATERIAL_MODE,1
+Revolving loans,Otros,50-59,falta,WALLSMATERIAL_MODE,1
+Revolving loans,Otros,50-59,presente,WALLSMATERIAL_MODE,1
+Revolving loans,Otros,60+,presente,WALLSMATERIAL_MODE,0
+Revolving loans,Otros,<30,falta,WALLSMATERIAL_MODE,1
+Revolving loans,Otros,<30,presente,WALLSMATERIAL_MODE,1
+Revolving loans,Pensioner,30-39,falta,WALLSMATERIAL_MODE,11
+Revolving loans,Pensioner,30-39,presente,WALLSMATERIAL_MODE,5
+Revolving loans,Pensioner,40-49,falta,WALLSMATERIAL_MODE,29
+Revolving loans,Pensioner,40-49,presente,WALLSMATERIAL_MODE,25
+Revolving loans,Pensioner,50-59,falta,WALLSMATERIAL_MODE,464
+Revolving loans,Pensioner,50-59,presente,WALLSMATERIAL_MODE,157
+Revolving loans,Pensioner,60+,falta,WALLSMATERIAL_MODE,439
+Revolving loans,Pensioner,60+,presente,WALLSMATERIAL_MODE,133
+Revolving loans,Pensioner,<30,falta,WALLSMATERIAL_MODE,3
+Revolving loans,Pensioner,<30,presente,WALLSMATERIAL_MODE,6
+Revolving loans,State servant,30-39,falta,WALLSMATERIAL_MODE,112
+Revolving loans,State servant,30-39,presente,WALLSMATERIAL_MODE,121
+Revolving loans,State servant,40-49,falta,WALLSMATERIAL_MODE,119
+Revolving loans,State servant,40-49,presente,WALLSMATERIAL_MODE,82
+Revolving loans,State servant,50-59,falta,WALLSMATERIAL_MODE,79
+Revolving loans,State servant,50-59,presente,WALLSMATERIAL_MODE,40
+Revolving loans,State servant,60+,falta,WALLSMATERIAL_MODE,8
+Revolving loans,State servant,60+,presente,WALLSMATERIAL_MODE,1
+Revolving loans,State servant,<30,falta,WALLSMATERIAL_MODE,78
+Revolving loans,State servant,<30,presente,WALLSMATERIAL_MODE,101
+Revolving loans,Working,30-39,falta,WALLSMATERIAL_MODE,869
+Revolving loans,Working,30-39,presente,WALLSMATERIAL_MODE,1047
+Revolving loans,Working,40-49,falta,WALLSMATERIAL_MODE,973
+Revolving loans,Working,40-49,presente,WALLSMATERIAL_MODE,677
+Revolving loans,Working,50-59,falta,WALLSMATERIAL_MODE,585
+Revolving loans,Working,50-59,presente,WALLSMATERIAL_MODE,267
+Revolving loans,Working,60+,falta,WALLSMATERIAL_MODE,75
+Revolving loans,Working,60+,presente,WALLSMATERIAL_MODE,25
+Revolving loans,Working,<30,falta,WALLSMATERIAL_MODE,765
+Revolving loans,Working,<30,presente,WALLSMATERIAL_MODE,1025
+Cash loans,Commercial associate,30-39,falta,HOUSETYPE_MODE,3127
+Cash loans,Commercial associate,30-39,presente,HOUSETYPE_MODE,4158
+Cash loans,Commercial associate,40-49,falta,HOUSETYPE_MODE,3605
+Cash loans,Commercial associate,40-49,presente,HOUSETYPE_MODE,2887
+Cash loans,Commercial associate,50-59,falta,HOUSETYPE_MODE,2529
+Cash loans,Commercial associate,50-59,presente,HOUSETYPE_MODE,1284
+Cash loans,Commercial associate,60+,falta,HOUSETYPE_MODE,351
+Cash loans,Commercial associate,60+,presente,HOUSETYPE_MODE,102
+Cash loans,Commercial associate,<30,falta,HOUSETYPE_MODE,1791
+Cash loans,Commercial associate,<30,presente,HOUSETYPE_MODE,2559
+Cash loans,Otros,30-39,falta,HOUSETYPE_MODE,0
+Cash loans,Otros,30-39,presente,HOUSETYPE_MODE,4
+Cash loans,Otros,40-49,falta,HOUSETYPE_MODE,1
+Cash loans,Otros,40-49,presente,HOUSETYPE_MODE,1
+Cash loans,Otros,50-59,falta,HOUSETYPE_MODE,2
+Cash loans,Otros,50-59,presente,HOUSETYPE_MODE,0
+Cash loans,Otros,60+,falta,HOUSETYPE_MODE,2
+Cash loans,Otros,60+,presente,HOUSETYPE_MODE,1
+Cash loans,Otros,<30,falta,HOUSETYPE_MODE,1
+Cash loans,Pensioner,30-39,falta,HOUSETYPE_MODE,130
+Cash loans,Pensioner,30-39,presente,HOUSETYPE_MODE,94
+Cash loans,Pensioner,40-49,falta,HOUSETYPE_MODE,471
+Cash loans,Pensioner,40-49,presente,HOUSETYPE_MODE,253
+Cash loans,Pensioner,50-59,falta,HOUSETYPE_MODE,7135
+Cash loans,Pensioner,50-59,presente,HOUSETYPE_MODE,2278
+Cash loans,Pensioner,60+,falta,HOUSETYPE_MODE,9020
+Cash loans,Pensioner,60+,presente,HOUSETYPE_MODE,1983
+Cash loans,Pensioner,<30,falta,HOUSETYPE_MODE,40
+Cash loans,Pensioner,<30,presente,HOUSETYPE_MODE,30
+Cash loans,State servant,30-39,falta,HOUSETYPE_MODE,1142
+Cash loans,State servant,30-39,presente,HOUSETYPE_MODE,1589
+Cash loans,State servant,40-49,falta,HOUSETYPE_MODE,1397
+Cash loans,State servant,40-49,presente,HOUSETYPE_MODE,1197
+Cash loans,State servant,50-59,falta,HOUSETYPE_MODE,993
+Cash loans,State servant,50-59,presente,HOUSETYPE_MODE,541
+Cash loans,State servant,60+,falta,HOUSETYPE_MODE,169
+Cash loans,State servant,60+,presente,HOUSETYPE_MODE,57
+Cash loans,State servant,<30,falta,HOUSETYPE_MODE,526
+Cash loans,State servant,<30,presente,HOUSETYPE_MODE,760
+Cash loans,Working,30-39,falta,HOUSETYPE_MODE,9604
+Cash loans,Working,30-39,presente,HOUSETYPE_MODE,10384
+Cash loans,Working,40-49,falta,HOUSETYPE_MODE,10934
+Cash loans,Working,40-49,presente,HOUSETYPE_MODE,7237
+Cash loans,Working,50-59,falta,HOUSETYPE_MODE,7638
+Cash loans,Working,50-59,presente,HOUSETYPE_MODE,3045
+Cash loans,Working,60+,falta,HOUSETYPE_MODE,785
+Cash loans,Working,60+,presente,HOUSETYPE_MODE,217
+Cash loans,Working,<30,falta,HOUSETYPE_MODE,4618
+Cash loans,Working,<30,presente,HOUSETYPE_MODE,5894
+Revolving loans,Commercial associate,30-39,falta,HOUSETYPE_MODE,353
+Revolving loans,Commercial associate,30-39,presente,HOUSETYPE_MODE,449
+Revolving loans,Commercial associate,40-49,falta,HOUSETYPE_MODE,371
+Revolving loans,Commercial associate,40-49,presente,HOUSETYPE_MODE,267
+Revolving loans,Commercial associate,50-59,falta,HOUSETYPE_MODE,254
+Revolving loans,Commercial associate,50-59,presente,HOUSETYPE_MODE,118
+Revolving loans,Commercial associate,60+,falta,HOUSETYPE_MODE,34
+Revolving loans,Commercial associate,60+,presente,HOUSETYPE_MODE,14
+Revolving loans,Commercial associate,<30,falta,HOUSETYPE_MODE,276
+Revolving loans,Commercial associate,<30,presente,HOUSETYPE_MODE,442
+Revolving loans,Otros,30-39,falta,HOUSETYPE_MODE,1
+Revolving loans,Otros,40-49,presente,HOUSETYPE_MODE,1
+Revolving loans,Otros,50-59,falta,HOUSETYPE_MODE,0
+Revolving loans,Otros,50-59,presente,HOUSETYPE_MODE,1
+Revolving loans,Otros,60+,presente,HOUSETYPE_MODE,0
+Revolving loans,Otros,<30,falta,HOUSETYPE_MODE,1
+Revolving loans,Otros,<30,presente,HOUSETYPE_MODE,1
+Revolving loans,Pensioner,30-39,falta,HOUSETYPE_MODE,11
+Revolving loans,Pensioner,30-39,presente,HOUSETYPE_MODE,4
+Revolving loans,Pensioner,40-49,falta,HOUSETYPE_MODE,28
+Revolving loans,Pensioner,40-49,presente,HOUSETYPE_MODE,26
+Revolving loans,Pensioner,50-59,falta,HOUSETYPE_MODE,459
+Revolving loans,Pensioner,50-59,presente,HOUSETYPE_MODE,152
+Revolving loans,Pensioner,60+,falta,HOUSETYPE_MODE,428
+Revolving loans,Pensioner,60+,presente,HOUSETYPE_MODE,136
+Revolving loans,Pensioner,<30,falta,HOUSETYPE_MODE,3
+Revolving loans,Pensioner,<30,presente,HOUSETYPE_MODE,5
+Revolving loans,State servant,30-39,falta,HOUSETYPE_MODE,112
+Revolving loans,State servant,30-39,presente,HOUSETYPE_MODE,122
+Revolving loans,State servant,40-49,falta,HOUSETYPE_MODE,116
+Revolving loans,State servant,40-49,presente,HOUSETYPE_MODE,82
+Revolving loans,State servant,50-59,falta,HOUSETYPE_MODE,75
+Revolving loans,State servant,50-59,presente,HOUSETYPE_MODE,39
+Revolving loans,State servant,60+,falta,HOUSETYPE_MODE,8
+Revolving loans,State servant,60+,presente,HOUSETYPE_MODE,1
+Revolving loans,State servant,<30,falta,HOUSETYPE_MODE,76
+Revolving loans,State servant,<30,presente,HOUSETYPE_MODE,99
+Revolving loans,Working,30-39,falta,HOUSETYPE_MODE,844
+Revolving loans,Working,30-39,presente,HOUSETYPE_MODE,1027
+Revolving loans,Working,40-49,falta,HOUSETYPE_MODE,949
+Revolving loans,Working,40-49,presente,HOUSETYPE_MODE,674
+Revolving loans,Working,50-59,falta,HOUSETYPE_MODE,576
+Revolving loans,Working,50-59,presente,HOUSETYPE_MODE,266
+Revolving loans,Working,60+,falta,HOUSETYPE_MODE,74
+Revolving loans,Working,60+,presente,HOUSETYPE_MODE,23
+Revolving loans,Working,<30,falta,HOUSETYPE_MODE,755
+Revolving loans,Working,<30,presente,HOUSETYPE_MODE,1009
+Cash loans,Commercial associate,30-39,falta,EMERGENCYSTATE_MODE,2958
+Cash loans,Commercial associate,30-39,presente,EMERGENCYSTATE_MODE,3862
+Cash loans,Commercial associate,40-49,falta,EMERGENCYSTATE_MODE,3396
+Cash loans,Commercial associate,40-49,presente,EMERGENCYSTATE_MODE,2675
+Cash loans,Commercial associate,50-59,falta,EMERGENCYSTATE_MODE,2366
+Cash loans,Commercial associate,50-59,presente,EMERGENCYSTATE_MODE,1176
+Cash loans,Commercial associate,60+,falta,EMERGENCYSTATE_MODE,319
+Cash loans,Commercial associate,60+,presente,EMERGENCYSTATE_MODE,93
+Cash loans,Commercial associate,<30,falta,EMERGENCYSTATE_MODE,1669
+Cash loans,Commercial associate,<30,presente,EMERGENCYSTATE_MODE,2390
+Cash loans,Otros,30-39,falta,EMERGENCYSTATE_MODE,0
+Cash loans,Otros,30-39,presente,EMERGENCYSTATE_MODE,3
+Cash loans,Otros,40-49,falta,EMERGENCYSTATE_MODE,1
+Cash loans,Otros,40-49,presente,EMERGENCYSTATE_MODE,1
+Cash loans,Otros,50-59,falta,EMERGENCYSTATE_MODE,1
+Cash loans,Otros,50-59,presente,EMERGENCYSTATE_MODE,0
+Cash loans,Otros,60+,falta,EMERGENCYSTATE_MODE,2
+Cash loans,Otros,60+,presente,EMERGENCYSTATE_MODE,1
+Cash loans,Otros,<30,falta,EMERGENCYSTATE_MODE,1
+Cash loans,Pensioner,30-39,falta,EMERGENCYSTATE_MODE,122
+Cash loans,Pensioner,30-39,presente,EMERGENCYSTATE_MODE,89
+Cash loans,Pensioner,40-49,falta,EMERGENCYSTATE_MODE,448
+Cash loans,Pensioner,40-49,presente,EMERGENCYSTATE_MODE,238
+Cash loans,Pensioner,50-59,falta,EMERGENCYSTATE_MODE,6803
+Cash loans,Pensioner,50-59,presente,EMERGENCYSTATE_MODE,2156
+Cash loans,Pensioner,60+,falta,EMERGENCYSTATE_MODE,8531
+Cash loans,Pensioner,60+,presente,EMERGENCYSTATE_MODE,1855
+Cash loans,Pensioner,<30,falta,EMERGENCYSTATE_MODE,39
+Cash loans,Pensioner,<30,presente,EMERGENCYSTATE_MODE,30
+Cash loans,State servant,30-39,falta,EMERGENCYSTATE_MODE,1086
+Cash loans,State servant,30-39,presente,EMERGENCYSTATE_MODE,1475
+Cash loans,State servant,40-49,falta,EMERGENCYSTATE_MODE,1318
+Cash loans,State servant,40-49,presente,EMERGENCYSTATE_MODE,1137
+Cash loans,State servant,50-59,falta,EMERGENCYSTATE_MODE,929
+Cash loans,State servant,50-59,presente,EMERGENCYSTATE_MODE,515
+Cash loans,State servant,60+,falta,EMERGENCYSTATE_MODE,158
+Cash loans,State servant,60+,presente,EMERGENCYSTATE_MODE,52
+Cash loans,State servant,<30,falta,EMERGENCYSTATE_MODE,503
+Cash loans,State servant,<30,presente,EMERGENCYSTATE_MODE,735
+Cash loans,Working,30-39,falta,EMERGENCYSTATE_MODE,9211
+Cash loans,Working,30-39,presente,EMERGENCYSTATE_MODE,9797
+Cash loans,Working,40-49,falta,EMERGENCYSTATE_MODE,10405
+Cash loans,Working,40-49,presente,EMERGENCYSTATE_MODE,6862
+Cash loans,Working,50-59,falta,EMERGENCYSTATE_MODE,7279
+Cash loans,Working,50-59,presente,EMERGENCYSTATE_MODE,2873
+Cash loans,Working,60+,falta,EMERGENCYSTATE_MODE,714
+Cash loans,Working,60+,presente,EMERGENCYSTATE_MODE,196
+Cash loans,Working,<30,falta,EMERGENCYSTATE_MODE,4392
+Cash loans,Working,<30,presente,EMERGENCYSTATE_MODE,5608
+Revolving loans,Commercial associate,30-39,falta,EMERGENCYSTATE_MODE,324
+Revolving loans,Commercial associate,30-39,presente,EMERGENCYSTATE_MODE,416
+Revolving loans,Commercial associate,40-49,falta,EMERGENCYSTATE_MODE,341
+Revolving loans,Commercial associate,40-49,presente,EMERGENCYSTATE_MODE,244
+Revolving loans,Commercial associate,50-59,falta,EMERGENCYSTATE_MODE,235
+Revolving loans,Commercial associate,50-59,presente,EMERGENCYSTATE_MODE,109
+Revolving loans,Commercial associate,60+,falta,EMERGENCYSTATE_MODE,32
+Revolving loans,Commercial associate,60+,presente,EMERGENCYSTATE_MODE,13
+Revolving loans,Commercial associate,<30,falta,EMERGENCYSTATE_MODE,251
+Revolving loans,Commercial associate,<30,presente,EMERGENCYSTATE_MODE,419
+Revolving loans,Otros,30-39,falta,EMERGENCYSTATE_MODE,1
+Revolving loans,Otros,40-49,presente,EMERGENCYSTATE_MODE,1
+Revolving loans,Otros,50-59,falta,EMERGENCYSTATE_MODE,0
+Revolving loans,Otros,50-59,presente,EMERGENCYSTATE_MODE,1
+Revolving loans,Otros,60+,presente,EMERGENCYSTATE_MODE,0
+Revolving loans,Otros,<30,falta,EMERGENCYSTATE_MODE,1
+Revolving loans,Otros,<30,presente,EMERGENCYSTATE_MODE,1
+Revolving loans,Pensioner,30-39,falta,EMERGENCYSTATE_MODE,11
+Revolving loans,Pensioner,30-39,presente,EMERGENCYSTATE_MODE,3
+Revolving loans,Pensioner,40-49,falta,EMERGENCYSTATE_MODE,26
+Revolving loans,Pensioner,40-49,presente,EMERGENCYSTATE_MODE,23
+Revolving loans,Pensioner,50-59,falta,EMERGENCYSTATE_MODE,431
+Revolving loans,Pensioner,50-59,presente,EMERGENCYSTATE_MODE,135
+Revolving loans,Pensioner,60+,falta,EMERGENCYSTATE_MODE,403
+Revolving loans,Pensioner,60+,presente,EMERGENCYSTATE_MODE,128
+Revolving loans,Pensioner,<30,falta,EMERGENCYSTATE_MODE,3
+Revolving loans,Pensioner,<30,presente,EMERGENCYSTATE_MODE,5
+Revolving loans,State servant,30-39,falta,EMERGENCYSTATE_MODE,103
+Revolving loans,State servant,30-39,presente,EMERGENCYSTATE_MODE,112
+Revolving loans,State servant,40-49,falta,EMERGENCYSTATE_MODE,111
+Revolving loans,State servant,40-49,presente,EMERGENCYSTATE_MODE,76
+Revolving loans,State servant,50-59,falta,EMERGENCYSTATE_MODE,72
+Revolving loans,State servant,50-59,presente,EMERGENCYSTATE_MODE,38
+Revolving loans,State servant,60+,falta,EMERGENCYSTATE_MODE,8
+Revolving loans,State servant,60+,presente,EMERGENCYSTATE_MODE,1
+Revolving loans,State servant,<30,falta,EMERGENCYSTATE_MODE,75
+Revolving loans,State servant,<30,presente,EMERGENCYSTATE_MODE,92
+Revolving loans,Working,30-39,falta,EMERGENCYSTATE_MODE,806
+Revolving loans,Working,30-39,presente,EMERGENCYSTATE_MODE,963
+Revolving loans,Working,40-49,falta,EMERGENCYSTATE_MODE,905
+Revolving loans,Working,40-49,presente,EMERGENCYSTATE_MODE,635
+Revolving loans,Working,50-59,falta,EMERGENCYSTATE_MODE,541
+Revolving loans,Working,50-59,presente,EMERGENCYSTATE_MODE,250
+Revolving loans,Working,60+,falta,EMERGENCYSTATE_MODE,70
+Revolving loans,Working,60+,presente,EMERGENCYSTATE_MODE,22
+Revolving loans,Working,<30,falta,EMERGENCYSTATE_MODE,716
+Revolving loans,Working,<30,presente,EMERGENCYSTATE_MODE,958
+Cash loans,Commercial associate,30-39,falta,OCCUPATION_TYPE,1064
+Cash loans,Commercial associate,30-39,presente,OCCUPATION_TYPE,1745
+Cash loans,Commercial associate,40-49,falta,OCCUPATION_TYPE,1277
+Cash loans,Commercial associate,40-49,presente,OCCUPATION_TYPE,1190
+Cash loans,Commercial associate,50-59,falta,OCCUPATION_TYPE,957
+Cash loans,Commercial associate,50-59,presente,OCCUPATION_TYPE,535
+Cash loans,Commercial associate,60+,falta,OCCUPATION_TYPE,200
+Cash loans,Commercial associate,60+,presente,OCCUPATION_TYPE,56
+Cash loans,Commercial associate,<30,falta,OCCUPATION_TYPE,667
+Cash loans,Commercial associate,<30,presente,OCCUPATION_TYPE,1091
+Cash loans,Otros,30-39,falta,OCCUPATION_TYPE,0
+Cash loans,Otros,30-39,presente,OCCUPATION_TYPE,2
+Cash loans,Otros,40-49,falta,OCCUPATION_TYPE,4
+Cash loans,Otros,40-49,presente,OCCUPATION_TYPE,1
+Cash loans,Otros,50-59,falta,OCCUPATION_TYPE,1
+Cash loans,Otros,50-59,presente,OCCUPATION_TYPE,0
+Cash loans,Otros,60+,falta,OCCUPATION_TYPE,2
+Cash loans,Otros,60+,presente,OCCUPATION_TYPE,1
+Cash loans,Otros,<30,falta,OCCUPATION_TYPE,2
+Cash loans,Pensioner,30-39,falta,OCCUPATION_TYPE,193
+Cash loans,Pensioner,30-39,presente,OCCUPATION_TYPE,169
+Cash loans,Pensioner,40-49,falta,OCCUPATION_TYPE,833
+Cash loans,Pensioner,40-49,presente,OCCUPATION_TYPE,529
+Cash loans,Pensioner,50-59,falta,OCCUPATION_TYPE,12851
+Cash loans,Pensioner,50-59,presente,OCCUPATION_TYPE,4576
+Cash loans,Pensioner,60+,falta,OCCUPATION_TYPE,17996
+Cash loans,Pensioner,60+,presente,OCCUPATION_TYPE,4170
+Cash loans,Pensioner,<30,falta,OCCUPATION_TYPE,56
+Cash loans,Pensioner,<30,presente,OCCUPATION_TYPE,44
+Cash loans,State servant,30-39,falta,OCCUPATION_TYPE,332
+Cash loans,State servant,30-39,presente,OCCUPATION_TYPE,507
+Cash loans,State servant,40-49,falta,OCCUPATION_TYPE,436
+Cash loans,State servant,40-49,presente,OCCUPATION_TYPE,386
+Cash loans,State servant,50-59,falta,OCCUPATION_TYPE,358
+Cash loans,State servant,50-59,presente,OCCUPATION_TYPE,224
+Cash loans,State servant,60+,falta,OCCUPATION_TYPE,86
+Cash loans,State servant,60+,presente,OCCUPATION_TYPE,30
+Cash loans,State servant,<30,falta,OCCUPATION_TYPE,153
+Cash loans,State servant,<30,presente,OCCUPATION_TYPE,225
+Cash loans,Working,30-39,falta,OCCUPATION_TYPE,2497
+Cash loans,Working,30-39,presente,OCCUPATION_TYPE,3282
+Cash loans,Working,40-49,falta,OCCUPATION_TYPE,2993
+Cash loans,Working,40-49,presente,OCCUPATION_TYPE,2207
+Cash loans,Working,50-59,falta,OCCUPATION_TYPE,2294
+Cash loans,Working,50-59,presente,OCCUPATION_TYPE,1068
+Cash loans,Working,60+,falta,OCCUPATION_TYPE,389
+Cash loans,Working,60+,presente,OCCUPATION_TYPE,110
+Cash loans,Working,<30,falta,OCCUPATION_TYPE,1308
+Cash loans,Working,<30,presente,OCCUPATION_TYPE,1761
+Revolving loans,Commercial associate,30-39,falta,OCCUPATION_TYPE,129
+Revolving loans,Commercial associate,30-39,presente,OCCUPATION_TYPE,192
+Revolving loans,Commercial associate,40-49,falta,OCCUPATION_TYPE,139
+Revolving loans,Commercial associate,40-49,presente,OCCUPATION_TYPE,131
+Revolving loans,Commercial associate,50-59,falta,OCCUPATION_TYPE,104
+Revolving loans,Commercial associate,50-59,presente,OCCUPATION_TYPE,52
+Revolving loans,Commercial associate,60+,falta,OCCUPATION_TYPE,20
+Revolving loans,Commercial associate,60+,presente,OCCUPATION_TYPE,13
+Revolving loans,Commercial associate,<30,falta,OCCUPATION_TYPE,136
+Revolving loans,Commercial associate,<30,presente,OCCUPATION_TYPE,171
+Revolving loans,Otros,30-39,falta,OCCUPATION_TYPE,1
+Revolving loans,Otros,40-49,presente,OCCUPATION_TYPE,3
+Revolving loans,Otros,50-59,falta,OCCUPATION_TYPE,1
+Revolving loans,Otros,50-59,presente,OCCUPATION_TYPE,0
+Revolving loans,Otros,60+,presente,OCCUPATION_TYPE,1
+Revolving loans,Otros,<30,falta,OCCUPATION_TYPE,2
+Revolving loans,Otros,<30,presente,OCCUPATION_TYPE,1
+Revolving loans,Pensioner,30-39,falta,OCCUPATION_TYPE,19
+Revolving loans,Pensioner,30-39,presente,OCCUPATION_TYPE,12
+Revolving loans,Pensioner,40-49,falta,OCCUPATION_TYPE,63
+Revolving loans,Pensioner,40-49,presente,OCCUPATION_TYPE,51
+Revolving loans,Pensioner,50-59,falta,OCCUPATION_TYPE,968
+Revolving loans,Pensioner,50-59,presente,OCCUPATION_TYPE,383
+Revolving loans,Pensioner,60+,falta,OCCUPATION_TYPE,897
+Revolving loans,Pensioner,60+,presente,OCCUPATION_TYPE,306
+Revolving loans,Pensioner,<30,falta,OCCUPATION_TYPE,4
+Revolving loans,Pensioner,<30,presente,OCCUPATION_TYPE,10
+Revolving loans,State servant,30-39,falta,OCCUPATION_TYPE,36
+Revolving loans,State servant,30-39,presente,OCCUPATION_TYPE,47
+Revolving loans,State servant,40-49,falta,OCCUPATION_TYPE,41
+Revolving loans,State servant,40-49,presente,OCCUPATION_TYPE,38
+Revolving loans,State servant,50-59,falta,OCCUPATION_TYPE,33
+Revolving loans,State servant,50-59,presente,OCCUPATION_TYPE,8
+Revolving loans,State servant,60+,falta,OCCUPATION_TYPE,5
+Revolving loans,State servant,60+,presente,OCCUPATION_TYPE,2
+Revolving loans,State servant,<30,falta,OCCUPATION_TYPE,27
+Revolving loans,State servant,<30,presente,OCCUPATION_TYPE,23
+Revolving loans,Working,30-39,falta,OCCUPATION_TYPE,258
+Revolving loans,Working,30-39,presente,OCCUPATION_TYPE,326
+Revolving loans,Working,40-49,falta,OCCUPATION_TYPE,295
+Revolving loans,Working,40-49,presente,OCCUPATION_TYPE,233
+Revolving loans,Working,50-59,falta,OCCUPATION_TYPE,198
+Revolving loans,Working,50-59,presente,OCCUPATION_TYPE,95
+Revolving loans,Working,60+,falta,OCCUPATION_TYPE,43
+Revolving loans,Working,60+,presente,OCCUPATION_TYPE,10
+Revolving loans,Working,<30,falta,OCCUPATION_TYPE,236
+Revolving loans,Working,<30,presente,OCCUPATION_TYPE,319
+Cash loans,Commercial associate,30-39,falta,DAYS_EMPLOYED,0
+Cash loans,Commercial associate,30-39,presente,DAYS_EMPLOYED,0
+Cash loans,Commercial associate,40-49,falta,DAYS_EMPLOYED,0
+Cash loans,Commercial associate,40-49,presente,DAYS_EMPLOYED,0
+Cash loans,Commercial associate,50-59,falta,DAYS_EMPLOYED,0
+Cash loans,Commercial associate,50-59,presente,DAYS_EMPLOYED,0
+Cash loans,Commercial associate,60+,falta,DAYS_EMPLOYED,0
+Cash loans,Commercial associate,60+,presente,DAYS_EMPLOYED,0
+Cash loans,Commercial associate,<30,falta,DAYS_EMPLOYED,0
+Cash loans,Commercial associate,<30,presente,DAYS_EMPLOYED,0
+Cash loans,Otros,30-39,falta,DAYS_EMPLOYED,0
+Cash loans,Otros,30-39,presente,DAYS_EMPLOYED,2
+Cash loans,Otros,40-49,falta,DAYS_EMPLOYED,3
+Cash loans,Otros,40-49,presente,DAYS_EMPLOYED,1
+Cash loans,Otros,50-59,falta,DAYS_EMPLOYED,1
+Cash loans,Otros,50-59,presente,DAYS_EMPLOYED,0
+Cash loans,Otros,60+,falta,DAYS_EMPLOYED,2
+Cash loans,Otros,60+,presente,DAYS_EMPLOYED,1
+Cash loans,Otros,<30,falta,DAYS_EMPLOYED,1
+Cash loans,Pensioner,30-39,falta,DAYS_EMPLOYED,193
+Cash loans,Pensioner,30-39,presente,DAYS_EMPLOYED,169
+Cash loans,Pensioner,40-49,falta,DAYS_EMPLOYED,833
+Cash loans,Pensioner,40-49,presente,DAYS_EMPLOYED,529
+Cash loans,Pensioner,50-59,falta,DAYS_EMPLOYED,12851
+Cash loans,Pensioner,50-59,presente,DAYS_EMPLOYED,4576
+Cash loans,Pensioner,60+,falta,DAYS_EMPLOYED,17996
+Cash loans,Pensioner,60+,presente,DAYS_EMPLOYED,4170
+Cash loans,Pensioner,<30,falta,DAYS_EMPLOYED,56
+Cash loans,Pensioner,<30,presente,DAYS_EMPLOYED,44
+Cash loans,State servant,30-39,falta,DAYS_EMPLOYED,0
+Cash loans,State servant,30-39,presente,DAYS_EMPLOYED,0
+Cash loans,State servant,40-49,falta,DAYS_EMPLOYED,0
+Cash loans,State servant,40-49,presente,DAYS_EMPLOYED,0
+Cash loans,State servant,50-59,falta,DAYS_EMPLOYED,0
+Cash loans,State servant,50-59,presente,DAYS_EMPLOYED,0
+Cash loans,State servant,60+,falta,DAYS_EMPLOYED,0
+Cash loans,State servant,60+,presente,DAYS_EMPLOYED,0
+Cash loans,State servant,<30,falta,DAYS_EMPLOYED,0
+Cash loans,State servant,<30,presente,DAYS_EMPLOYED,0
+Cash loans,Working,30-39,falta,DAYS_EMPLOYED,0
+Cash loans,Working,30-39,presente,DAYS_EMPLOYED,0
+Cash loans,Working,40-49,falta,DAYS_EMPLOYED,0
+Cash loans,Working,40-49,presente,DAYS_EMPLOYED,0
+Cash loans,Working,50-59,falta,DAYS_EMPLOYED,0
+Cash loans,Working,50-59,presente,DAYS_EMPLOYED,0
+Cash loans,Working,60+,falta,DAYS_EMPLOYED,0
+Cash loans,Working,60+,presente,DAYS_EMPLOYED,0
+Cash loans,Working,<30,falta,DAYS_EMPLOYED,0
+Cash loans,Working,<30,presente,DAYS_EMPLOYED,0
+Revolving loans,Commercial associate,30-39,falta,DAYS_EMPLOYED,0
+Revolving loans,Commercial associate,30-39,presente,DAYS_EMPLOYED,0
+Revolving loans,Commercial associate,40-49,falta,DAYS_EMPLOYED,0
+Revolving loans,Commercial associate,40-49,presente,DAYS_EMPLOYED,0
+Revolving loans,Commercial associate,50-59,falta,DAYS_EMPLOYED,0
+Revolving loans,Commercial associate,50-59,presente,DAYS_EMPLOYED,0
+Revolving loans,Commercial associate,60+,falta,DAYS_EMPLOYED,0
+Revolving loans,Commercial associate,60+,presente,DAYS_EMPLOYED,0
+Revolving loans,Commercial associate,<30,falta,DAYS_EMPLOYED,0
+Revolving loans,Commercial associate,<30,presente,DAYS_EMPLOYED,0
+Revolving loans,Otros,30-39,falta,DAYS_EMPLOYED,1
+Revolving loans,Otros,40-49,presente,DAYS_EMPLOYED,2
+Revolving loans,Otros,50-59,falta,DAYS_EMPLOYED,1
+Revolving loans,Otros,50-59,presente,DAYS_EMPLOYED,0
+Revolving loans,Otros,60+,presente,DAYS_EMPLOYED,0
+Revolving loans,Otros,<30,falta,DAYS_EMPLOYED,2
+Revolving loans,Otros,<30,presente,DAYS_EMPLOYED,0
+Revolving loans,Pensioner,30-39,falta,DAYS_EMPLOYED,19
+Revolving loans,Pensioner,30-39,presente,DAYS_EMPLOYED,12
+Revolving loans,Pensioner,40-49,falta,DAYS_EMPLOYED,62
+Revolving loans,Pensioner,40-49,presente,DAYS_EMPLOYED,51
+Revolving loans,Pensioner,50-59,falta,DAYS_EMPLOYED,965
+Revolving loans,Pensioner,50-59,presente,DAYS_EMPLOYED,383
+Revolving loans,Pensioner,60+,falta,DAYS_EMPLOYED,897
+Revolving loans,Pensioner,60+,presente,DAYS_EMPLOYED,306
+Revolving loans,Pensioner,<30,falta,DAYS_EMPLOYED,4
+Revolving loans,Pensioner,<30,presente,DAYS_EMPLOYED,10
+Revolving loans,State servant,30-39,falta,DAYS_EMPLOYED,0
+Revolving loans,State servant,30-39,presente,DAYS_EMPLOYED,0
+Revolving loans,State servant,40-49,falta,DAYS_EMPLOYED,0
+Revolving loans,State servant,40-49,presente,DAYS_EMPLOYED,0
+Revolving loans,State servant,50-59,falta,DAYS_EMPLOYED,0
+Revolving loans,State servant,50-59,presente,DAYS_EMPLOYED,0
+Revolving loans,State servant,60+,falta,DAYS_EMPLOYED,0
+Revolving loans,State servant,60+,presente,DAYS_EMPLOYED,0
+Revolving loans,State servant,<30,falta,DAYS_EMPLOYED,0
+Revolving loans,State servant,<30,presente,DAYS_EMPLOYED,0
+Revolving loans,Working,30-39,falta,DAYS_EMPLOYED,0
+Revolving loans,Working,30-39,presente,DAYS_EMPLOYED,0
+Revolving loans,Working,40-49,falta,DAYS_EMPLOYED,0
+Revolving loans,Working,40-49,presente,DAYS_EMPLOYED,0
+Revolving loans,Working,50-59,falta,DAYS_EMPLOYED,0
+Revolving loans,Working,50-59,presente,DAYS_EMPLOYED,0
+Revolving loans,Working,60+,falta,DAYS_EMPLOYED,0
+Revolving loans,Working,60+,presente,DAYS_EMPLOYED,0
+Revolving loans,Working,<30,falta,DAYS_EMPLOYED,0
+Revolving loans,Working,<30,presente,DAYS_EMPLOYED,0
+Cash loans,Commercial associate,30-39,falta,BURO_AMT_CREDIT_SUM_MAX,975
+Cash loans,Commercial associate,30-39,presente,BURO_AMT_CREDIT_SUM_MAX,1142
+Cash loans,Commercial associate,40-49,falta,BURO_AMT_CREDIT_SUM_MAX,1118
+Cash loans,Commercial associate,40-49,presente,BURO_AMT_CREDIT_SUM_MAX,801
+Cash loans,Commercial associate,50-59,falta,BURO_AMT_CREDIT_SUM_MAX,911
+Cash loans,Commercial associate,50-59,presente,BURO_AMT_CREDIT_SUM_MAX,362
+Cash loans,Commercial associate,60+,falta,BURO_AMT_CREDIT_SUM_MAX,115
+Cash loans,Commercial associate,60+,presente,BURO_AMT_CREDIT_SUM_MAX,31
+Cash loans,Commercial associate,<30,falta,BURO_AMT_CREDIT_SUM_MAX,776
+Cash loans,Commercial associate,<30,presente,BURO_AMT_CREDIT_SUM_MAX,984
+Cash loans,Otros,30-39,falta,BURO_AMT_CREDIT_SUM_MAX,0
+Cash loans,Otros,30-39,presente,BURO_AMT_CREDIT_SUM_MAX,3
+Cash loans,Otros,40-49,falta,BURO_AMT_CREDIT_SUM_MAX,4
+Cash loans,Otros,40-49,presente,BURO_AMT_CREDIT_SUM_MAX,1
+Cash loans,Otros,50-59,falta,BURO_AMT_CREDIT_SUM_MAX,2
+Cash loans,Otros,50-59,presente,BURO_AMT_CREDIT_SUM_MAX,0
+Cash loans,Otros,60+,falta,BURO_AMT_CREDIT_SUM_MAX,2
+Cash loans,Otros,60+,presente,BURO_AMT_CREDIT_SUM_MAX,1
+Cash loans,Otros,<30,falta,BURO_AMT_CREDIT_SUM_MAX,1
+Cash loans,Pensioner,30-39,falta,BURO_AMT_CREDIT_SUM_MAX,65
+Cash loans,Pensioner,30-39,presente,BURO_AMT_CREDIT_SUM_MAX,33
+Cash loans,Pensioner,40-49,falta,BURO_AMT_CREDIT_SUM_MAX,151
+Cash loans,Pensioner,40-49,presente,BURO_AMT_CREDIT_SUM_MAX,87
+Cash loans,Pensioner,50-59,falta,BURO_AMT_CREDIT_SUM_MAX,1895
+Cash loans,Pensioner,50-59,presente,BURO_AMT_CREDIT_SUM_MAX,564
+Cash loans,Pensioner,60+,falta,BURO_AMT_CREDIT_SUM_MAX,2887
+Cash loans,Pensioner,60+,presente,BURO_AMT_CREDIT_SUM_MAX,542
+Cash loans,Pensioner,<30,falta,BURO_AMT_CREDIT_SUM_MAX,24
+Cash loans,Pensioner,<30,presente,BURO_AMT_CREDIT_SUM_MAX,13
+Cash loans,State servant,30-39,falta,BURO_AMT_CREDIT_SUM_MAX,210
+Cash loans,State servant,30-39,presente,BURO_AMT_CREDIT_SUM_MAX,294
+Cash loans,State servant,40-49,falta,BURO_AMT_CREDIT_SUM_MAX,279
+Cash loans,State servant,40-49,presente,BURO_AMT_CREDIT_SUM_MAX,184
+Cash loans,State servant,50-59,falta,BURO_AMT_CREDIT_SUM_MAX,211
+Cash loans,State servant,50-59,presente,BURO_AMT_CREDIT_SUM_MAX,101
+Cash loans,State servant,60+,falta,BURO_AMT_CREDIT_SUM_MAX,34
+Cash loans,State servant,60+,presente,BURO_AMT_CREDIT_SUM_MAX,10
+Cash loans,State servant,<30,falta,BURO_AMT_CREDIT_SUM_MAX,141
+Cash loans,State servant,<30,presente,BURO_AMT_CREDIT_SUM_MAX,222
+Cash loans,Working,30-39,falta,BURO_AMT_CREDIT_SUM_MAX,2538
+Cash loans,Working,30-39,presente,BURO_AMT_CREDIT_SUM_MAX,2465
+Cash loans,Working,40-49,falta,BURO_AMT_CREDIT_SUM_MAX,2842
+Cash loans,Working,40-49,presente,BURO_AMT_CREDIT_SUM_MAX,1546
+Cash loans,Working,50-59,falta,BURO_AMT_CREDIT_SUM_MAX,2142
+Cash loans,Working,50-59,presente,BURO_AMT_CREDIT_SUM_MAX,739
+Cash loans,Working,60+,falta,BURO_AMT_CREDIT_SUM_MAX,237
+Cash loans,Working,60+,presente,BURO_AMT_CREDIT_SUM_MAX,59
+Cash loans,Working,<30,falta,BURO_AMT_CREDIT_SUM_MAX,1791
+Cash loans,Working,<30,presente,BURO_AMT_CREDIT_SUM_MAX,2110
+Revolving loans,Commercial associate,30-39,falta,BURO_AMT_CREDIT_SUM_MAX,136
+Revolving loans,Commercial associate,30-39,presente,BURO_AMT_CREDIT_SUM_MAX,160
+Revolving loans,Commercial associate,40-49,falta,BURO_AMT_CREDIT_SUM_MAX,141
+Revolving loans,Commercial associate,40-49,presente,BURO_AMT_CREDIT_SUM_MAX,119
+Revolving loans,Commercial associate,50-59,falta,BURO_AMT_CREDIT_SUM_MAX,87
+Revolving loans,Commercial associate,50-59,presente,BURO_AMT_CREDIT_SUM_MAX,37
+Revolving loans,Commercial associate,60+,falta,BURO_AMT_CREDIT_SUM_MAX,15
+Revolving loans,Commercial associate,60+,presente,BURO_AMT_CREDIT_SUM_MAX,6
+Revolving loans,Commercial associate,<30,falta,BURO_AMT_CREDIT_SUM_MAX,206
+Revolving loans,Commercial associate,<30,presente,BURO_AMT_CREDIT_SUM_MAX,216
+Revolving loans,Otros,30-39,falta,BURO_AMT_CREDIT_SUM_MAX,1
+Revolving loans,Otros,40-49,presente,BURO_AMT_CREDIT_SUM_MAX,2
+Revolving loans,Otros,50-59,falta,BURO_AMT_CREDIT_SUM_MAX,2
+Revolving loans,Otros,50-59,presente,BURO_AMT_CREDIT_SUM_MAX,1
+Revolving loans,Otros,60+,presente,BURO_AMT_CREDIT_SUM_MAX,1
+Revolving loans,Otros,<30,falta,BURO_AMT_CREDIT_SUM_MAX,1
+Revolving loans,Otros,<30,presente,BURO_AMT_CREDIT_SUM_MAX,1
+Revolving loans,Pensioner,30-39,falta,BURO_AMT_CREDIT_SUM_MAX,5
+Revolving loans,Pensioner,30-39,presente,BURO_AMT_CREDIT_SUM_MAX,3
+Revolving loans,Pensioner,40-49,falta,BURO_AMT_CREDIT_SUM_MAX,20
+Revolving loans,Pensioner,40-49,presente,BURO_AMT_CREDIT_SUM_MAX,10
+Revolving loans,Pensioner,50-59,falta,BURO_AMT_CREDIT_SUM_MAX,142
+Revolving loans,Pensioner,50-59,presente,BURO_AMT_CREDIT_SUM_MAX,50
+Revolving loans,Pensioner,60+,falta,BURO_AMT_CREDIT_SUM_MAX,127
+Revolving loans,Pensioner,60+,presente,BURO_AMT_CREDIT_SUM_MAX,39
+Revolving loans,Pensioner,<30,falta,BURO_AMT_CREDIT_SUM_MAX,2
+Revolving loans,Pensioner,<30,presente,BURO_AMT_CREDIT_SUM_MAX,1
+Revolving loans,State servant,30-39,falta,BURO_AMT_CREDIT_SUM_MAX,26
+Revolving loans,State servant,30-39,presente,BURO_AMT_CREDIT_SUM_MAX,22
+Revolving loans,State servant,40-49,falta,BURO_AMT_CREDIT_SUM_MAX,19
+Revolving loans,State servant,40-49,presente,BURO_AMT_CREDIT_SUM_MAX,19
+Revolving loans,State servant,50-59,falta,BURO_AMT_CREDIT_SUM_MAX,18
+Revolving loans,State servant,50-59,presente,BURO_AMT_CREDIT_SUM_MAX,5
+Revolving loans,State servant,60+,falta,BURO_AMT_CREDIT_SUM_MAX,4
+Revolving loans,State servant,60+,presente,BURO_AMT_CREDIT_SUM_MAX,1
+Revolving loans,State servant,<30,falta,BURO_AMT_CREDIT_SUM_MAX,42
+Revolving loans,State servant,<30,presente,BURO_AMT_CREDIT_SUM_MAX,28
+Revolving loans,Working,30-39,falta,BURO_AMT_CREDIT_SUM_MAX,241
+Revolving loans,Working,30-39,presente,BURO_AMT_CREDIT_SUM_MAX,240
+Revolving loans,Working,40-49,falta,BURO_AMT_CREDIT_SUM_MAX,263
+Revolving loans,Working,40-49,presente,BURO_AMT_CREDIT_SUM_MAX,166
+Revolving loans,Working,50-59,falta,BURO_AMT_CREDIT_SUM_MAX,151
+Revolving loans,Working,50-59,presente,BURO_AMT_CREDIT_SUM_MAX,71
+Revolving loans,Working,60+,falta,BURO_AMT_CREDIT_SUM_MAX,16
+Revolving loans,Working,60+,presente,BURO_AMT_CREDIT_SUM_MAX,6
+Revolving loans,Working,<30,falta,BURO_AMT_CREDIT_SUM_MAX,325
+Revolving loans,Working,<30,presente,BURO_AMT_CREDIT_SUM_MAX,406
+Cash loans,Commercial associate,30-39,falta,BURO_AMT_CREDIT_SUM_MIN,975
+Cash loans,Commercial associate,30-39,presente,BURO_AMT_CREDIT_SUM_MIN,1142
+Cash loans,Commercial associate,40-49,falta,BURO_AMT_CREDIT_SUM_MIN,1118
+Cash loans,Commercial associate,40-49,presente,BURO_AMT_CREDIT_SUM_MIN,801
+Cash loans,Commercial associate,50-59,falta,BURO_AMT_CREDIT_SUM_MIN,911
+Cash loans,Commercial associate,50-59,presente,BURO_AMT_CREDIT_SUM_MIN,362
+Cash loans,Commercial associate,60+,falta,BURO_AMT_CREDIT_SUM_MIN,115
+Cash loans,Commercial associate,60+,presente,BURO_AMT_CREDIT_SUM_MIN,31
+Cash loans,Commercial associate,<30,falta,BURO_AMT_CREDIT_SUM_MIN,776
+Cash loans,Commercial associate,<30,presente,BURO_AMT_CREDIT_SUM_MIN,984
+Cash loans,Otros,30-39,falta,BURO_AMT_CREDIT_SUM_MIN,0
+Cash loans,Otros,30-39,presente,BURO_AMT_CREDIT_SUM_MIN,3
+Cash loans,Otros,40-49,falta,BURO_AMT_CREDIT_SUM_MIN,4
+Cash loans,Otros,40-49,presente,BURO_AMT_CREDIT_SUM_MIN,1
+Cash loans,Otros,50-59,falta,BURO_AMT_CREDIT_SUM_MIN,2
+Cash loans,Otros,50-59,presente,BURO_AMT_CREDIT_SUM_MIN,0
+Cash loans,Otros,60+,falta,BURO_AMT_CREDIT_SUM_MIN,2
+Cash loans,Otros,60+,presente,BURO_AMT_CREDIT_SUM_MIN,1
+Cash loans,Otros,<30,falta,BURO_AMT_CREDIT_SUM_MIN,1
+Cash loans,Pensioner,30-39,falta,BURO_AMT_CREDIT_SUM_MIN,65
+Cash loans,Pensioner,30-39,presente,BURO_AMT_CREDIT_SUM_MIN,33
+Cash loans,Pensioner,40-49,falta,BURO_AMT_CREDIT_SUM_MIN,151
+Cash loans,Pensioner,40-49,presente,BURO_AMT_CREDIT_SUM_MIN,87
+Cash loans,Pensioner,50-59,falta,BURO_AMT_CREDIT_SUM_MIN,1895
+Cash loans,Pensioner,50-59,presente,BURO_AMT_CREDIT_SUM_MIN,564
+Cash loans,Pensioner,60+,falta,BURO_AMT_CREDIT_SUM_MIN,2887
+Cash loans,Pensioner,60+,presente,BURO_AMT_CREDIT_SUM_MIN,542
+Cash loans,Pensioner,<30,falta,BURO_AMT_CREDIT_SUM_MIN,24
+Cash loans,Pensioner,<30,presente,BURO_AMT_CREDIT_SUM_MIN,13
+Cash loans,State servant,30-39,falta,BURO_AMT_CREDIT_SUM_MIN,210
+Cash loans,State servant,30-39,presente,BURO_AMT_CREDIT_SUM_MIN,294
+Cash loans,State servant,40-49,falta,BURO_AMT_CREDIT_SUM_MIN,279
+Cash loans,State servant,40-49,presente,BURO_AMT_CREDIT_SUM_MIN,184
+Cash loans,State servant,50-59,falta,BURO_AMT_CREDIT_SUM_MIN,211
+Cash loans,State servant,50-59,presente,BURO_AMT_CREDIT_SUM_MIN,101
+Cash loans,State servant,60+,falta,BURO_AMT_CREDIT_SUM_MIN,34
+Cash loans,State servant,60+,presente,BURO_AMT_CREDIT_SUM_MIN,10
+Cash loans,State servant,<30,falta,BURO_AMT_CREDIT_SUM_MIN,141
+Cash loans,State servant,<30,presente,BURO_AMT_CREDIT_SUM_MIN,222
+Cash loans,Working,30-39,falta,BURO_AMT_CREDIT_SUM_MIN,2538
+Cash loans,Working,30-39,presente,BURO_AMT_CREDIT_SUM_MIN,2465
+Cash loans,Working,40-49,falta,BURO_AMT_CREDIT_SUM_MIN,2842
+Cash loans,Working,40-49,presente,BURO_AMT_CREDIT_SUM_MIN,1546
+Cash loans,Working,50-59,falta,BURO_AMT_CREDIT_SUM_MIN,2142
+Cash loans,Working,50-59,presente,BURO_AMT_CREDIT_SUM_MIN,739
+Cash loans,Working,60+,falta,BURO_AMT_CREDIT_SUM_MIN,237
+Cash loans,Working,60+,presente,BURO_AMT_CREDIT_SUM_MIN,59
+Cash loans,Working,<30,falta,BURO_AMT_CREDIT_SUM_MIN,1791
+Cash loans,Working,<30,presente,BURO_AMT_CREDIT_SUM_MIN,2110
+Revolving loans,Commercial associate,30-39,falta,BURO_AMT_CREDIT_SUM_MIN,136
+Revolving loans,Commercial associate,30-39,presente,BURO_AMT_CREDIT_SUM_MIN,160
+Revolving loans,Commercial associate,40-49,falta,BURO_AMT_CREDIT_SUM_MIN,141
+Revolving loans,Commercial associate,40-49,presente,BURO_AMT_CREDIT_SUM_MIN,119
+Revolving loans,Commercial associate,50-59,falta,BURO_AMT_CREDIT_SUM_MIN,87
+Revolving loans,Commercial associate,50-59,presente,BURO_AMT_CREDIT_SUM_MIN,37
+Revolving loans,Commercial associate,60+,falta,BURO_AMT_CREDIT_SUM_MIN,15
+Revolving loans,Commercial associate,60+,presente,BURO_AMT_CREDIT_SUM_MIN,6
+Revolving loans,Commercial associate,<30,falta,BURO_AMT_CREDIT_SUM_MIN,206
+Revolving loans,Commercial associate,<30,presente,BURO_AMT_CREDIT_SUM_MIN,216
+Revolving loans,Otros,30-39,falta,BURO_AMT_CREDIT_SUM_MIN,1
+Revolving loans,Otros,40-49,presente,BURO_AMT_CREDIT_SUM_MIN,2
+Revolving loans,Otros,50-59,falta,BURO_AMT_CREDIT_SUM_MIN,2
+Revolving loans,Otros,50-59,presente,BURO_AMT_CREDIT_SUM_MIN,1
+Revolving loans,Otros,60+,presente,BURO_AMT_CREDIT_SUM_MIN,1
+Revolving loans,Otros,<30,falta,BURO_AMT_CREDIT_SUM_MIN,1
+Revolving loans,Otros,<30,presente,BURO_AMT_CREDIT_SUM_MIN,1
+Revolving loans,Pensioner,30-39,falta,BURO_AMT_CREDIT_SUM_MIN,5
+Revolving loans,Pensioner,30-39,presente,BURO_AMT_CREDIT_SUM_MIN,3
+Revolving loans,Pensioner,40-49,falta,BURO_AMT_CREDIT_SUM_MIN,20
+Revolving loans,Pensioner,40-49,presente,BURO_AMT_CREDIT_SUM_MIN,10
+Revolving loans,Pensioner,50-59,falta,BURO_AMT_CREDIT_SUM_MIN,142
+Revolving loans,Pensioner,50-59,presente,BURO_AMT_CREDIT_SUM_MIN,50
+Revolving loans,Pensioner,60+,falta,BURO_AMT_CREDIT_SUM_MIN,127
+Revolving loans,Pensioner,60+,presente,BURO_AMT_CREDIT_SUM_MIN,39
+Revolving loans,Pensioner,<30,falta,BURO_AMT_CREDIT_SUM_MIN,2
+Revolving loans,Pensioner,<30,presente,BURO_AMT_CREDIT_SUM_MIN,1
+Revolving loans,State servant,30-39,falta,BURO_AMT_CREDIT_SUM_MIN,26
+Revolving loans,State servant,30-39,presente,BURO_AMT_CREDIT_SUM_MIN,22
+Revolving loans,State servant,40-49,falta,BURO_AMT_CREDIT_SUM_MIN,19
+Revolving loans,State servant,40-49,presente,BURO_AMT_CREDIT_SUM_MIN,19
+Revolving loans,State servant,50-59,falta,BURO_AMT_CREDIT_SUM_MIN,18
+Revolving loans,State servant,50-59,presente,BURO_AMT_CREDIT_SUM_MIN,5
+Revolving loans,State servant,60+,falta,BURO_AMT_CREDIT_SUM_MIN,4
+Revolving loans,State servant,60+,presente,BURO_AMT_CREDIT_SUM_MIN,1
+Revolving loans,State servant,<30,falta,BURO_AMT_CREDIT_SUM_MIN,42
+Revolving loans,State servant,<30,presente,BURO_AMT_CREDIT_SUM_MIN,28
+Revolving loans,Working,30-39,falta,BURO_AMT_CREDIT_SUM_MIN,241
+Revolving loans,Working,30-39,presente,BURO_AMT_CREDIT_SUM_MIN,240
+Revolving loans,Working,40-49,falta,BURO_AMT_CREDIT_SUM_MIN,263
+Revolving loans,Working,40-49,presente,BURO_AMT_CREDIT_SUM_MIN,166
+Revolving loans,Working,50-59,falta,BURO_AMT_CREDIT_SUM_MIN,151
+Revolving loans,Working,50-59,presente,BURO_AMT_CREDIT_SUM_MIN,71
+Revolving loans,Working,60+,falta,BURO_AMT_CREDIT_SUM_MIN,16
+Revolving loans,Working,60+,presente,BURO_AMT_CREDIT_SUM_MIN,6
+Revolving loans,Working,<30,falta,BURO_AMT_CREDIT_SUM_MIN,325
+Revolving loans,Working,<30,presente,BURO_AMT_CREDIT_SUM_MIN,406
+Cash loans,Commercial associate,30-39,falta,BURO_AMT_CREDIT_SUM_MEAN,975
+Cash loans,Commercial associate,30-39,presente,BURO_AMT_CREDIT_SUM_MEAN,1142
+Cash loans,Commercial associate,40-49,falta,BURO_AMT_CREDIT_SUM_MEAN,1118
+Cash loans,Commercial associate,40-49,presente,BURO_AMT_CREDIT_SUM_MEAN,801
+Cash loans,Commercial associate,50-59,falta,BURO_AMT_CREDIT_SUM_MEAN,911
+Cash loans,Commercial associate,50-59,presente,BURO_AMT_CREDIT_SUM_MEAN,362
+Cash loans,Commercial associate,60+,falta,BURO_AMT_CREDIT_SUM_MEAN,115
+Cash loans,Commercial associate,60+,presente,BURO_AMT_CREDIT_SUM_MEAN,31
+Cash loans,Commercial associate,<30,falta,BURO_AMT_CREDIT_SUM_MEAN,776
+Cash loans,Commercial associate,<30,presente,BURO_AMT_CREDIT_SUM_MEAN,984
+Cash loans,Otros,30-39,falta,BURO_AMT_CREDIT_SUM_MEAN,0
+Cash loans,Otros,30-39,presente,BURO_AMT_CREDIT_SUM_MEAN,3
+Cash loans,Otros,40-49,falta,BURO_AMT_CREDIT_SUM_MEAN,4
+Cash loans,Otros,40-49,presente,BURO_AMT_CREDIT_SUM_MEAN,1
+Cash loans,Otros,50-59,falta,BURO_AMT_CREDIT_SUM_MEAN,2
+Cash loans,Otros,50-59,presente,BURO_AMT_CREDIT_SUM_MEAN,0
+Cash loans,Otros,60+,falta,BURO_AMT_CREDIT_SUM_MEAN,2
+Cash loans,Otros,60+,presente,BURO_AMT_CREDIT_SUM_MEAN,1
+Cash loans,Otros,<30,falta,BURO_AMT_CREDIT_SUM_MEAN,1
+Cash loans,Pensioner,30-39,falta,BURO_AMT_CREDIT_SUM_MEAN,65
+Cash loans,Pensioner,30-39,presente,BURO_AMT_CREDIT_SUM_MEAN,33
+Cash loans,Pensioner,40-49,falta,BURO_AMT_CREDIT_SUM_MEAN,151
+Cash loans,Pensioner,40-49,presente,BURO_AMT_CREDIT_SUM_MEAN,87
+Cash loans,Pensioner,50-59,falta,BURO_AMT_CREDIT_SUM_MEAN,1895
+Cash loans,Pensioner,50-59,presente,BURO_AMT_CREDIT_SUM_MEAN,564
+Cash loans,Pensioner,60+,falta,BURO_AMT_CREDIT_SUM_MEAN,2887
+Cash loans,Pensioner,60+,presente,BURO_AMT_CREDIT_SUM_MEAN,542
+Cash loans,Pensioner,<30,falta,BURO_AMT_CREDIT_SUM_MEAN,24
+Cash loans,Pensioner,<30,presente,BURO_AMT_CREDIT_SUM_MEAN,13
+Cash loans,State servant,30-39,falta,BURO_AMT_CREDIT_SUM_MEAN,210
+Cash loans,State servant,30-39,presente,BURO_AMT_CREDIT_SUM_MEAN,294
+Cash loans,State servant,40-49,falta,BURO_AMT_CREDIT_SUM_MEAN,279
+Cash loans,State servant,40-49,presente,BURO_AMT_CREDIT_SUM_MEAN,184
+Cash loans,State servant,50-59,falta,BURO_AMT_CREDIT_SUM_MEAN,211
+Cash loans,State servant,50-59,presente,BURO_AMT_CREDIT_SUM_MEAN,101
+Cash loans,State servant,60+,falta,BURO_AMT_CREDIT_SUM_MEAN,34
+Cash loans,State servant,60+,presente,BURO_AMT_CREDIT_SUM_MEAN,10
+Cash loans,State servant,<30,falta,BURO_AMT_CREDIT_SUM_MEAN,141
+Cash loans,State servant,<30,presente,BURO_AMT_CREDIT_SUM_MEAN,222
+Cash loans,Working,30-39,falta,BURO_AMT_CREDIT_SUM_MEAN,2538
+Cash loans,Working,30-39,presente,BURO_AMT_CREDIT_SUM_MEAN,2465
+Cash loans,Working,40-49,falta,BURO_AMT_CREDIT_SUM_MEAN,2842
+Cash loans,Working,40-49,presente,BURO_AMT_CREDIT_SUM_MEAN,1546
+Cash loans,Working,50-59,falta,BURO_AMT_CREDIT_SUM_MEAN,2142
+Cash loans,Working,50-59,presente,BURO_AMT_CREDIT_SUM_MEAN,739
+Cash loans,Working,60+,falta,BURO_AMT_CREDIT_SUM_MEAN,237
+Cash loans,Working,60+,presente,BURO_AMT_CREDIT_SUM_MEAN,59
+Cash loans,Working,<30,falta,BURO_AMT_CREDIT_SUM_MEAN,1791
+Cash loans,Working,<30,presente,BURO_AMT_CREDIT_SUM_MEAN,2110
+Revolving loans,Commercial associate,30-39,falta,BURO_AMT_CREDIT_SUM_MEAN,136
+Revolving loans,Commercial associate,30-39,presente,BURO_AMT_CREDIT_SUM_MEAN,160
+Revolving loans,Commercial associate,40-49,falta,BURO_AMT_CREDIT_SUM_MEAN,141
+Revolving loans,Commercial associate,40-49,presente,BURO_AMT_CREDIT_SUM_MEAN,119
+Revolving loans,Commercial associate,50-59,falta,BURO_AMT_CREDIT_SUM_MEAN,87
+Revolving loans,Commercial associate,50-59,presente,BURO_AMT_CREDIT_SUM_MEAN,37
+Revolving loans,Commercial associate,60+,falta,BURO_AMT_CREDIT_SUM_MEAN,15
+Revolving loans,Commercial associate,60+,presente,BURO_AMT_CREDIT_SUM_MEAN,6
+Revolving loans,Commercial associate,<30,falta,BURO_AMT_CREDIT_SUM_MEAN,206
+Revolving loans,Commercial associate,<30,presente,BURO_AMT_CREDIT_SUM_MEAN,216
+Revolving loans,Otros,30-39,falta,BURO_AMT_CREDIT_SUM_MEAN,1
+Revolving loans,Otros,40-49,presente,BURO_AMT_CREDIT_SUM_MEAN,2
+Revolving loans,Otros,50-59,falta,BURO_AMT_CREDIT_SUM_MEAN,2
+Revolving loans,Otros,50-59,presente,BURO_AMT_CREDIT_SUM_MEAN,1
+Revolving loans,Otros,60+,presente,BURO_AMT_CREDIT_SUM_MEAN,1
+Revolving loans,Otros,<30,falta,BURO_AMT_CREDIT_SUM_MEAN,1
+Revolving loans,Otros,<30,presente,BURO_AMT_CREDIT_SUM_MEAN,1
+Revolving loans,Pensioner,30-39,falta,BURO_AMT_CREDIT_SUM_MEAN,5
+Revolving loans,Pensioner,30-39,presente,BURO_AMT_CREDIT_SUM_MEAN,3
+Revolving loans,Pensioner,40-49,falta,BURO_AMT_CREDIT_SUM_MEAN,20
+Revolving loans,Pensioner,40-49,presente,BURO_AMT_CREDIT_SUM_MEAN,10
+Revolving loans,Pensioner,50-59,falta,BURO_AMT_CREDIT_SUM_MEAN,142
+Revolving loans,Pensioner,50-59,presente,BURO_AMT_CREDIT_SUM_MEAN,50
+Revolving loans,Pensioner,60+,falta,BURO_AMT_CREDIT_SUM_MEAN,127
+Revolving loans,Pensioner,60+,presente,BURO_AMT_CREDIT_SUM_MEAN,39
+Revolving loans,Pensioner,<30,falta,BURO_AMT_CREDIT_SUM_MEAN,2
+Revolving loans,Pensioner,<30,presente,BURO_AMT_CREDIT_SUM_MEAN,1
+Revolving loans,State servant,30-39,falta,BURO_AMT_CREDIT_SUM_MEAN,26
+Revolving loans,State servant,30-39,presente,BURO_AMT_CREDIT_SUM_MEAN,22
+Revolving loans,State servant,40-49,falta,BURO_AMT_CREDIT_SUM_MEAN,19
+Revolving loans,State servant,40-49,presente,BURO_AMT_CREDIT_SUM_MEAN,19
+Revolving loans,State servant,50-59,falta,BURO_AMT_CREDIT_SUM_MEAN,18
+Revolving loans,State servant,50-59,presente,BURO_AMT_CREDIT_SUM_MEAN,5
+Revolving loans,State servant,60+,falta,BURO_AMT_CREDIT_SUM_MEAN,4
+Revolving loans,State servant,60+,presente,BURO_AMT_CREDIT_SUM_MEAN,1
+Revolving loans,State servant,<30,falta,BURO_AMT_CREDIT_SUM_MEAN,42
+Revolving loans,State servant,<30,presente,BURO_AMT_CREDIT_SUM_MEAN,28
+Revolving loans,Working,30-39,falta,BURO_AMT_CREDIT_SUM_MEAN,241
+Revolving loans,Working,30-39,presente,BURO_AMT_CREDIT_SUM_MEAN,240
+Revolving loans,Working,40-49,falta,BURO_AMT_CREDIT_SUM_MEAN,263
+Revolving loans,Working,40-49,presente,BURO_AMT_CREDIT_SUM_MEAN,166
+Revolving loans,Working,50-59,falta,BURO_AMT_CREDIT_SUM_MEAN,151
+Revolving loans,Working,50-59,presente,BURO_AMT_CREDIT_SUM_MEAN,71
+Revolving loans,Working,60+,falta,BURO_AMT_CREDIT_SUM_MEAN,16
+Revolving loans,Working,60+,presente,BURO_AMT_CREDIT_SUM_MEAN,6
+Revolving loans,Working,<30,falta,BURO_AMT_CREDIT_SUM_MEAN,325
+Revolving loans,Working,<30,presente,BURO_AMT_CREDIT_SUM_MEAN,406
+Cash loans,Commercial associate,30-39,falta,BURO_BB_BB_STATUS_4_SUM_SUM,975
+Cash loans,Commercial associate,30-39,presente,BURO_BB_BB_STATUS_4_SUM_SUM,1142
+Cash loans,Commercial associate,40-49,falta,BURO_BB_BB_STATUS_4_SUM_SUM,1118
+Cash loans,Commercial associate,40-49,presente,BURO_BB_BB_STATUS_4_SUM_SUM,801
+Cash loans,Commercial associate,50-59,falta,BURO_BB_BB_STATUS_4_SUM_SUM,911
+Cash loans,Commercial associate,50-59,presente,BURO_BB_BB_STATUS_4_SUM_SUM,361
+Cash loans,Commercial associate,60+,falta,BURO_BB_BB_STATUS_4_SUM_SUM,115
+Cash loans,Commercial associate,60+,presente,BURO_BB_BB_STATUS_4_SUM_SUM,31
+Cash loans,Commercial associate,<30,falta,BURO_BB_BB_STATUS_4_SUM_SUM,776
+Cash loans,Commercial associate,<30,presente,BURO_BB_BB_STATUS_4_SUM_SUM,984
+Cash loans,Otros,30-39,falta,BURO_BB_BB_STATUS_4_SUM_SUM,0
+Cash loans,Otros,30-39,presente,BURO_BB_BB_STATUS_4_SUM_SUM,3
+Cash loans,Otros,40-49,falta,BURO_BB_BB_STATUS_4_SUM_SUM,4
+Cash loans,Otros,40-49,presente,BURO_BB_BB_STATUS_4_SUM_SUM,1
+Cash loans,Otros,50-59,falta,BURO_BB_BB_STATUS_4_SUM_SUM,2
+Cash loans,Otros,50-59,presente,BURO_BB_BB_STATUS_4_SUM_SUM,0
+Cash loans,Otros,60+,falta,BURO_BB_BB_STATUS_4_SUM_SUM,2
+Cash loans,Otros,60+,presente,BURO_BB_BB_STATUS_4_SUM_SUM,1
+Cash loans,Otros,<30,falta,BURO_BB_BB_STATUS_4_SUM_SUM,1
+Cash loans,Pensioner,30-39,falta,BURO_BB_BB_STATUS_4_SUM_SUM,65
+Cash loans,Pensioner,30-39,presente,BURO_BB_BB_STATUS_4_SUM_SUM,33
+Cash loans,Pensioner,40-49,falta,BURO_BB_BB_STATUS_4_SUM_SUM,151
+Cash loans,Pensioner,40-49,presente,BURO_BB_BB_STATUS_4_SUM_SUM,87
+Cash loans,Pensioner,50-59,falta,BURO_BB_BB_STATUS_4_SUM_SUM,1895
+Cash loans,Pensioner,50-59,presente,BURO_BB_BB_STATUS_4_SUM_SUM,564
+Cash loans,Pensioner,60+,falta,BURO_BB_BB_STATUS_4_SUM_SUM,2887
+Cash loans,Pensioner,60+,presente,BURO_BB_BB_STATUS_4_SUM_SUM,542
+Cash loans,Pensioner,<30,falta,BURO_BB_BB_STATUS_4_SUM_SUM,24
+Cash loans,Pensioner,<30,presente,BURO_BB_BB_STATUS_4_SUM_SUM,13
+Cash loans,State servant,30-39,falta,BURO_BB_BB_STATUS_4_SUM_SUM,210
+Cash loans,State servant,30-39,presente,BURO_BB_BB_STATUS_4_SUM_SUM,294
+Cash loans,State servant,40-49,falta,BURO_BB_BB_STATUS_4_SUM_SUM,279
+Cash loans,State servant,40-49,presente,BURO_BB_BB_STATUS_4_SUM_SUM,184
+Cash loans,State servant,50-59,falta,BURO_BB_BB_STATUS_4_SUM_SUM,211
+Cash loans,State servant,50-59,presente,BURO_BB_BB_STATUS_4_SUM_SUM,101
+Cash loans,State servant,60+,falta,BURO_BB_BB_STATUS_4_SUM_SUM,34
+Cash loans,State servant,60+,presente,BURO_BB_BB_STATUS_4_SUM_SUM,10
+Cash loans,State servant,<30,falta,BURO_BB_BB_STATUS_4_SUM_SUM,141
+Cash loans,State servant,<30,presente,BURO_BB_BB_STATUS_4_SUM_SUM,222
+Cash loans,Working,30-39,falta,BURO_BB_BB_STATUS_4_SUM_SUM,2538
+Cash loans,Working,30-39,presente,BURO_BB_BB_STATUS_4_SUM_SUM,2465
+Cash loans,Working,40-49,falta,BURO_BB_BB_STATUS_4_SUM_SUM,2842
+Cash loans,Working,40-49,presente,BURO_BB_BB_STATUS_4_SUM_SUM,1546
+Cash loans,Working,50-59,falta,BURO_BB_BB_STATUS_4_SUM_SUM,2142
+Cash loans,Working,50-59,presente,BURO_BB_BB_STATUS_4_SUM_SUM,739
+Cash loans,Working,60+,falta,BURO_BB_BB_STATUS_4_SUM_SUM,237
+Cash loans,Working,60+,presente,BURO_BB_BB_STATUS_4_SUM_SUM,59
+Cash loans,Working,<30,falta,BURO_BB_BB_STATUS_4_SUM_SUM,1791
+Cash loans,Working,<30,presente,BURO_BB_BB_STATUS_4_SUM_SUM,2110
+Revolving loans,Commercial associate,30-39,falta,BURO_BB_BB_STATUS_4_SUM_SUM,136
+Revolving loans,Commercial associate,30-39,presente,BURO_BB_BB_STATUS_4_SUM_SUM,160
+Revolving loans,Commercial associate,40-49,falta,BURO_BB_BB_STATUS_4_SUM_SUM,141
+Revolving loans,Commercial associate,40-49,presente,BURO_BB_BB_STATUS_4_SUM_SUM,119
+Revolving loans,Commercial associate,50-59,falta,BURO_BB_BB_STATUS_4_SUM_SUM,87
+Revolving loans,Commercial associate,50-59,presente,BURO_BB_BB_STATUS_4_SUM_SUM,37
+Revolving loans,Commercial associate,60+,falta,BURO_BB_BB_STATUS_4_SUM_SUM,15
+Revolving loans,Commercial associate,60+,presente,BURO_BB_BB_STATUS_4_SUM_SUM,6
+Revolving loans,Commercial associate,<30,falta,BURO_BB_BB_STATUS_4_SUM_SUM,206
+Revolving loans,Commercial associate,<30,presente,BURO_BB_BB_STATUS_4_SUM_SUM,216
+Revolving loans,Otros,30-39,falta,BURO_BB_BB_STATUS_4_SUM_SUM,1
+Revolving loans,Otros,40-49,presente,BURO_BB_BB_STATUS_4_SUM_SUM,2
+Revolving loans,Otros,50-59,falta,BURO_BB_BB_STATUS_4_SUM_SUM,2
+Revolving loans,Otros,50-59,presente,BURO_BB_BB_STATUS_4_SUM_SUM,1
+Revolving loans,Otros,60+,presente,BURO_BB_BB_STATUS_4_SUM_SUM,1
+Revolving loans,Otros,<30,falta,BURO_BB_BB_STATUS_4_SUM_SUM,1
+Revolving loans,Otros,<30,presente,BURO_BB_BB_STATUS_4_SUM_SUM,1
+Revolving loans,Pensioner,30-39,falta,BURO_BB_BB_STATUS_4_SUM_SUM,5
+Revolving loans,Pensioner,30-39,presente,BURO_BB_BB_STATUS_4_SUM_SUM,3
+Revolving loans,Pensioner,40-49,falta,BURO_BB_BB_STATUS_4_SUM_SUM,20
+Revolving loans,Pensioner,40-49,presente,BURO_BB_BB_STATUS_4_SUM_SUM,10
+Revolving loans,Pensioner,50-59,falta,BURO_BB_BB_STATUS_4_SUM_SUM,142
+Revolving loans,Pensioner,50-59,presente,BURO_BB_BB_STATUS_4_SUM_SUM,50
+Revolving loans,Pensioner,60+,falta,BURO_BB_BB_STATUS_4_SUM_SUM,127
+Revolving loans,Pensioner,60+,presente,BURO_BB_BB_STATUS_4_SUM_SUM,39
+Revolving loans,Pensioner,<30,falta,BURO_BB_BB_STATUS_4_SUM_SUM,2
+Revolving loans,Pensioner,<30,presente,BURO_BB_BB_STATUS_4_SUM_SUM,1
+Revolving loans,State servant,30-39,falta,BURO_BB_BB_STATUS_4_SUM_SUM,26
+Revolving loans,State servant,30-39,presente,BURO_BB_BB_STATUS_4_SUM_SUM,22
+Revolving loans,State servant,40-49,falta,BURO_BB_BB_STATUS_4_SUM_SUM,19
+Revolving loans,State servant,40-49,presente,BURO_BB_BB_STATUS_4_SUM_SUM,19
+Revolving loans,State servant,50-59,falta,BURO_BB_BB_STATUS_4_SUM_SUM,18
+Revolving loans,State servant,50-59,presente,BURO_BB_BB_STATUS_4_SUM_SUM,5
+Revolving loans,State servant,60+,falta,BURO_BB_BB_STATUS_4_SUM_SUM,4
+Revolving loans,State servant,60+,presente,BURO_BB_BB_STATUS_4_SUM_SUM,1
+Revolving loans,State servant,<30,falta,BURO_BB_BB_STATUS_4_SUM_SUM,42
+Revolving loans,State servant,<30,presente,BURO_BB_BB_STATUS_4_SUM_SUM,28
+Revolving loans,Working,30-39,falta,BURO_BB_BB_STATUS_4_SUM_SUM,241
+Revolving loans,Working,30-39,presente,BURO_BB_BB_STATUS_4_SUM_SUM,240
+Revolving loans,Working,40-49,falta,BURO_BB_BB_STATUS_4_SUM_SUM,263
+Revolving loans,Working,40-49,presente,BURO_BB_BB_STATUS_4_SUM_SUM,166
+Revolving loans,Working,50-59,falta,BURO_BB_BB_STATUS_4_SUM_SUM,151
+Revolving loans,Working,50-59,presente,BURO_BB_BB_STATUS_4_SUM_SUM,71
+Revolving loans,Working,60+,falta,BURO_BB_BB_STATUS_4_SUM_SUM,16
+Revolving loans,Working,60+,presente,BURO_BB_BB_STATUS_4_SUM_SUM,6
+Revolving loans,Working,<30,falta,BURO_BB_BB_STATUS_4_SUM_SUM,325
+Revolving loans,Working,<30,presente,BURO_BB_BB_STATUS_4_SUM_SUM,406
+Cash loans,Commercial associate,30-39,falta,BURO_DEUDA_REL_SUM,975
+Cash loans,Commercial associate,30-39,presente,BURO_DEUDA_REL_SUM,1142
+Cash loans,Commercial associate,40-49,falta,BURO_DEUDA_REL_SUM,1118
+Cash loans,Commercial associate,40-49,presente,BURO_DEUDA_REL_SUM,801
+Cash loans,Commercial associate,50-59,falta,BURO_DEUDA_REL_SUM,911
+Cash loans,Commercial associate,50-59,presente,BURO_DEUDA_REL_SUM,361
+Cash loans,Commercial associate,60+,falta,BURO_DEUDA_REL_SUM,115
+Cash loans,Commercial associate,60+,presente,BURO_DEUDA_REL_SUM,31
+Cash loans,Commercial associate,<30,falta,BURO_DEUDA_REL_SUM,776
+Cash loans,Commercial associate,<30,presente,BURO_DEUDA_REL_SUM,984
+Cash loans,Otros,30-39,falta,BURO_DEUDA_REL_SUM,0
+Cash loans,Otros,30-39,presente,BURO_DEUDA_REL_SUM,3
+Cash loans,Otros,40-49,falta,BURO_DEUDA_REL_SUM,4
+Cash loans,Otros,40-49,presente,BURO_DEUDA_REL_SUM,1
+Cash loans,Otros,50-59,falta,BURO_DEUDA_REL_SUM,2
+Cash loans,Otros,50-59,presente,BURO_DEUDA_REL_SUM,0
+Cash loans,Otros,60+,falta,BURO_DEUDA_REL_SUM,2
+Cash loans,Otros,60+,presente,BURO_DEUDA_REL_SUM,1
+Cash loans,Otros,<30,falta,BURO_DEUDA_REL_SUM,1
+Cash loans,Pensioner,30-39,falta,BURO_DEUDA_REL_SUM,65
+Cash loans,Pensioner,30-39,presente,BURO_DEUDA_REL_SUM,33
+Cash loans,Pensioner,40-49,falta,BURO_DEUDA_REL_SUM,151
+Cash loans,Pensioner,40-49,presente,BURO_DEUDA_REL_SUM,87
+Cash loans,Pensioner,50-59,falta,BURO_DEUDA_REL_SUM,1895
+Cash loans,Pensioner,50-59,presente,BURO_DEUDA_REL_SUM,564
+Cash loans,Pensioner,60+,falta,BURO_DEUDA_REL_SUM,2887
+Cash loans,Pensioner,60+,presente,BURO_DEUDA_REL_SUM,542
+Cash loans,Pensioner,<30,falta,BURO_DEUDA_REL_SUM,24
+Cash loans,Pensioner,<30,presente,BURO_DEUDA_REL_SUM,13
+Cash loans,State servant,30-39,falta,BURO_DEUDA_REL_SUM,210
+Cash loans,State servant,30-39,presente,BURO_DEUDA_REL_SUM,294
+Cash loans,State servant,40-49,falta,BURO_DEUDA_REL_SUM,279
+Cash loans,State servant,40-49,presente,BURO_DEUDA_REL_SUM,184
+Cash loans,State servant,50-59,falta,BURO_DEUDA_REL_SUM,211
+Cash loans,State servant,50-59,presente,BURO_DEUDA_REL_SUM,101
+Cash loans,State servant,60+,falta,BURO_DEUDA_REL_SUM,34
+Cash loans,State servant,60+,presente,BURO_DEUDA_REL_SUM,10
+Cash loans,State servant,<30,falta,BURO_DEUDA_REL_SUM,141
+Cash loans,State servant,<30,presente,BURO_DEUDA_REL_SUM,222
+Cash loans,Working,30-39,falta,BURO_DEUDA_REL_SUM,2538
+Cash loans,Working,30-39,presente,BURO_DEUDA_REL_SUM,2465
+Cash loans,Working,40-49,falta,BURO_DEUDA_REL_SUM,2842
+Cash loans,Working,40-49,presente,BURO_DEUDA_REL_SUM,1546
+Cash loans,Working,50-59,falta,BURO_DEUDA_REL_SUM,2142
+Cash loans,Working,50-59,presente,BURO_DEUDA_REL_SUM,739
+Cash loans,Working,60+,falta,BURO_DEUDA_REL_SUM,237
+Cash loans,Working,60+,presente,BURO_DEUDA_REL_SUM,59
+Cash loans,Working,<30,falta,BURO_DEUDA_REL_SUM,1791
+Cash loans,Working,<30,presente,BURO_DEUDA_REL_SUM,2110
+Revolving loans,Commercial associate,30-39,falta,BURO_DEUDA_REL_SUM,136
+Revolving loans,Commercial associate,30-39,presente,BURO_DEUDA_REL_SUM,160
+Revolving loans,Commercial associate,40-49,falta,BURO_DEUDA_REL_SUM,141
+Revolving loans,Commercial associate,40-49,presente,BURO_DEUDA_REL_SUM,119
+Revolving loans,Commercial associate,50-59,falta,BURO_DEUDA_REL_SUM,87
+Revolving loans,Commercial associate,50-59,presente,BURO_DEUDA_REL_SUM,37
+Revolving loans,Commercial associate,60+,falta,BURO_DEUDA_REL_SUM,15
+Revolving loans,Commercial associate,60+,presente,BURO_DEUDA_REL_SUM,6
+Revolving loans,Commercial associate,<30,falta,BURO_DEUDA_REL_SUM,206
+Revolving loans,Commercial associate,<30,presente,BURO_DEUDA_REL_SUM,216
+Revolving loans,Otros,30-39,falta,BURO_DEUDA_REL_SUM,1
+Revolving loans,Otros,40-49,presente,BURO_DEUDA_REL_SUM,2
+Revolving loans,Otros,50-59,falta,BURO_DEUDA_REL_SUM,2
+Revolving loans,Otros,50-59,presente,BURO_DEUDA_REL_SUM,1
+Revolving loans,Otros,60+,presente,BURO_DEUDA_REL_SUM,1
+Revolving loans,Otros,<30,falta,BURO_DEUDA_REL_SUM,1
+Revolving loans,Otros,<30,presente,BURO_DEUDA_REL_SUM,1
+Revolving loans,Pensioner,30-39,falta,BURO_DEUDA_REL_SUM,5
+Revolving loans,Pensioner,30-39,presente,BURO_DEUDA_REL_SUM,3
+Revolving loans,Pensioner,40-49,falta,BURO_DEUDA_REL_SUM,20
+Revolving loans,Pensioner,40-49,presente,BURO_DEUDA_REL_SUM,10
+Revolving loans,Pensioner,50-59,falta,BURO_DEUDA_REL_SUM,142
+Revolving loans,Pensioner,50-59,presente,BURO_DEUDA_REL_SUM,50
+Revolving loans,Pensioner,60+,falta,BURO_DEUDA_REL_SUM,127
+Revolving loans,Pensioner,60+,presente,BURO_DEUDA_REL_SUM,39
+Revolving loans,Pensioner,<30,falta,BURO_DEUDA_REL_SUM,2
+Revolving loans,Pensioner,<30,presente,BURO_DEUDA_REL_SUM,1
+Revolving loans,State servant,30-39,falta,BURO_DEUDA_REL_SUM,26
+Revolving loans,State servant,30-39,presente,BURO_DEUDA_REL_SUM,22
+Revolving loans,State servant,40-49,falta,BURO_DEUDA_REL_SUM,19
+Revolving loans,State servant,40-49,presente,BURO_DEUDA_REL_SUM,19
+Revolving loans,State servant,50-59,falta,BURO_DEUDA_REL_SUM,18
+Revolving loans,State servant,50-59,presente,BURO_DEUDA_REL_SUM,5
+Revolving loans,State servant,60+,falta,BURO_DEUDA_REL_SUM,4
+Revolving loans,State servant,60+,presente,BURO_DEUDA_REL_SUM,1
+Revolving loans,State servant,<30,falta,BURO_DEUDA_REL_SUM,42
+Revolving loans,State servant,<30,presente,BURO_DEUDA_REL_SUM,28
+Revolving loans,Working,30-39,falta,BURO_DEUDA_REL_SUM,241
+Revolving loans,Working,30-39,presente,BURO_DEUDA_REL_SUM,240
+Revolving loans,Working,40-49,falta,BURO_DEUDA_REL_SUM,263
+Revolving loans,Working,40-49,presente,BURO_DEUDA_REL_SUM,166
+Revolving loans,Working,50-59,falta,BURO_DEUDA_REL_SUM,151
+Revolving loans,Working,50-59,presente,BURO_DEUDA_REL_SUM,71
+Revolving loans,Working,60+,falta,BURO_DEUDA_REL_SUM,16
+Revolving loans,Working,60+,presente,BURO_DEUDA_REL_SUM,6
+Revolving loans,Working,<30,falta,BURO_DEUDA_REL_SUM,325
+Revolving loans,Working,<30,presente,BURO_DEUDA_REL_SUM,406
+Cash loans,Commercial associate,30-39,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,975
+Cash loans,Commercial associate,30-39,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,1142
+Cash loans,Commercial associate,40-49,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,1118
+Cash loans,Commercial associate,40-49,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,801
+Cash loans,Commercial associate,50-59,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,911
+Cash loans,Commercial associate,50-59,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,361
+Cash loans,Commercial associate,60+,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,115
+Cash loans,Commercial associate,60+,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,31
+Cash loans,Commercial associate,<30,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,776
+Cash loans,Commercial associate,<30,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,984
+Cash loans,Otros,30-39,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,0
+Cash loans,Otros,30-39,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,3
+Cash loans,Otros,40-49,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,4
+Cash loans,Otros,40-49,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,1
+Cash loans,Otros,50-59,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,2
+Cash loans,Otros,50-59,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,0
+Cash loans,Otros,60+,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,2
+Cash loans,Otros,60+,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,1
+Cash loans,Otros,<30,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,1
+Cash loans,Pensioner,30-39,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,65
+Cash loans,Pensioner,30-39,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,33
+Cash loans,Pensioner,40-49,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,151
+Cash loans,Pensioner,40-49,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,87
+Cash loans,Pensioner,50-59,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,1895
+Cash loans,Pensioner,50-59,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,564
+Cash loans,Pensioner,60+,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,2887
+Cash loans,Pensioner,60+,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,542
+Cash loans,Pensioner,<30,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,24
+Cash loans,Pensioner,<30,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,13
+Cash loans,State servant,30-39,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,210
+Cash loans,State servant,30-39,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,294
+Cash loans,State servant,40-49,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,279
+Cash loans,State servant,40-49,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,184
+Cash loans,State servant,50-59,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,211
+Cash loans,State servant,50-59,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,101
+Cash loans,State servant,60+,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,34
+Cash loans,State servant,60+,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,10
+Cash loans,State servant,<30,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,141
+Cash loans,State servant,<30,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,222
+Cash loans,Working,30-39,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,2538
+Cash loans,Working,30-39,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,2465
+Cash loans,Working,40-49,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,2842
+Cash loans,Working,40-49,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,1546
+Cash loans,Working,50-59,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,2142
+Cash loans,Working,50-59,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,739
+Cash loans,Working,60+,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,237
+Cash loans,Working,60+,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,59
+Cash loans,Working,<30,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,1791
+Cash loans,Working,<30,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,2110
+Revolving loans,Commercial associate,30-39,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,136
+Revolving loans,Commercial associate,30-39,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,160
+Revolving loans,Commercial associate,40-49,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,141
+Revolving loans,Commercial associate,40-49,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,119
+Revolving loans,Commercial associate,50-59,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,87
+Revolving loans,Commercial associate,50-59,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,37
+Revolving loans,Commercial associate,60+,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,15
+Revolving loans,Commercial associate,60+,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,6
+Revolving loans,Commercial associate,<30,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,206
+Revolving loans,Commercial associate,<30,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,216
+Revolving loans,Otros,30-39,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,1
+Revolving loans,Otros,40-49,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,2
+Revolving loans,Otros,50-59,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,2
+Revolving loans,Otros,50-59,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,1
+Revolving loans,Otros,60+,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,1
+Revolving loans,Otros,<30,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,1
+Revolving loans,Otros,<30,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,1
+Revolving loans,Pensioner,30-39,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,5
+Revolving loans,Pensioner,30-39,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,3
+Revolving loans,Pensioner,40-49,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,20
+Revolving loans,Pensioner,40-49,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,10
+Revolving loans,Pensioner,50-59,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,142
+Revolving loans,Pensioner,50-59,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,50
+Revolving loans,Pensioner,60+,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,127
+Revolving loans,Pensioner,60+,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,39
+Revolving loans,Pensioner,<30,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,2
+Revolving loans,Pensioner,<30,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,1
+Revolving loans,State servant,30-39,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,26
+Revolving loans,State servant,30-39,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,22
+Revolving loans,State servant,40-49,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,19
+Revolving loans,State servant,40-49,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,19
+Revolving loans,State servant,50-59,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,18
+Revolving loans,State servant,50-59,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,5
+Revolving loans,State servant,60+,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,4
+Revolving loans,State servant,60+,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,1
+Revolving loans,State servant,<30,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,42
+Revolving loans,State servant,<30,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,28
+Revolving loans,Working,30-39,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,241
+Revolving loans,Working,30-39,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,240
+Revolving loans,Working,40-49,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,263
+Revolving loans,Working,40-49,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,166
+Revolving loans,Working,50-59,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,151
+Revolving loans,Working,50-59,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,71
+Revolving loans,Working,60+,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,16
+Revolving loans,Working,60+,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,6
+Revolving loans,Working,<30,falta,BURO_CREDIT_ACTIVE_Sold_MEAN,325
+Revolving loans,Working,<30,presente,BURO_CREDIT_ACTIVE_Sold_MEAN,406
+Cash loans,Commercial associate,30-39,falta,BURO_CREDIT_ACTIVE_Closed_SUM,975
+Cash loans,Commercial associate,30-39,presente,BURO_CREDIT_ACTIVE_Closed_SUM,1142
+Cash loans,Commercial associate,40-49,falta,BURO_CREDIT_ACTIVE_Closed_SUM,1118
+Cash loans,Commercial associate,40-49,presente,BURO_CREDIT_ACTIVE_Closed_SUM,801
+Cash loans,Commercial associate,50-59,falta,BURO_CREDIT_ACTIVE_Closed_SUM,911
+Cash loans,Commercial associate,50-59,presente,BURO_CREDIT_ACTIVE_Closed_SUM,361
+Cash loans,Commercial associate,60+,falta,BURO_CREDIT_ACTIVE_Closed_SUM,115
+Cash loans,Commercial associate,60+,presente,BURO_CREDIT_ACTIVE_Closed_SUM,31
+Cash loans,Commercial associate,<30,falta,BURO_CREDIT_ACTIVE_Closed_SUM,776
+Cash loans,Commercial associate,<30,presente,BURO_CREDIT_ACTIVE_Closed_SUM,984
+Cash loans,Otros,30-39,falta,BURO_CREDIT_ACTIVE_Closed_SUM,0
+Cash loans,Otros,30-39,presente,BURO_CREDIT_ACTIVE_Closed_SUM,3
+Cash loans,Otros,40-49,falta,BURO_CREDIT_ACTIVE_Closed_SUM,4
+Cash loans,Otros,40-49,presente,BURO_CREDIT_ACTIVE_Closed_SUM,1
+Cash loans,Otros,50-59,falta,BURO_CREDIT_ACTIVE_Closed_SUM,2
+Cash loans,Otros,50-59,presente,BURO_CREDIT_ACTIVE_Closed_SUM,0
+Cash loans,Otros,60+,falta,BURO_CREDIT_ACTIVE_Closed_SUM,2
+Cash loans,Otros,60+,presente,BURO_CREDIT_ACTIVE_Closed_SUM,1
+Cash loans,Otros,<30,falta,BURO_CREDIT_ACTIVE_Closed_SUM,1
+Cash loans,Pensioner,30-39,falta,BURO_CREDIT_ACTIVE_Closed_SUM,65
+Cash loans,Pensioner,30-39,presente,BURO_CREDIT_ACTIVE_Closed_SUM,33
+Cash loans,Pensioner,40-49,falta,BURO_CREDIT_ACTIVE_Closed_SUM,151
+Cash loans,Pensioner,40-49,presente,BURO_CREDIT_ACTIVE_Closed_SUM,87
+Cash loans,Pensioner,50-59,falta,BURO_CREDIT_ACTIVE_Closed_SUM,1895
+Cash loans,Pensioner,50-59,presente,BURO_CREDIT_ACTIVE_Closed_SUM,564
+Cash loans,Pensioner,60+,falta,BURO_CREDIT_ACTIVE_Closed_SUM,2887
+Cash loans,Pensioner,60+,presente,BURO_CREDIT_ACTIVE_Closed_SUM,542
+Cash loans,Pensioner,<30,falta,BURO_CREDIT_ACTIVE_Closed_SUM,24
+Cash loans,Pensioner,<30,presente,BURO_CREDIT_ACTIVE_Closed_SUM,13
+Cash loans,State servant,30-39,falta,BURO_CREDIT_ACTIVE_Closed_SUM,210
+Cash loans,State servant,30-39,presente,BURO_CREDIT_ACTIVE_Closed_SUM,294
+Cash loans,State servant,40-49,falta,BURO_CREDIT_ACTIVE_Closed_SUM,279
+Cash loans,State servant,40-49,presente,BURO_CREDIT_ACTIVE_Closed_SUM,184
+Cash loans,State servant,50-59,falta,BURO_CREDIT_ACTIVE_Closed_SUM,211
+Cash loans,State servant,50-59,presente,BURO_CREDIT_ACTIVE_Closed_SUM,101
+Cash loans,State servant,60+,falta,BURO_CREDIT_ACTIVE_Closed_SUM,34
+Cash loans,State servant,60+,presente,BURO_CREDIT_ACTIVE_Closed_SUM,10
+Cash loans,State servant,<30,falta,BURO_CREDIT_ACTIVE_Closed_SUM,141
+Cash loans,State servant,<30,presente,BURO_CREDIT_ACTIVE_Closed_SUM,222
+Cash loans,Working,30-39,falta,BURO_CREDIT_ACTIVE_Closed_SUM,2538
+Cash loans,Working,30-39,presente,BURO_CREDIT_ACTIVE_Closed_SUM,2465
+Cash loans,Working,40-49,falta,BURO_CREDIT_ACTIVE_Closed_SUM,2842
+Cash loans,Working,40-49,presente,BURO_CREDIT_ACTIVE_Closed_SUM,1546
+Cash loans,Working,50-59,falta,BURO_CREDIT_ACTIVE_Closed_SUM,2142
+Cash loans,Working,50-59,presente,BURO_CREDIT_ACTIVE_Closed_SUM,739
+Cash loans,Working,60+,falta,BURO_CREDIT_ACTIVE_Closed_SUM,237
+Cash loans,Working,60+,presente,BURO_CREDIT_ACTIVE_Closed_SUM,59
+Cash loans,Working,<30,falta,BURO_CREDIT_ACTIVE_Closed_SUM,1791
+Cash loans,Working,<30,presente,BURO_CREDIT_ACTIVE_Closed_SUM,2110
+Revolving loans,Commercial associate,30-39,falta,BURO_CREDIT_ACTIVE_Closed_SUM,136
+Revolving loans,Commercial associate,30-39,presente,BURO_CREDIT_ACTIVE_Closed_SUM,160
+Revolving loans,Commercial associate,40-49,falta,BURO_CREDIT_ACTIVE_Closed_SUM,141
+Revolving loans,Commercial associate,40-49,presente,BURO_CREDIT_ACTIVE_Closed_SUM,119
+Revolving loans,Commercial associate,50-59,falta,BURO_CREDIT_ACTIVE_Closed_SUM,87
+Revolving loans,Commercial associate,50-59,presente,BURO_CREDIT_ACTIVE_Closed_SUM,37
+Revolving loans,Commercial associate,60+,falta,BURO_CREDIT_ACTIVE_Closed_SUM,15
+Revolving loans,Commercial associate,60+,presente,BURO_CREDIT_ACTIVE_Closed_SUM,6
+Revolving loans,Commercial associate,<30,falta,BURO_CREDIT_ACTIVE_Closed_SUM,206
+Revolving loans,Commercial associate,<30,presente,BURO_CREDIT_ACTIVE_Closed_SUM,216
+Revolving loans,Otros,30-39,falta,BURO_CREDIT_ACTIVE_Closed_SUM,1
+Revolving loans,Otros,40-49,presente,BURO_CREDIT_ACTIVE_Closed_SUM,2
+Revolving loans,Otros,50-59,falta,BURO_CREDIT_ACTIVE_Closed_SUM,2
+Revolving loans,Otros,50-59,presente,BURO_CREDIT_ACTIVE_Closed_SUM,1
+Revolving loans,Otros,60+,presente,BURO_CREDIT_ACTIVE_Closed_SUM,1
+Revolving loans,Otros,<30,falta,BURO_CREDIT_ACTIVE_Closed_SUM,1
+Revolving loans,Otros,<30,presente,BURO_CREDIT_ACTIVE_Closed_SUM,1
+Revolving loans,Pensioner,30-39,falta,BURO_CREDIT_ACTIVE_Closed_SUM,5
+Revolving loans,Pensioner,30-39,presente,BURO_CREDIT_ACTIVE_Closed_SUM,3
+Revolving loans,Pensioner,40-49,falta,BURO_CREDIT_ACTIVE_Closed_SUM,20
+Revolving loans,Pensioner,40-49,presente,BURO_CREDIT_ACTIVE_Closed_SUM,10
+Revolving loans,Pensioner,50-59,falta,BURO_CREDIT_ACTIVE_Closed_SUM,142
+Revolving loans,Pensioner,50-59,presente,BURO_CREDIT_ACTIVE_Closed_SUM,50
+Revolving loans,Pensioner,60+,falta,BURO_CREDIT_ACTIVE_Closed_SUM,127
+Revolving loans,Pensioner,60+,presente,BURO_CREDIT_ACTIVE_Closed_SUM,39
+Revolving loans,Pensioner,<30,falta,BURO_CREDIT_ACTIVE_Closed_SUM,2
+Revolving loans,Pensioner,<30,presente,BURO_CREDIT_ACTIVE_Closed_SUM,1
+Revolving loans,State servant,30-39,falta,BURO_CREDIT_ACTIVE_Closed_SUM,26
+Revolving loans,State servant,30-39,presente,BURO_CREDIT_ACTIVE_Closed_SUM,22
+Revolving loans,State servant,40-49,falta,BURO_CREDIT_ACTIVE_Closed_SUM,19
+Revolving loans,State servant,40-49,presente,BURO_CREDIT_ACTIVE_Closed_SUM,19
+Revolving loans,State servant,50-59,falta,BURO_CREDIT_ACTIVE_Closed_SUM,18
+Revolving loans,State servant,50-59,presente,BURO_CREDIT_ACTIVE_Closed_SUM,5
+Revolving loans,State servant,60+,falta,BURO_CREDIT_ACTIVE_Closed_SUM,4
+Revolving loans,State servant,60+,presente,BURO_CREDIT_ACTIVE_Closed_SUM,1
+Revolving loans,State servant,<30,falta,BURO_CREDIT_ACTIVE_Closed_SUM,42
+Revolving loans,State servant,<30,presente,BURO_CREDIT_ACTIVE_Closed_SUM,28
+Revolving loans,Working,30-39,falta,BURO_CREDIT_ACTIVE_Closed_SUM,241
+Revolving loans,Working,30-39,presente,BURO_CREDIT_ACTIVE_Closed_SUM,240
+Revolving loans,Working,40-49,falta,BURO_CREDIT_ACTIVE_Closed_SUM,263
+Revolving loans,Working,40-49,presente,BURO_CREDIT_ACTIVE_Closed_SUM,166
+Revolving loans,Working,50-59,falta,BURO_CREDIT_ACTIVE_Closed_SUM,151
+Revolving loans,Working,50-59,presente,BURO_CREDIT_ACTIVE_Closed_SUM,71
+Revolving loans,Working,60+,falta,BURO_CREDIT_ACTIVE_Closed_SUM,16
+Revolving loans,Working,60+,presente,BURO_CREDIT_ACTIVE_Closed_SUM,6
+Revolving loans,Working,<30,falta,BURO_CREDIT_ACTIVE_Closed_SUM,325
+Revolving loans,Working,<30,presente,BURO_CREDIT_ACTIVE_Closed_SUM,406
+Cash loans,Commercial associate,30-39,falta,BURO_CREDIT_ACTIVE_Active_SUM,975
+Cash loans,Commercial associate,30-39,presente,BURO_CREDIT_ACTIVE_Active_SUM,1142
+Cash loans,Commercial associate,40-49,falta,BURO_CREDIT_ACTIVE_Active_SUM,1118
+Cash loans,Commercial associate,40-49,presente,BURO_CREDIT_ACTIVE_Active_SUM,801
+Cash loans,Commercial associate,50-59,falta,BURO_CREDIT_ACTIVE_Active_SUM,911
+Cash loans,Commercial associate,50-59,presente,BURO_CREDIT_ACTIVE_Active_SUM,361
+Cash loans,Commercial associate,60+,falta,BURO_CREDIT_ACTIVE_Active_SUM,115
+Cash loans,Commercial associate,60+,presente,BURO_CREDIT_ACTIVE_Active_SUM,31
+Cash loans,Commercial associate,<30,falta,BURO_CREDIT_ACTIVE_Active_SUM,776
+Cash loans,Commercial associate,<30,presente,BURO_CREDIT_ACTIVE_Active_SUM,984
+Cash loans,Otros,30-39,falta,BURO_CREDIT_ACTIVE_Active_SUM,0
+Cash loans,Otros,30-39,presente,BURO_CREDIT_ACTIVE_Active_SUM,3
+Cash loans,Otros,40-49,falta,BURO_CREDIT_ACTIVE_Active_SUM,4
+Cash loans,Otros,40-49,presente,BURO_CREDIT_ACTIVE_Active_SUM,1
+Cash loans,Otros,50-59,falta,BURO_CREDIT_ACTIVE_Active_SUM,2
+Cash loans,Otros,50-59,presente,BURO_CREDIT_ACTIVE_Active_SUM,0
+Cash loans,Otros,60+,falta,BURO_CREDIT_ACTIVE_Active_SUM,2
+Cash loans,Otros,60+,presente,BURO_CREDIT_ACTIVE_Active_SUM,1
+Cash loans,Otros,<30,falta,BURO_CREDIT_ACTIVE_Active_SUM,1
+Cash loans,Pensioner,30-39,falta,BURO_CREDIT_ACTIVE_Active_SUM,65
+Cash loans,Pensioner,30-39,presente,BURO_CREDIT_ACTIVE_Active_SUM,33
+Cash loans,Pensioner,40-49,falta,BURO_CREDIT_ACTIVE_Active_SUM,151
+Cash loans,Pensioner,40-49,presente,BURO_CREDIT_ACTIVE_Active_SUM,87
+Cash loans,Pensioner,50-59,falta,BURO_CREDIT_ACTIVE_Active_SUM,1895
+Cash loans,Pensioner,50-59,presente,BURO_CREDIT_ACTIVE_Active_SUM,564
+Cash loans,Pensioner,60+,falta,BURO_CREDIT_ACTIVE_Active_SUM,2887
+Cash loans,Pensioner,60+,presente,BURO_CREDIT_ACTIVE_Active_SUM,542
+Cash loans,Pensioner,<30,falta,BURO_CREDIT_ACTIVE_Active_SUM,24
+Cash loans,Pensioner,<30,presente,BURO_CREDIT_ACTIVE_Active_SUM,13
+Cash loans,State servant,30-39,falta,BURO_CREDIT_ACTIVE_Active_SUM,210
+Cash loans,State servant,30-39,presente,BURO_CREDIT_ACTIVE_Active_SUM,294
+Cash loans,State servant,40-49,falta,BURO_CREDIT_ACTIVE_Active_SUM,279
+Cash loans,State servant,40-49,presente,BURO_CREDIT_ACTIVE_Active_SUM,184
+Cash loans,State servant,50-59,falta,BURO_CREDIT_ACTIVE_Active_SUM,211
+Cash loans,State servant,50-59,presente,BURO_CREDIT_ACTIVE_Active_SUM,101
+Cash loans,State servant,60+,falta,BURO_CREDIT_ACTIVE_Active_SUM,34
+Cash loans,State servant,60+,presente,BURO_CREDIT_ACTIVE_Active_SUM,10
+Cash loans,State servant,<30,falta,BURO_CREDIT_ACTIVE_Active_SUM,141
+Cash loans,State servant,<30,presente,BURO_CREDIT_ACTIVE_Active_SUM,222
+Cash loans,Working,30-39,falta,BURO_CREDIT_ACTIVE_Active_SUM,2538
+Cash loans,Working,30-39,presente,BURO_CREDIT_ACTIVE_Active_SUM,2465
+Cash loans,Working,40-49,falta,BURO_CREDIT_ACTIVE_Active_SUM,2842
+Cash loans,Working,40-49,presente,BURO_CREDIT_ACTIVE_Active_SUM,1546
+Cash loans,Working,50-59,falta,BURO_CREDIT_ACTIVE_Active_SUM,2142
+Cash loans,Working,50-59,presente,BURO_CREDIT_ACTIVE_Active_SUM,739
+Cash loans,Working,60+,falta,BURO_CREDIT_ACTIVE_Active_SUM,237
+Cash loans,Working,60+,presente,BURO_CREDIT_ACTIVE_Active_SUM,59
+Cash loans,Working,<30,falta,BURO_CREDIT_ACTIVE_Active_SUM,1791
+Cash loans,Working,<30,presente,BURO_CREDIT_ACTIVE_Active_SUM,2110
+Revolving loans,Commercial associate,30-39,falta,BURO_CREDIT_ACTIVE_Active_SUM,136
+Revolving loans,Commercial associate,30-39,presente,BURO_CREDIT_ACTIVE_Active_SUM,160
+Revolving loans,Commercial associate,40-49,falta,BURO_CREDIT_ACTIVE_Active_SUM,141
+Revolving loans,Commercial associate,40-49,presente,BURO_CREDIT_ACTIVE_Active_SUM,119
+Revolving loans,Commercial associate,50-59,falta,BURO_CREDIT_ACTIVE_Active_SUM,87
+Revolving loans,Commercial associate,50-59,presente,BURO_CREDIT_ACTIVE_Active_SUM,37
+Revolving loans,Commercial associate,60+,falta,BURO_CREDIT_ACTIVE_Active_SUM,15
+Revolving loans,Commercial associate,60+,presente,BURO_CREDIT_ACTIVE_Active_SUM,6
+Revolving loans,Commercial associate,<30,falta,BURO_CREDIT_ACTIVE_Active_SUM,206
+Revolving loans,Commercial associate,<30,presente,BURO_CREDIT_ACTIVE_Active_SUM,216
+Revolving loans,Otros,30-39,falta,BURO_CREDIT_ACTIVE_Active_SUM,1
+Revolving loans,Otros,40-49,presente,BURO_CREDIT_ACTIVE_Active_SUM,2
+Revolving loans,Otros,50-59,falta,BURO_CREDIT_ACTIVE_Active_SUM,2
+Revolving loans,Otros,50-59,presente,BURO_CREDIT_ACTIVE_Active_SUM,1
+Revolving loans,Otros,60+,presente,BURO_CREDIT_ACTIVE_Active_SUM,1
+Revolving loans,Otros,<30,falta,BURO_CREDIT_ACTIVE_Active_SUM,1
+Revolving loans,Otros,<30,presente,BURO_CREDIT_ACTIVE_Active_SUM,1
+Revolving loans,Pensioner,30-39,falta,BURO_CREDIT_ACTIVE_Active_SUM,5
+Revolving loans,Pensioner,30-39,presente,BURO_CREDIT_ACTIVE_Active_SUM,3
+Revolving loans,Pensioner,40-49,falta,BURO_CREDIT_ACTIVE_Active_SUM,20
+Revolving loans,Pensioner,40-49,presente,BURO_CREDIT_ACTIVE_Active_SUM,10
+Revolving loans,Pensioner,50-59,falta,BURO_CREDIT_ACTIVE_Active_SUM,142
+Revolving loans,Pensioner,50-59,presente,BURO_CREDIT_ACTIVE_Active_SUM,50
+Revolving loans,Pensioner,60+,falta,BURO_CREDIT_ACTIVE_Active_SUM,127
+Revolving loans,Pensioner,60+,presente,BURO_CREDIT_ACTIVE_Active_SUM,39
+Revolving loans,Pensioner,<30,falta,BURO_CREDIT_ACTIVE_Active_SUM,2
+Revolving loans,Pensioner,<30,presente,BURO_CREDIT_ACTIVE_Active_SUM,1
+Revolving loans,State servant,30-39,falta,BURO_CREDIT_ACTIVE_Active_SUM,26
+Revolving loans,State servant,30-39,presente,BURO_CREDIT_ACTIVE_Active_SUM,22
+Revolving loans,State servant,40-49,falta,BURO_CREDIT_ACTIVE_Active_SUM,19
+Revolving loans,State servant,40-49,presente,BURO_CREDIT_ACTIVE_Active_SUM,19
+Revolving loans,State servant,50-59,falta,BURO_CREDIT_ACTIVE_Active_SUM,18
+Revolving loans,State servant,50-59,presente,BURO_CREDIT_ACTIVE_Active_SUM,5
+Revolving loans,State servant,60+,falta,BURO_CREDIT_ACTIVE_Active_SUM,4
+Revolving loans,State servant,60+,presente,BURO_CREDIT_ACTIVE_Active_SUM,1
+Revolving loans,State servant,<30,falta,BURO_CREDIT_ACTIVE_Active_SUM,42
+Revolving loans,State servant,<30,presente,BURO_CREDIT_ACTIVE_Active_SUM,28
+Revolving loans,Working,30-39,falta,BURO_CREDIT_ACTIVE_Active_SUM,241
+Revolving loans,Working,30-39,presente,BURO_CREDIT_ACTIVE_Active_SUM,240
+Revolving loans,Working,40-49,falta,BURO_CREDIT_ACTIVE_Active_SUM,263
+Revolving loans,Working,40-49,presente,BURO_CREDIT_ACTIVE_Active_SUM,166
+Revolving loans,Working,50-59,falta,BURO_CREDIT_ACTIVE_Active_SUM,151
+Revolving loans,Working,50-59,presente,BURO_CREDIT_ACTIVE_Active_SUM,71
+Revolving loans,Working,60+,falta,BURO_CREDIT_ACTIVE_Active_SUM,16
+Revolving loans,Working,60+,presente,BURO_CREDIT_ACTIVE_Active_SUM,6
+Revolving loans,Working,<30,falta,BURO_CREDIT_ACTIVE_Active_SUM,325
+Revolving loans,Working,<30,presente,BURO_CREDIT_ACTIVE_Active_SUM,406
+Cash loans,Commercial associate,30-39,falta,BURO_CREDIT_ACTIVE_Active_MEAN,975
+Cash loans,Commercial associate,30-39,presente,BURO_CREDIT_ACTIVE_Active_MEAN,1142
+Cash loans,Commercial associate,40-49,falta,BURO_CREDIT_ACTIVE_Active_MEAN,1118
+Cash loans,Commercial associate,40-49,presente,BURO_CREDIT_ACTIVE_Active_MEAN,801
+Cash loans,Commercial associate,50-59,falta,BURO_CREDIT_ACTIVE_Active_MEAN,911
+Cash loans,Commercial associate,50-59,presente,BURO_CREDIT_ACTIVE_Active_MEAN,361
+Cash loans,Commercial associate,60+,falta,BURO_CREDIT_ACTIVE_Active_MEAN,115
+Cash loans,Commercial associate,60+,presente,BURO_CREDIT_ACTIVE_Active_MEAN,31
+Cash loans,Commercial associate,<30,falta,BURO_CREDIT_ACTIVE_Active_MEAN,776
+Cash loans,Commercial associate,<30,presente,BURO_CREDIT_ACTIVE_Active_MEAN,984
+Cash loans,Otros,30-39,falta,BURO_CREDIT_ACTIVE_Active_MEAN,0
+Cash loans,Otros,30-39,presente,BURO_CREDIT_ACTIVE_Active_MEAN,3
+Cash loans,Otros,40-49,falta,BURO_CREDIT_ACTIVE_Active_MEAN,4
+Cash loans,Otros,40-49,presente,BURO_CREDIT_ACTIVE_Active_MEAN,1
+Cash loans,Otros,50-59,falta,BURO_CREDIT_ACTIVE_Active_MEAN,2
+Cash loans,Otros,50-59,presente,BURO_CREDIT_ACTIVE_Active_MEAN,0
+Cash loans,Otros,60+,falta,BURO_CREDIT_ACTIVE_Active_MEAN,2
+Cash loans,Otros,60+,presente,BURO_CREDIT_ACTIVE_Active_MEAN,1
+Cash loans,Otros,<30,falta,BURO_CREDIT_ACTIVE_Active_MEAN,1
+Cash loans,Pensioner,30-39,falta,BURO_CREDIT_ACTIVE_Active_MEAN,65
+Cash loans,Pensioner,30-39,presente,BURO_CREDIT_ACTIVE_Active_MEAN,33
+Cash loans,Pensioner,40-49,falta,BURO_CREDIT_ACTIVE_Active_MEAN,151
+Cash loans,Pensioner,40-49,presente,BURO_CREDIT_ACTIVE_Active_MEAN,87
+Cash loans,Pensioner,50-59,falta,BURO_CREDIT_ACTIVE_Active_MEAN,1895
+Cash loans,Pensioner,50-59,presente,BURO_CREDIT_ACTIVE_Active_MEAN,564
+Cash loans,Pensioner,60+,falta,BURO_CREDIT_ACTIVE_Active_MEAN,2887
+Cash loans,Pensioner,60+,presente,BURO_CREDIT_ACTIVE_Active_MEAN,542
+Cash loans,Pensioner,<30,falta,BURO_CREDIT_ACTIVE_Active_MEAN,24
+Cash loans,Pensioner,<30,presente,BURO_CREDIT_ACTIVE_Active_MEAN,13
+Cash loans,State servant,30-39,falta,BURO_CREDIT_ACTIVE_Active_MEAN,210
+Cash loans,State servant,30-39,presente,BURO_CREDIT_ACTIVE_Active_MEAN,294
+Cash loans,State servant,40-49,falta,BURO_CREDIT_ACTIVE_Active_MEAN,279
+Cash loans,State servant,40-49,presente,BURO_CREDIT_ACTIVE_Active_MEAN,184
+Cash loans,State servant,50-59,falta,BURO_CREDIT_ACTIVE_Active_MEAN,211
+Cash loans,State servant,50-59,presente,BURO_CREDIT_ACTIVE_Active_MEAN,101
+Cash loans,State servant,60+,falta,BURO_CREDIT_ACTIVE_Active_MEAN,34
+Cash loans,State servant,60+,presente,BURO_CREDIT_ACTIVE_Active_MEAN,10
+Cash loans,State servant,<30,falta,BURO_CREDIT_ACTIVE_Active_MEAN,141
+Cash loans,State servant,<30,presente,BURO_CREDIT_ACTIVE_Active_MEAN,222
+Cash loans,Working,30-39,falta,BURO_CREDIT_ACTIVE_Active_MEAN,2538
+Cash loans,Working,30-39,presente,BURO_CREDIT_ACTIVE_Active_MEAN,2465
+Cash loans,Working,40-49,falta,BURO_CREDIT_ACTIVE_Active_MEAN,2842
+Cash loans,Working,40-49,presente,BURO_CREDIT_ACTIVE_Active_MEAN,1546
+Cash loans,Working,50-59,falta,BURO_CREDIT_ACTIVE_Active_MEAN,2142
+Cash loans,Working,50-59,presente,BURO_CREDIT_ACTIVE_Active_MEAN,739
+Cash loans,Working,60+,falta,BURO_CREDIT_ACTIVE_Active_MEAN,237
+Cash loans,Working,60+,presente,BURO_CREDIT_ACTIVE_Active_MEAN,59
+Cash loans,Working,<30,falta,BURO_CREDIT_ACTIVE_Active_MEAN,1791
+Cash loans,Working,<30,presente,BURO_CREDIT_ACTIVE_Active_MEAN,2110
+Revolving loans,Commercial associate,30-39,falta,BURO_CREDIT_ACTIVE_Active_MEAN,136
+Revolving loans,Commercial associate,30-39,presente,BURO_CREDIT_ACTIVE_Active_MEAN,160
+Revolving loans,Commercial associate,40-49,falta,BURO_CREDIT_ACTIVE_Active_MEAN,141
+Revolving loans,Commercial associate,40-49,presente,BURO_CREDIT_ACTIVE_Active_MEAN,119
+Revolving loans,Commercial associate,50-59,falta,BURO_CREDIT_ACTIVE_Active_MEAN,87
+Revolving loans,Commercial associate,50-59,presente,BURO_CREDIT_ACTIVE_Active_MEAN,37
+Revolving loans,Commercial associate,60+,falta,BURO_CREDIT_ACTIVE_Active_MEAN,15
+Revolving loans,Commercial associate,60+,presente,BURO_CREDIT_ACTIVE_Active_MEAN,6
+Revolving loans,Commercial associate,<30,falta,BURO_CREDIT_ACTIVE_Active_MEAN,206
+Revolving loans,Commercial associate,<30,presente,BURO_CREDIT_ACTIVE_Active_MEAN,216
+Revolving loans,Otros,30-39,falta,BURO_CREDIT_ACTIVE_Active_MEAN,1
+Revolving loans,Otros,40-49,presente,BURO_CREDIT_ACTIVE_Active_MEAN,2
+Revolving loans,Otros,50-59,falta,BURO_CREDIT_ACTIVE_Active_MEAN,2
+Revolving loans,Otros,50-59,presente,BURO_CREDIT_ACTIVE_Active_MEAN,1
+Revolving loans,Otros,60+,presente,BURO_CREDIT_ACTIVE_Active_MEAN,1
+Revolving loans,Otros,<30,falta,BURO_CREDIT_ACTIVE_Active_MEAN,1
+Revolving loans,Otros,<30,presente,BURO_CREDIT_ACTIVE_Active_MEAN,1
+Revolving loans,Pensioner,30-39,falta,BURO_CREDIT_ACTIVE_Active_MEAN,5
+Revolving loans,Pensioner,30-39,presente,BURO_CREDIT_ACTIVE_Active_MEAN,3
+Revolving loans,Pensioner,40-49,falta,BURO_CREDIT_ACTIVE_Active_MEAN,20
+Revolving loans,Pensioner,40-49,presente,BURO_CREDIT_ACTIVE_Active_MEAN,10
+Revolving loans,Pensioner,50-59,falta,BURO_CREDIT_ACTIVE_Active_MEAN,142
+Revolving loans,Pensioner,50-59,presente,BURO_CREDIT_ACTIVE_Active_MEAN,50
+Revolving loans,Pensioner,60+,falta,BURO_CREDIT_ACTIVE_Active_MEAN,127
+Revolving loans,Pensioner,60+,presente,BURO_CREDIT_ACTIVE_Active_MEAN,39
+Revolving loans,Pensioner,<30,falta,BURO_CREDIT_ACTIVE_Active_MEAN,2
+Revolving loans,Pensioner,<30,presente,BURO_CREDIT_ACTIVE_Active_MEAN,1
+Revolving loans,State servant,30-39,falta,BURO_CREDIT_ACTIVE_Active_MEAN,26
+Revolving loans,State servant,30-39,presente,BURO_CREDIT_ACTIVE_Active_MEAN,22
+Revolving loans,State servant,40-49,falta,BURO_CREDIT_ACTIVE_Active_MEAN,19
+Revolving loans,State servant,40-49,presente,BURO_CREDIT_ACTIVE_Active_MEAN,19
+Revolving loans,State servant,50-59,falta,BURO_CREDIT_ACTIVE_Active_MEAN,18
+Revolving loans,State servant,50-59,presente,BURO_CREDIT_ACTIVE_Active_MEAN,5
+Revolving loans,State servant,60+,falta,BURO_CREDIT_ACTIVE_Active_MEAN,4
+Revolving loans,State servant,60+,presente,BURO_CREDIT_ACTIVE_Active_MEAN,1
+Revolving loans,State servant,<30,falta,BURO_CREDIT_ACTIVE_Active_MEAN,42
+Revolving loans,State servant,<30,presente,BURO_CREDIT_ACTIVE_Active_MEAN,28
+Revolving loans,Working,30-39,falta,BURO_CREDIT_ACTIVE_Active_MEAN,241
+Revolving loans,Working,30-39,presente,BURO_CREDIT_ACTIVE_Active_MEAN,240
+Revolving loans,Working,40-49,falta,BURO_CREDIT_ACTIVE_Active_MEAN,263
+Revolving loans,Working,40-49,presente,BURO_CREDIT_ACTIVE_Active_MEAN,166
+Revolving loans,Working,50-59,falta,BURO_CREDIT_ACTIVE_Active_MEAN,151
+Revolving loans,Working,50-59,presente,BURO_CREDIT_ACTIVE_Active_MEAN,71
+Revolving loans,Working,60+,falta,BURO_CREDIT_ACTIVE_Active_MEAN,16
+Revolving loans,Working,60+,presente,BURO_CREDIT_ACTIVE_Active_MEAN,6
+Revolving loans,Working,<30,falta,BURO_CREDIT_ACTIVE_Active_MEAN,325
+Revolving loans,Working,<30,presente,BURO_CREDIT_ACTIVE_Active_MEAN,406
+Cash loans,Commercial associate,30-39,falta,EXT_SOURCE_2,19
+Cash loans,Commercial associate,30-39,presente,EXT_SOURCE_2,13
+Cash loans,Commercial associate,40-49,falta,EXT_SOURCE_2,20
+Cash loans,Commercial associate,40-49,presente,EXT_SOURCE_2,12
+Cash loans,Commercial associate,50-59,falta,EXT_SOURCE_2,13
+Cash loans,Commercial associate,50-59,presente,EXT_SOURCE_2,4
+Cash loans,Commercial associate,60+,falta,EXT_SOURCE_2,2
+Cash loans,Commercial associate,60+,presente,EXT_SOURCE_2,0
+Cash loans,Commercial associate,<30,falta,EXT_SOURCE_2,12
+Cash loans,Commercial associate,<30,presente,EXT_SOURCE_2,9
+Cash loans,Otros,30-39,falta,EXT_SOURCE_2,0
+Cash loans,Otros,30-39,presente,EXT_SOURCE_2,0
+Cash loans,Otros,40-49,falta,EXT_SOURCE_2,0
+Cash loans,Otros,40-49,presente,EXT_SOURCE_2,0
+Cash loans,Otros,50-59,falta,EXT_SOURCE_2,0
+Cash loans,Otros,50-59,presente,EXT_SOURCE_2,0
+Cash loans,Otros,60+,falta,EXT_SOURCE_2,0
+Cash loans,Otros,60+,presente,EXT_SOURCE_2,0
+Cash loans,Otros,<30,falta,EXT_SOURCE_2,0
+Cash loans,Pensioner,30-39,falta,EXT_SOURCE_2,0
+Cash loans,Pensioner,30-39,presente,EXT_SOURCE_2,0
+Cash loans,Pensioner,40-49,falta,EXT_SOURCE_2,0
+Cash loans,Pensioner,40-49,presente,EXT_SOURCE_2,1
+Cash loans,Pensioner,50-59,falta,EXT_SOURCE_2,32
+Cash loans,Pensioner,50-59,presente,EXT_SOURCE_2,17
+Cash loans,Pensioner,60+,falta,EXT_SOURCE_2,57
+Cash loans,Pensioner,60+,presente,EXT_SOURCE_2,13
+Cash loans,Pensioner,<30,falta,EXT_SOURCE_2,0
+Cash loans,Pensioner,<30,presente,EXT_SOURCE_2,0
+Cash loans,State servant,30-39,falta,EXT_SOURCE_2,2
+Cash loans,State servant,30-39,presente,EXT_SOURCE_2,6
+Cash loans,State servant,40-49,falta,EXT_SOURCE_2,6
+Cash loans,State servant,40-49,presente,EXT_SOURCE_2,3
+Cash loans,State servant,50-59,falta,EXT_SOURCE_2,6
+Cash loans,State servant,50-59,presente,EXT_SOURCE_2,1
+Cash loans,State servant,60+,falta,EXT_SOURCE_2,2
+Cash loans,State servant,60+,presente,EXT_SOURCE_2,0
+Cash loans,State servant,<30,falta,EXT_SOURCE_2,2
+Cash loans,State servant,<30,presente,EXT_SOURCE_2,1
+Cash loans,Working,30-39,falta,EXT_SOURCE_2,38
+Cash loans,Working,30-39,presente,EXT_SOURCE_2,33
+Cash loans,Working,40-49,falta,EXT_SOURCE_2,36
+Cash loans,Working,40-49,presente,EXT_SOURCE_2,23
+Cash loans,Working,50-59,falta,EXT_SOURCE_2,37
+Cash loans,Working,50-59,presente,EXT_SOURCE_2,15
+Cash loans,Working,60+,falta,EXT_SOURCE_2,2
+Cash loans,Working,60+,presente,EXT_SOURCE_2,1
+Cash loans,Working,<30,falta,EXT_SOURCE_2,32
+Cash loans,Working,<30,presente,EXT_SOURCE_2,13
+Revolving loans,Commercial associate,30-39,falta,EXT_SOURCE_2,2
+Revolving loans,Commercial associate,30-39,presente,EXT_SOURCE_2,1
+Revolving loans,Commercial associate,40-49,falta,EXT_SOURCE_2,3
+Revolving loans,Commercial associate,40-49,presente,EXT_SOURCE_2,2
+Revolving loans,Commercial associate,50-59,falta,EXT_SOURCE_2,0
+Revolving loans,Commercial associate,50-59,presente,EXT_SOURCE_2,0
+Revolving loans,Commercial associate,60+,falta,EXT_SOURCE_2,0
+Revolving loans,Commercial associate,60+,presente,EXT_SOURCE_2,0
+Revolving loans,Commercial associate,<30,falta,EXT_SOURCE_2,4
+Revolving loans,Commercial associate,<30,presente,EXT_SOURCE_2,0
+Revolving loans,Otros,30-39,falta,EXT_SOURCE_2,0
+Revolving loans,Otros,40-49,presente,EXT_SOURCE_2,0
+Revolving loans,Otros,50-59,falta,EXT_SOURCE_2,0
+Revolving loans,Otros,50-59,presente,EXT_SOURCE_2,0
+Revolving loans,Otros,60+,presente,EXT_SOURCE_2,0
+Revolving loans,Otros,<30,falta,EXT_SOURCE_2,0
+Revolving loans,Otros,<30,presente,EXT_SOURCE_2,0
+Revolving loans,Pensioner,30-39,falta,EXT_SOURCE_2,0
+Revolving loans,Pensioner,30-39,presente,EXT_SOURCE_2,0
+Revolving loans,Pensioner,40-49,falta,EXT_SOURCE_2,1
+Revolving loans,Pensioner,40-49,presente,EXT_SOURCE_2,0
+Revolving loans,Pensioner,50-59,falta,EXT_SOURCE_2,1
+Revolving loans,Pensioner,50-59,presente,EXT_SOURCE_2,1
+Revolving loans,Pensioner,60+,falta,EXT_SOURCE_2,3
+Revolving loans,Pensioner,60+,presente,EXT_SOURCE_2,0
+Revolving loans,Pensioner,<30,falta,EXT_SOURCE_2,0
+Revolving loans,Pensioner,<30,presente,EXT_SOURCE_2,0
+Revolving loans,State servant,30-39,falta,EXT_SOURCE_2,1
+Revolving loans,State servant,30-39,presente,EXT_SOURCE_2,2
+Revolving loans,State servant,40-49,falta,EXT_SOURCE_2,0
+Revolving loans,State servant,40-49,presente,EXT_SOURCE_2,1
+Revolving loans,State servant,50-59,falta,EXT_SOURCE_2,0
+Revolving loans,State servant,50-59,presente,EXT_SOURCE_2,0
+Revolving loans,State servant,60+,falta,EXT_SOURCE_2,1
+Revolving loans,State servant,60+,presente,EXT_SOURCE_2,0
+Revolving loans,State servant,<30,falta,EXT_SOURCE_2,2
+Revolving loans,State servant,<30,presente,EXT_SOURCE_2,0
+Revolving loans,Working,30-39,falta,EXT_SOURCE_2,8
+Revolving loans,Working,30-39,presente,EXT_SOURCE_2,2
+Revolving loans,Working,40-49,falta,EXT_SOURCE_2,5
+Revolving loans,Working,40-49,presente,EXT_SOURCE_2,2
+Revolving loans,Working,50-59,falta,EXT_SOURCE_2,2
+Revolving loans,Working,50-59,presente,EXT_SOURCE_2,0
+Revolving loans,Working,60+,falta,EXT_SOURCE_2,1
+Revolving loans,Working,60+,presente,EXT_SOURCE_2,0
+Revolving loans,Working,<30,falta,EXT_SOURCE_2,3
+Revolving loans,Working,<30,presente,EXT_SOURCE_2,0
+Cash loans,Commercial associate,30-39,falta,AMT_ANNUITY,0
+Cash loans,Commercial associate,30-39,presente,AMT_ANNUITY,0
+Cash loans,Commercial associate,40-49,falta,AMT_ANNUITY,1
+Cash loans,Commercial associate,40-49,presente,AMT_ANNUITY,0
+Cash loans,Commercial associate,50-59,falta,AMT_ANNUITY,0
+Cash loans,Commercial associate,50-59,presente,AMT_ANNUITY,0
+Cash loans,Commercial associate,60+,falta,AMT_ANNUITY,0
+Cash loans,Commercial associate,60+,presente,AMT_ANNUITY,0
+Cash loans,Commercial associate,<30,falta,AMT_ANNUITY,2
+Cash loans,Commercial associate,<30,presente,AMT_ANNUITY,0
+Cash loans,Otros,30-39,falta,AMT_ANNUITY,0
+Cash loans,Otros,30-39,presente,AMT_ANNUITY,0
+Cash loans,Otros,40-49,falta,AMT_ANNUITY,0
+Cash loans,Otros,40-49,presente,AMT_ANNUITY,0
+Cash loans,Otros,50-59,falta,AMT_ANNUITY,0
+Cash loans,Otros,50-59,presente,AMT_ANNUITY,0
+Cash loans,Otros,60+,falta,AMT_ANNUITY,0
+Cash loans,Otros,60+,presente,AMT_ANNUITY,0
+Cash loans,Otros,<30,falta,AMT_ANNUITY,0
+Cash loans,Pensioner,30-39,falta,AMT_ANNUITY,0
+Cash loans,Pensioner,30-39,presente,AMT_ANNUITY,0
+Cash loans,Pensioner,40-49,falta,AMT_ANNUITY,0
+Cash loans,Pensioner,40-49,presente,AMT_ANNUITY,0
+Cash loans,Pensioner,50-59,falta,AMT_ANNUITY,0
+Cash loans,Pensioner,50-59,presente,AMT_ANNUITY,0
+Cash loans,Pensioner,60+,falta,AMT_ANNUITY,0
+Cash loans,Pensioner,60+,presente,AMT_ANNUITY,0
+Cash loans,Pensioner,<30,falta,AMT_ANNUITY,0
+Cash loans,Pensioner,<30,presente,AMT_ANNUITY,0
+Cash loans,State servant,30-39,falta,AMT_ANNUITY,0
+Cash loans,State servant,30-39,presente,AMT_ANNUITY,2
+Cash loans,State servant,40-49,falta,AMT_ANNUITY,0
+Cash loans,State servant,40-49,presente,AMT_ANNUITY,0
+Cash loans,State servant,50-59,falta,AMT_ANNUITY,0
+Cash loans,State servant,50-59,presente,AMT_ANNUITY,0
+Cash loans,State servant,60+,falta,AMT_ANNUITY,0
+Cash loans,State servant,60+,presente,AMT_ANNUITY,0
+Cash loans,State servant,<30,falta,AMT_ANNUITY,0
+Cash loans,State servant,<30,presente,AMT_ANNUITY,0
+Cash loans,Working,30-39,falta,AMT_ANNUITY,0
+Cash loans,Working,30-39,presente,AMT_ANNUITY,0
+Cash loans,Working,40-49,falta,AMT_ANNUITY,0
+Cash loans,Working,40-49,presente,AMT_ANNUITY,2
+Cash loans,Working,50-59,falta,AMT_ANNUITY,0
+Cash loans,Working,50-59,presente,AMT_ANNUITY,2
+Cash loans,Working,60+,falta,AMT_ANNUITY,0
+Cash loans,Working,60+,presente,AMT_ANNUITY,0
+Cash loans,Working,<30,falta,AMT_ANNUITY,1
+Cash loans,Working,<30,presente,AMT_ANNUITY,0
+Revolving loans,Commercial associate,30-39,falta,AMT_ANNUITY,0
+Revolving loans,Commercial associate,30-39,presente,AMT_ANNUITY,0
+Revolving loans,Commercial associate,40-49,falta,AMT_ANNUITY,0
+Revolving loans,Commercial associate,40-49,presente,AMT_ANNUITY,0
+Revolving loans,Commercial associate,50-59,falta,AMT_ANNUITY,0
+Revolving loans,Commercial associate,50-59,presente,AMT_ANNUITY,0
+Revolving loans,Commercial associate,60+,falta,AMT_ANNUITY,0
+Revolving loans,Commercial associate,60+,presente,AMT_ANNUITY,0
+Revolving loans,Commercial associate,<30,falta,AMT_ANNUITY,0
+Revolving loans,Commercial associate,<30,presente,AMT_ANNUITY,0
+Revolving loans,Otros,30-39,falta,AMT_ANNUITY,0
+Revolving loans,Otros,40-49,presente,AMT_ANNUITY,0
+Revolving loans,Otros,50-59,falta,AMT_ANNUITY,0
+Revolving loans,Otros,50-59,presente,AMT_ANNUITY,0
+Revolving loans,Otros,60+,presente,AMT_ANNUITY,0
+Revolving loans,Otros,<30,falta,AMT_ANNUITY,0
+Revolving loans,Otros,<30,presente,AMT_ANNUITY,0
+Revolving loans,Pensioner,30-39,falta,AMT_ANNUITY,0
+Revolving loans,Pensioner,30-39,presente,AMT_ANNUITY,0
+Revolving loans,Pensioner,40-49,falta,AMT_ANNUITY,0
+Revolving loans,Pensioner,40-49,presente,AMT_ANNUITY,0
+Revolving loans,Pensioner,50-59,falta,AMT_ANNUITY,0
+Revolving loans,Pensioner,50-59,presente,AMT_ANNUITY,0
+Revolving loans,Pensioner,60+,falta,AMT_ANNUITY,0
+Revolving loans,Pensioner,60+,presente,AMT_ANNUITY,0
+Revolving loans,Pensioner,<30,falta,AMT_ANNUITY,0
+Revolving loans,Pensioner,<30,presente,AMT_ANNUITY,0
+Revolving loans,State servant,30-39,falta,AMT_ANNUITY,0
+Revolving loans,State servant,30-39,presente,AMT_ANNUITY,0
+Revolving loans,State servant,40-49,falta,AMT_ANNUITY,0
+Revolving loans,State servant,40-49,presente,AMT_ANNUITY,0
+Revolving loans,State servant,50-59,falta,AMT_ANNUITY,0
+Revolving loans,State servant,50-59,presente,AMT_ANNUITY,0
+Revolving loans,State servant,60+,falta,AMT_ANNUITY,0
+Revolving loans,State servant,60+,presente,AMT_ANNUITY,0
+Revolving loans,State servant,<30,falta,AMT_ANNUITY,0
+Revolving loans,State servant,<30,presente,AMT_ANNUITY,0
+Revolving loans,Working,30-39,falta,AMT_ANNUITY,0
+Revolving loans,Working,30-39,presente,AMT_ANNUITY,0
+Revolving loans,Working,40-49,falta,AMT_ANNUITY,0
+Revolving loans,Working,40-49,presente,AMT_ANNUITY,0
+Revolving loans,Working,50-59,falta,AMT_ANNUITY,0
+Revolving loans,Working,50-59,presente,AMT_ANNUITY,0
+Revolving loans,Working,60+,falta,AMT_ANNUITY,0
+Revolving loans,Working,60+,presente,AMT_ANNUITY,0
+Revolving loans,Working,<30,falta,AMT_ANNUITY,0
+Revolving loans,Working,<30,presente,AMT_ANNUITY,0
+Cash loans,Commercial associate,30-39,falta,DAYS_BIRTH,0
+Cash loans,Commercial associate,30-39,presente,DAYS_BIRTH,0
+Cash loans,Commercial associate,40-49,falta,DAYS_BIRTH,0
+Cash loans,Commercial associate,40-49,presente,DAYS_BIRTH,0
+Cash loans,Commercial associate,50-59,falta,DAYS_BIRTH,0
+Cash loans,Commercial associate,50-59,presente,DAYS_BIRTH,0
+Cash loans,Commercial associate,60+,falta,DAYS_BIRTH,0
+Cash loans,Commercial associate,60+,presente,DAYS_BIRTH,0
+Cash loans,Commercial associate,<30,falta,DAYS_BIRTH,0
+Cash loans,Commercial associate,<30,presente,DAYS_BIRTH,0
+Cash loans,Otros,30-39,falta,DAYS_BIRTH,0
+Cash loans,Otros,30-39,presente,DAYS_BIRTH,0
+Cash loans,Otros,40-49,falta,DAYS_BIRTH,0
+Cash loans,Otros,40-49,presente,DAYS_BIRTH,0
+Cash loans,Otros,50-59,falta,DAYS_BIRTH,0
+Cash loans,Otros,50-59,presente,DAYS_BIRTH,0
+Cash loans,Otros,60+,falta,DAYS_BIRTH,0
+Cash loans,Otros,60+,presente,DAYS_BIRTH,0
+Cash loans,Otros,<30,falta,DAYS_BIRTH,0
+Cash loans,Pensioner,30-39,falta,DAYS_BIRTH,0
+Cash loans,Pensioner,30-39,presente,DAYS_BIRTH,0
+Cash loans,Pensioner,40-49,falta,DAYS_BIRTH,0
+Cash loans,Pensioner,40-49,presente,DAYS_BIRTH,0
+Cash loans,Pensioner,50-59,falta,DAYS_BIRTH,0
+Cash loans,Pensioner,50-59,presente,DAYS_BIRTH,0
+Cash loans,Pensioner,60+,falta,DAYS_BIRTH,0
+Cash loans,Pensioner,60+,presente,DAYS_BIRTH,0
+Cash loans,Pensioner,<30,falta,DAYS_BIRTH,0
+Cash loans,Pensioner,<30,presente,DAYS_BIRTH,0
+Cash loans,State servant,30-39,falta,DAYS_BIRTH,0
+Cash loans,State servant,30-39,presente,DAYS_BIRTH,0
+Cash loans,State servant,40-49,falta,DAYS_BIRTH,0
+Cash loans,State servant,40-49,presente,DAYS_BIRTH,0
+Cash loans,State servant,50-59,falta,DAYS_BIRTH,0
+Cash loans,State servant,50-59,presente,DAYS_BIRTH,0
+Cash loans,State servant,60+,falta,DAYS_BIRTH,0
+Cash loans,State servant,60+,presente,DAYS_BIRTH,0
+Cash loans,State servant,<30,falta,DAYS_BIRTH,0
+Cash loans,State servant,<30,presente,DAYS_BIRTH,0
+Cash loans,Working,30-39,falta,DAYS_BIRTH,0
+Cash loans,Working,30-39,presente,DAYS_BIRTH,0
+Cash loans,Working,40-49,falta,DAYS_BIRTH,0
+Cash loans,Working,40-49,presente,DAYS_BIRTH,0
+Cash loans,Working,50-59,falta,DAYS_BIRTH,0
+Cash loans,Working,50-59,presente,DAYS_BIRTH,0
+Cash loans,Working,60+,falta,DAYS_BIRTH,0
+Cash loans,Working,60+,presente,DAYS_BIRTH,0
+Cash loans,Working,<30,falta,DAYS_BIRTH,0
+Cash loans,Working,<30,presente,DAYS_BIRTH,0
+Revolving loans,Commercial associate,30-39,falta,DAYS_BIRTH,0
+Revolving loans,Commercial associate,30-39,presente,DAYS_BIRTH,0
+Revolving loans,Commercial associate,40-49,falta,DAYS_BIRTH,0
+Revolving loans,Commercial associate,40-49,presente,DAYS_BIRTH,0
+Revolving loans,Commercial associate,50-59,falta,DAYS_BIRTH,0
+Revolving loans,Commercial associate,50-59,presente,DAYS_BIRTH,0
+Revolving loans,Commercial associate,60+,falta,DAYS_BIRTH,0
+Revolving loans,Commercial associate,60+,presente,DAYS_BIRTH,0
+Revolving loans,Commercial associate,<30,falta,DAYS_BIRTH,0
+Revolving loans,Commercial associate,<30,presente,DAYS_BIRTH,0
+Revolving loans,Otros,30-39,falta,DAYS_BIRTH,0
+Revolving loans,Otros,40-49,presente,DAYS_BIRTH,0
+Revolving loans,Otros,50-59,falta,DAYS_BIRTH,0
+Revolving loans,Otros,50-59,presente,DAYS_BIRTH,0
+Revolving loans,Otros,60+,presente,DAYS_BIRTH,0
+Revolving loans,Otros,<30,falta,DAYS_BIRTH,0
+Revolving loans,Otros,<30,presente,DAYS_BIRTH,0
+Revolving loans,Pensioner,30-39,falta,DAYS_BIRTH,0
+Revolving loans,Pensioner,30-39,presente,DAYS_BIRTH,0
+Revolving loans,Pensioner,40-49,falta,DAYS_BIRTH,0
+Revolving loans,Pensioner,40-49,presente,DAYS_BIRTH,0
+Revolving loans,Pensioner,50-59,falta,DAYS_BIRTH,0
+Revolving loans,Pensioner,50-59,presente,DAYS_BIRTH,0
+Revolving loans,Pensioner,60+,falta,DAYS_BIRTH,0
+Revolving loans,Pensioner,60+,presente,DAYS_BIRTH,0
+Revolving loans,Pensioner,<30,falta,DAYS_BIRTH,0
+Revolving loans,Pensioner,<30,presente,DAYS_BIRTH,0
+Revolving loans,State servant,30-39,falta,DAYS_BIRTH,0
+Revolving loans,State servant,30-39,presente,DAYS_BIRTH,0
+Revolving loans,State servant,40-49,falta,DAYS_BIRTH,0
+Revolving loans,State servant,40-49,presente,DAYS_BIRTH,0
+Revolving loans,State servant,50-59,falta,DAYS_BIRTH,0
+Revolving loans,State servant,50-59,presente,DAYS_BIRTH,0
+Revolving loans,State servant,60+,falta,DAYS_BIRTH,0
+Revolving loans,State servant,60+,presente,DAYS_BIRTH,0
+Revolving loans,State servant,<30,falta,DAYS_BIRTH,0
+Revolving loans,State servant,<30,presente,DAYS_BIRTH,0
+Revolving loans,Working,30-39,falta,DAYS_BIRTH,0
+Revolving loans,Working,30-39,presente,DAYS_BIRTH,0
+Revolving loans,Working,40-49,falta,DAYS_BIRTH,0
+Revolving loans,Working,40-49,presente,DAYS_BIRTH,0
+Revolving loans,Working,50-59,falta,DAYS_BIRTH,0
+Revolving loans,Working,50-59,presente,DAYS_BIRTH,0
+Revolving loans,Working,60+,falta,DAYS_BIRTH,0
+Revolving loans,Working,60+,presente,DAYS_BIRTH,0
+Revolving loans,Working,<30,falta,DAYS_BIRTH,0
+Revolving loans,Working,<30,presente,DAYS_BIRTH,0
+Cash loans,Commercial associate,30-39,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,606
+Cash loans,Commercial associate,30-39,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,858
+Cash loans,Commercial associate,40-49,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,702
+Cash loans,Commercial associate,40-49,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,560
+Cash loans,Commercial associate,50-59,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,599
+Cash loans,Commercial associate,50-59,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,268
+Cash loans,Commercial associate,60+,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,61
+Cash loans,Commercial associate,60+,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,14
+Cash loans,Commercial associate,<30,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,463
+Cash loans,Commercial associate,<30,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,584
+Cash loans,Otros,30-39,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,0
+Cash loans,Otros,30-39,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,2
+Cash loans,Otros,40-49,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,1
+Cash loans,Otros,40-49,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,0
+Cash loans,Otros,50-59,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,0
+Cash loans,Otros,50-59,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,0
+Cash loans,Otros,60+,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,0
+Cash loans,Otros,60+,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,0
+Cash loans,Otros,<30,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,0
+Cash loans,Pensioner,30-39,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,12
+Cash loans,Pensioner,30-39,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,7
+Cash loans,Pensioner,40-49,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,55
+Cash loans,Pensioner,40-49,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,43
+Cash loans,Pensioner,50-59,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,784
+Cash loans,Pensioner,50-59,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,231
+Cash loans,Pensioner,60+,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,1104
+Cash loans,Pensioner,60+,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,158
+Cash loans,Pensioner,<30,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,1
+Cash loans,Pensioner,<30,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,1
+Cash loans,State servant,30-39,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,123
+Cash loans,State servant,30-39,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,191
+Cash loans,State servant,40-49,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,137
+Cash loans,State servant,40-49,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,117
+Cash loans,State servant,50-59,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,122
+Cash loans,State servant,50-59,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,60
+Cash loans,State servant,60+,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,21
+Cash loans,State servant,60+,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,4
+Cash loans,State servant,<30,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,53
+Cash loans,State servant,<30,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,72
+Cash loans,Working,30-39,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,893
+Cash loans,Working,30-39,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,978
+Cash loans,Working,40-49,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,1046
+Cash loans,Working,40-49,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,696
+Cash loans,Working,50-59,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,933
+Cash loans,Working,50-59,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,316
+Cash loans,Working,60+,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,114
+Cash loans,Working,60+,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,32
+Cash loans,Working,<30,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,447
+Cash loans,Working,<30,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,533
+Revolving loans,Commercial associate,30-39,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,178
+Revolving loans,Commercial associate,30-39,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,222
+Revolving loans,Commercial associate,40-49,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,156
+Revolving loans,Commercial associate,40-49,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,146
+Revolving loans,Commercial associate,50-59,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,81
+Revolving loans,Commercial associate,50-59,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,66
+Revolving loans,Commercial associate,60+,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,12
+Revolving loans,Commercial associate,60+,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,10
+Revolving loans,Commercial associate,<30,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,152
+Revolving loans,Commercial associate,<30,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,160
+Revolving loans,Otros,30-39,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,2
+Revolving loans,Otros,40-49,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,4
+Revolving loans,Otros,50-59,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,4
+Revolving loans,Otros,50-59,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,1
+Revolving loans,Otros,60+,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,1
+Revolving loans,Otros,<30,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,3
+Revolving loans,Otros,<30,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,2
+Revolving loans,Pensioner,30-39,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,4
+Revolving loans,Pensioner,30-39,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,4
+Revolving loans,Pensioner,40-49,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,15
+Revolving loans,Pensioner,40-49,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,11
+Revolving loans,Pensioner,50-59,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,73
+Revolving loans,Pensioner,50-59,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,45
+Revolving loans,Pensioner,60+,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,59
+Revolving loans,Pensioner,60+,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,29
+Revolving loans,Pensioner,<30,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,2
+Revolving loans,Pensioner,<30,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,0
+Revolving loans,State servant,30-39,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,19
+Revolving loans,State servant,30-39,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,23
+Revolving loans,State servant,40-49,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,19
+Revolving loans,State servant,40-49,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,11
+Revolving loans,State servant,50-59,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,10
+Revolving loans,State servant,50-59,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,1
+Revolving loans,State servant,60+,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,4
+Revolving loans,State servant,60+,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,2
+Revolving loans,State servant,<30,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,22
+Revolving loans,State servant,<30,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,20
+Revolving loans,Working,30-39,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,123
+Revolving loans,Working,30-39,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,148
+Revolving loans,Working,40-49,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,123
+Revolving loans,Working,40-49,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,76
+Revolving loans,Working,50-59,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,75
+Revolving loans,Working,50-59,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,56
+Revolving loans,Working,60+,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,9
+Revolving loans,Working,60+,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,6
+Revolving loans,Working,<30,falta,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,101
+Revolving loans,Working,<30,presente,PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,120
+Cash loans,Commercial associate,30-39,falta,INS_PAGO_TARDE_MEAN,467
+Cash loans,Commercial associate,30-39,presente,INS_PAGO_TARDE_MEAN,649
+Cash loans,Commercial associate,40-49,falta,INS_PAGO_TARDE_MEAN,503
+Cash loans,Commercial associate,40-49,presente,INS_PAGO_TARDE_MEAN,372
+Cash loans,Commercial associate,50-59,falta,INS_PAGO_TARDE_MEAN,454
+Cash loans,Commercial associate,50-59,presente,INS_PAGO_TARDE_MEAN,198
+Cash loans,Commercial associate,60+,falta,INS_PAGO_TARDE_MEAN,47
+Cash loans,Commercial associate,60+,presente,INS_PAGO_TARDE_MEAN,12
+Cash loans,Commercial associate,<30,falta,INS_PAGO_TARDE_MEAN,404
+Cash loans,Commercial associate,<30,presente,INS_PAGO_TARDE_MEAN,526
+Cash loans,Otros,30-39,falta,INS_PAGO_TARDE_MEAN,0
+Cash loans,Otros,30-39,presente,INS_PAGO_TARDE_MEAN,2
+Cash loans,Otros,40-49,falta,INS_PAGO_TARDE_MEAN,1
+Cash loans,Otros,40-49,presente,INS_PAGO_TARDE_MEAN,0
+Cash loans,Otros,50-59,falta,INS_PAGO_TARDE_MEAN,0
+Cash loans,Otros,50-59,presente,INS_PAGO_TARDE_MEAN,0
+Cash loans,Otros,60+,falta,INS_PAGO_TARDE_MEAN,0
+Cash loans,Otros,60+,presente,INS_PAGO_TARDE_MEAN,0
+Cash loans,Otros,<30,falta,INS_PAGO_TARDE_MEAN,0
+Cash loans,Pensioner,30-39,falta,INS_PAGO_TARDE_MEAN,8
+Cash loans,Pensioner,30-39,presente,INS_PAGO_TARDE_MEAN,3
+Cash loans,Pensioner,40-49,falta,INS_PAGO_TARDE_MEAN,28
+Cash loans,Pensioner,40-49,presente,INS_PAGO_TARDE_MEAN,25
+Cash loans,Pensioner,50-59,falta,INS_PAGO_TARDE_MEAN,563
+Cash loans,Pensioner,50-59,presente,INS_PAGO_TARDE_MEAN,155
+Cash loans,Pensioner,60+,falta,INS_PAGO_TARDE_MEAN,890
+Cash loans,Pensioner,60+,presente,INS_PAGO_TARDE_MEAN,124
+Cash loans,Pensioner,<30,falta,INS_PAGO_TARDE_MEAN,0
+Cash loans,Pensioner,<30,presente,INS_PAGO_TARDE_MEAN,0
+Cash loans,State servant,30-39,falta,INS_PAGO_TARDE_MEAN,87
+Cash loans,State servant,30-39,presente,INS_PAGO_TARDE_MEAN,138
+Cash loans,State servant,40-49,falta,INS_PAGO_TARDE_MEAN,91
+Cash loans,State servant,40-49,presente,INS_PAGO_TARDE_MEAN,91
+Cash loans,State servant,50-59,falta,INS_PAGO_TARDE_MEAN,75
+Cash loans,State servant,50-59,presente,INS_PAGO_TARDE_MEAN,43
+Cash loans,State servant,60+,falta,INS_PAGO_TARDE_MEAN,14
+Cash loans,State servant,60+,presente,INS_PAGO_TARDE_MEAN,4
+Cash loans,State servant,<30,falta,INS_PAGO_TARDE_MEAN,45
+Cash loans,State servant,<30,presente,INS_PAGO_TARDE_MEAN,62
+Cash loans,Working,30-39,falta,INS_PAGO_TARDE_MEAN,592
+Cash loans,Working,30-39,presente,INS_PAGO_TARDE_MEAN,714
+Cash loans,Working,40-49,falta,INS_PAGO_TARDE_MEAN,673
+Cash loans,Working,40-49,presente,INS_PAGO_TARDE_MEAN,472
+Cash loans,Working,50-59,falta,INS_PAGO_TARDE_MEAN,657
+Cash loans,Working,50-59,presente,INS_PAGO_TARDE_MEAN,210
+Cash loans,Working,60+,falta,INS_PAGO_TARDE_MEAN,87
+Cash loans,Working,60+,presente,INS_PAGO_TARDE_MEAN,25
+Cash loans,Working,<30,falta,INS_PAGO_TARDE_MEAN,374
+Cash loans,Working,<30,presente,INS_PAGO_TARDE_MEAN,450
+Revolving loans,Commercial associate,30-39,falta,INS_PAGO_TARDE_MEAN,175
+Revolving loans,Commercial associate,30-39,presente,INS_PAGO_TARDE_MEAN,217
+Revolving loans,Commercial associate,40-49,falta,INS_PAGO_TARDE_MEAN,153
+Revolving loans,Commercial associate,40-49,presente,INS_PAGO_TARDE_MEAN,144
+Revolving loans,Commercial associate,50-59,falta,INS_PAGO_TARDE_MEAN,80
+Revolving loans,Commercial associate,50-59,presente,INS_PAGO_TARDE_MEAN,64
+Revolving loans,Commercial associate,60+,falta,INS_PAGO_TARDE_MEAN,12
+Revolving loans,Commercial associate,60+,presente,INS_PAGO_TARDE_MEAN,10
+Revolving loans,Commercial associate,<30,falta,INS_PAGO_TARDE_MEAN,152
+Revolving loans,Commercial associate,<30,presente,INS_PAGO_TARDE_MEAN,157
+Revolving loans,Otros,30-39,falta,INS_PAGO_TARDE_MEAN,2
+Revolving loans,Otros,40-49,presente,INS_PAGO_TARDE_MEAN,4
+Revolving loans,Otros,50-59,falta,INS_PAGO_TARDE_MEAN,4
+Revolving loans,Otros,50-59,presente,INS_PAGO_TARDE_MEAN,1
+Revolving loans,Otros,60+,presente,INS_PAGO_TARDE_MEAN,1
+Revolving loans,Otros,<30,falta,INS_PAGO_TARDE_MEAN,3
+Revolving loans,Otros,<30,presente,INS_PAGO_TARDE_MEAN,2
+Revolving loans,Pensioner,30-39,falta,INS_PAGO_TARDE_MEAN,4
+Revolving loans,Pensioner,30-39,presente,INS_PAGO_TARDE_MEAN,4
+Revolving loans,Pensioner,40-49,falta,INS_PAGO_TARDE_MEAN,15
+Revolving loans,Pensioner,40-49,presente,INS_PAGO_TARDE_MEAN,11
+Revolving loans,Pensioner,50-59,falta,INS_PAGO_TARDE_MEAN,71
+Revolving loans,Pensioner,50-59,presente,INS_PAGO_TARDE_MEAN,44
+Revolving loans,Pensioner,60+,falta,INS_PAGO_TARDE_MEAN,56
+Revolving loans,Pensioner,60+,presente,INS_PAGO_TARDE_MEAN,29
+Revolving loans,Pensioner,<30,falta,INS_PAGO_TARDE_MEAN,2
+Revolving loans,Pensioner,<30,presente,INS_PAGO_TARDE_MEAN,0
+Revolving loans,State servant,30-39,falta,INS_PAGO_TARDE_MEAN,19
+Revolving loans,State servant,30-39,presente,INS_PAGO_TARDE_MEAN,22
+Revolving loans,State servant,40-49,falta,INS_PAGO_TARDE_MEAN,17
+Revolving loans,State servant,40-49,presente,INS_PAGO_TARDE_MEAN,11
+Revolving loans,State servant,50-59,falta,INS_PAGO_TARDE_MEAN,9
+Revolving loans,State servant,50-59,presente,INS_PAGO_TARDE_MEAN,1
+Revolving loans,State servant,60+,falta,INS_PAGO_TARDE_MEAN,4
+Revolving loans,State servant,60+,presente,INS_PAGO_TARDE_MEAN,2
+Revolving loans,State servant,<30,falta,INS_PAGO_TARDE_MEAN,20
+Revolving loans,State servant,<30,presente,INS_PAGO_TARDE_MEAN,20
+Revolving loans,Working,30-39,falta,INS_PAGO_TARDE_MEAN,121
+Revolving loans,Working,30-39,presente,INS_PAGO_TARDE_MEAN,144
+Revolving loans,Working,40-49,falta,INS_PAGO_TARDE_MEAN,115
+Revolving loans,Working,40-49,presente,INS_PAGO_TARDE_MEAN,75
+Revolving loans,Working,50-59,falta,INS_PAGO_TARDE_MEAN,74
+Revolving loans,Working,50-59,presente,INS_PAGO_TARDE_MEAN,56
+Revolving loans,Working,60+,falta,INS_PAGO_TARDE_MEAN,9
+Revolving loans,Working,60+,presente,INS_PAGO_TARDE_MEAN,6
+Revolving loans,Working,<30,falta,INS_PAGO_TARDE_MEAN,92
+Revolving loans,Working,<30,presente,INS_PAGO_TARDE_MEAN,117
+Cash loans,Commercial associate,30-39,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,975
+Cash loans,Commercial associate,30-39,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1142
+Cash loans,Commercial associate,40-49,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1118
+Cash loans,Commercial associate,40-49,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,801
+Cash loans,Commercial associate,50-59,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,911
+Cash loans,Commercial associate,50-59,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,361
+Cash loans,Commercial associate,60+,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,115
+Cash loans,Commercial associate,60+,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,31
+Cash loans,Commercial associate,<30,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,776
+Cash loans,Commercial associate,<30,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,984
+Cash loans,Otros,30-39,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,0
+Cash loans,Otros,30-39,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,3
+Cash loans,Otros,40-49,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,4
+Cash loans,Otros,40-49,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1
+Cash loans,Otros,50-59,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,2
+Cash loans,Otros,50-59,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,0
+Cash loans,Otros,60+,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,2
+Cash loans,Otros,60+,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1
+Cash loans,Otros,<30,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1
+Cash loans,Pensioner,30-39,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,65
+Cash loans,Pensioner,30-39,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,33
+Cash loans,Pensioner,40-49,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,151
+Cash loans,Pensioner,40-49,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,87
+Cash loans,Pensioner,50-59,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1895
+Cash loans,Pensioner,50-59,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,564
+Cash loans,Pensioner,60+,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,2887
+Cash loans,Pensioner,60+,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,542
+Cash loans,Pensioner,<30,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,24
+Cash loans,Pensioner,<30,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,13
+Cash loans,State servant,30-39,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,210
+Cash loans,State servant,30-39,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,294
+Cash loans,State servant,40-49,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,279
+Cash loans,State servant,40-49,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,184
+Cash loans,State servant,50-59,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,211
+Cash loans,State servant,50-59,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,101
+Cash loans,State servant,60+,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,34
+Cash loans,State servant,60+,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,10
+Cash loans,State servant,<30,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,141
+Cash loans,State servant,<30,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,222
+Cash loans,Working,30-39,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,2538
+Cash loans,Working,30-39,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,2465
+Cash loans,Working,40-49,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,2842
+Cash loans,Working,40-49,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1546
+Cash loans,Working,50-59,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,2142
+Cash loans,Working,50-59,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,739
+Cash loans,Working,60+,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,237
+Cash loans,Working,60+,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,59
+Cash loans,Working,<30,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1791
+Cash loans,Working,<30,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,2110
+Revolving loans,Commercial associate,30-39,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,136
+Revolving loans,Commercial associate,30-39,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,160
+Revolving loans,Commercial associate,40-49,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,141
+Revolving loans,Commercial associate,40-49,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,119
+Revolving loans,Commercial associate,50-59,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,87
+Revolving loans,Commercial associate,50-59,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,37
+Revolving loans,Commercial associate,60+,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,15
+Revolving loans,Commercial associate,60+,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,6
+Revolving loans,Commercial associate,<30,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,206
+Revolving loans,Commercial associate,<30,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,216
+Revolving loans,Otros,30-39,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1
+Revolving loans,Otros,40-49,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,2
+Revolving loans,Otros,50-59,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,2
+Revolving loans,Otros,50-59,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1
+Revolving loans,Otros,60+,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1
+Revolving loans,Otros,<30,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1
+Revolving loans,Otros,<30,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1
+Revolving loans,Pensioner,30-39,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,5
+Revolving loans,Pensioner,30-39,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,3
+Revolving loans,Pensioner,40-49,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,20
+Revolving loans,Pensioner,40-49,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,10
+Revolving loans,Pensioner,50-59,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,142
+Revolving loans,Pensioner,50-59,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,50
+Revolving loans,Pensioner,60+,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,127
+Revolving loans,Pensioner,60+,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,39
+Revolving loans,Pensioner,<30,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,2
+Revolving loans,Pensioner,<30,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1
+Revolving loans,State servant,30-39,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,26
+Revolving loans,State servant,30-39,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,22
+Revolving loans,State servant,40-49,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,19
+Revolving loans,State servant,40-49,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,19
+Revolving loans,State servant,50-59,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,18
+Revolving loans,State servant,50-59,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,5
+Revolving loans,State servant,60+,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,4
+Revolving loans,State servant,60+,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,1
+Revolving loans,State servant,<30,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,42
+Revolving loans,State servant,<30,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,28
+Revolving loans,Working,30-39,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,241
+Revolving loans,Working,30-39,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,240
+Revolving loans,Working,40-49,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,263
+Revolving loans,Working,40-49,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,166
+Revolving loans,Working,50-59,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,151
+Revolving loans,Working,50-59,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,71
+Revolving loans,Working,60+,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,16
+Revolving loans,Working,60+,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,6
+Revolving loans,Working,<30,falta,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,325
+Revolving loans,Working,<30,presente,BURO_AMT_CREDIT_MAX_OVERDUE_SUM,406

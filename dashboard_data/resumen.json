@@ -1,0 +1,120 @@
+{
+ "etapa_b": true,
+ "fecha": "2026-11-15 18:37",
+ "n_desarrollo": 246008,
+ "n_prueba": 61503,
+ "n_total": 307511,
+ "prevalencia": 0.08072908198107379,
+ "fuente_tamano": "etiquetas del desarrollo guardadas en artifacts/elar_r.joblib y n_prueba de artifacts/metadata.json",
+ "coste_fn": 10,
+ "n_columnas_e3": 483,
+ "n_columnas_elar": 565,
+ "pesos_elar": {
+  "omega": {
+   "lineal": 0.5009756899034508,
+   "pares": 1.7255002967835676e-06,
+   "profundo": 0.4990225845962524
+  },
+  "efectivos": {
+   "lineal": 0.28182585076134453,
+   "pares": 2.962000098080819e-06,
+   "profundo": 0.7480500433094093
+  },
+  "umbral": 0.0912286062442777
+ },
+ "calibracion_elar": {
+  "q0": 0.1724137931034483,
+  "q1": 0.9617880317231435,
+  "n": 246008,
+  "auc_oof": 0.7853516439456691,
+  "fuente": "proba_oof_ del artefacto (ajuste cruzado interno, J = 3) y etiquetas del desarrollo"
+ },
+ "friedman_home_credit": {
+  "chi2": 414.4712727272724,
+  "gl": 9,
+  "p": 1.1169896219118956e-83,
+  "F_iman_davenport": 571.6245394251966,
+  "N": 50,
+  "k": 10
+ },
+ "fuente_friedman": "resultados_e4/e10_igualdad/pruebas_elar.json",
+ "entre_conjuntos": {
+  "cd_nemenyi": 6.773041892092293,
+  "friedman": {
+   "chi2": 24.818181818181817,
+   "gl": 9,
+   "p": 0.003179027702406688,
+   "F_iman_davenport": 6.6585365853658525,
+   "p_F": 5.616604662623755e-05,
+   "N": 4,
+   "k": 10
+  },
+  "H2": {
+   "conjuntos_evaluados": 3,
+   "elar_mejor_en": 2,
+   "elar_significativamente_peor_en": 1,
+   "cumple": false
+  }
+ },
+ "fuente_entre_conjuntos": "resultados_e4/f7_estadistica/resumen.json",
+ "versiones": {
+  "python": "3.12.0",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "pandas": "2.3.3",
+  "sklearn": "1.7.2",
+  "xgboost": "3.0.5",
+  "joblib": "1.5.2",
+  "faiss": "1.12.0"
+ },
+ "eda": {
+  "n": 246008,
+  "prevalencia": 0.08072908198107379,
+  "n_sobre_50_faltantes": 3,
+  "n_columnas_faltantes": 483,
+  "variables_histograma": [
+   "EXT_SOURCE_2",
+   "BURO_DEUDA_REL_SUM",
+   "AMT_ANNUITY",
+   "DAYS_EMPLOYED",
+   "DAYS_BIRTH",
+   "PREV_DAYS_LAST_DUE_1ST_VERSION_MAX",
+   "INS_PAGO_TARDE_MEAN",
+   "BURO_AMT_CREDIT_MAX_OVERDUE_SUM"
+  ],
+  "particion": "desarrollo"
+ },
+ "oof": {
+  "xgboost": {
+   "n": 246008,
+   "auc_oof": 0.7721366512899136,
+   "fuente": "resultados/predicciones (E3)"
+  },
+  "logistica": {
+   "n": 246008,
+   "auc_oof": 0.7575064571292608,
+   "fuente": "resultados/predicciones (E3)"
+  },
+  "random_forest": {
+   "n": 246008,
+   "auc_oof": 0.7496517812769761,
+   "fuente": "resultados/predicciones (E3)"
+  },
+  "arbol": {
+   "n": 246008,
+   "auc_oof": 0.696354279245448,
+   "fuente": "resultados/predicciones (E3)"
+  },
+  "naive_bayes": {
+   "n": 246008,
+   "auc_oof": 0.6450638686896857,
+   "fuente": "resultados/predicciones (E3)"
+  },
+  "svm": {
+   "n": 246008,
+   "auc_oof": 0.7578166668064925,
+   "fuente": "resultados/predicciones (E3)"
+  }
+ },
+ "fuente_etapa_b": "datos/ (verificado) + resultados_para_dashboard/ (salidas del backend, ver MANIFIESTO.txt)"
+}
