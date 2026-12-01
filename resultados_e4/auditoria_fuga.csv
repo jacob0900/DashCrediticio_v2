@@ -1,0 +1,7 @@
+fuente de fuga,resultado,supera
+F1 Duplicados entre particiones,filas compartidas = 0; filas de prueba identicas a una de desarrollo = 0,True
+F2 Variables que codifican la respuesta,AUC univariado maximo de 528 entradas = 0.655 (EXT_SOURCE_2); alarma > 0.90,True
+F3 Preprocesamiento dentro del pliegue,medianas de imputacion = las del entrenamiento del pliegue (True); 49 columnas donde difieren de las de todo el desarrollo,True
+F4 Vecindario fuera de pliegue,diferencia maxima con el recalculo a mano = 0.0e+00; la fila es su propia vecina en 0 de 8,True
+F5 Mezcla temporal o espacial,columnas de fecha de calendario = 0; validacion adversarial desarrollo vs prueba AUC = 0.499,True
+F6 La prueba no se usa para decidir,"umbral de coste, calibracion (Platt/isotonica) y conformal se ajustan con las OOF; protocolo con tag 'protocolo-v2-evaluacion-ampliada'",True

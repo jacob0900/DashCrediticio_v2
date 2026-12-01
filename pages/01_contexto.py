@@ -1,7 +1,7 @@
-"""Pagina 1. Contexto (version para empresarios, sin formulacion matematica).
+"""Pagina 1. Contexto (version para empresarios).
 
-Cinco escenas que aparecen con el scroll: el problema, los datos y la tarea, como
-decide el sistema, el proceso y el resultado con las conclusiones. El modelo
+Cinco escenas que aparecen con el scroll: el problema, los datos y la tarea, la
+formulacion, el proceso y el resultado con las conclusiones. El modelo
 recomendado es XGBoost: el stacking de 24 algoritmos gana por poco y cuesta 73
 modelos de mantenimiento (pagina Modelos, pestana Comparacion).
 
@@ -23,7 +23,7 @@ from src import config          # despues de servicio: N_EXTERNOS y N_INTERNOS d
 
 dash.register_page(__name__, path="/", name="Contexto", title="Contexto | Riesgo de incumplimiento")
 
-ESCENAS = ["El problema", "Datos y tarea", "Cómo decide", "El proceso", "Resultado y conclusiones"]
+ESCENAS = ["El problema", "Datos y tarea", "Formulación", "El proceso", "Resultado y conclusiones"]
 BOOSTING = ("xgboost", "xgb500", "catboost", "lightgbm")
 PRUEBAS = (("delong_oof", "DeLong fuera de muestra"), ("delong_test", "DeLong en la prueba"),
            ("nadeau_bengio", "t corregida de Nadeau–Bengio"), ("wilcoxon", "Wilcoxon pareado"))
@@ -127,35 +127,46 @@ def datos_tarea(r: dict) -> html.Section:
     return _escena(2, [texto, aparte], "escena-dos")
 
 
-def formulacion(r: dict) -> html.Section:
-    """Escena 3: como decide el sistema, en lenguaje de negocio (sin ecuaciones)."""
-    coste = r.get("coste_fn", 10)
-    auc_xgb = sv.tabla("tabla_lideres.csv").set_index("modelo").loc["xgboost", "auc_prueba"]
-    tarjetas = [
-        ("1. Qué calcula", f"Para cada solicitud, la probabilidad de que el cliente tenga dificultades de pago: un número "
-                           f"entre 0 % y 100 %."),
-        ("2. De dónde aprende", f"De {_miles(r['n_desarrollo'])} solicitudes pasadas con resultado conocido: los datos de la "
-                                f"solicitud y el historial del cliente en otras entidades. Otras {_miles(r['n_prueba'])} se "
-                                "guardan aparte y se usan una sola vez, para medir el resultado final."),
-        ("3. Cómo decide", f"Si la probabilidad supera un umbral, la solicitud se rechaza o pasa a revisión. El umbral se elige "
-                           f"para que el costo total sea el menor posible, contando que aprobar a quien no paga cuesta lo "
-                           f"mismo que rechazar a {coste} buenos clientes."),
-        ("4. Cómo se mide", f"Se toma al azar un cliente que incumplió y uno que pagó: en el {auc_xgb * 100:.0f} % de los casos "
-                            "XGBoost le asigna más riesgo al que incumplió (eso es el AUC). Además, después de calibrarlas, las "
-                            "probabilidades son fieles: de cada 100 clientes con 20 % de riesgo, unos 20 incumplen."),
-    ]
+def formulacion() -> html.Section:
     return _escena(3, [
         html.Div(className="escena-cabeza", children=[
             _paso(3),
-            html.H2("Cómo decide el sistema"),
-            html.P("Calcula un riesgo, lo compara con un umbral fijado por el costo del negocio y explica qué variables "
-                   "pesaron en cada caso.", className="prosa"),
+            html.H2("El problema en una ecuación"),
+            html.P("Se aprende una función que estima la probabilidad de incumplir, se entrena con una pérdida logística "
+                   "penalizada y se decide con el umbral que minimiza el coste esperado.", className="prosa"),
         ]),
         html.Div(className="formulas", children=[
-            html.Div(className="formula-tarjeta", children=[html.Span(t, className="formula-rotulo"), html.P(d)])
-            for t, d in tarjetas]),
-        html.P("Fuente: dashboard_data/resumen.json y entrega_modelo2/ (tabla_lideres.csv y calibracion.csv: XGBoost con calibración "
-               "isotónica, error de calibración 0,25 %). La razón de costos es un supuesto del negocio.", className="nota"),
+            html.Div(className="formula-tarjeta", children=[
+                html.Span("1. Qué se estima", className="formula-rotulo"),
+                ui.texto_md("La probabilidad de incumplir de cada solicitud:"),
+                ui.ecuacion(r"\hat\pi(\mathbf x)=\Pr(Y=1\mid \mathbf X=\mathbf x)"),
+                ui.texto_md("a partir de los datos etiquetados"),
+                ui.ecuacion(r"\mathcal D=\{(\mathbf x_i,\,y_i)\}_{i=1}^{n},\qquad y_i\in\{0,1\}"),
+            ]),
+            html.Div(className="formula-tarjeta", children=[
+                html.Span("2. Con qué pérdida", className="formula-rotulo"),
+                ui.texto_md("Log-loss sobre el logit $\\eta_i=\\mathbf d(\\mathbf x_i)^{\\top}\\theta$, con penalización cuadrática:"),
+                ui.ecuacion(r"\min_{\theta}\ \sum_{i=1}^{n}\Big[\log\big(1+e^{\eta_i}\big)-y_i\,\eta_i\Big]+\tfrac12\,\theta^{\top}\Lambda\,\theta"),
+                ui.texto_md("con $\\Lambda$ diagonal y positiva: la pérdida es estrictamente convexa y tiene un único mínimo."),
+                ui.ecuacion(r"\Lambda=\mathrm{diag}\big(\lambda_b,\ \lambda_w\mathbf 1_M,\ \lambda_\Gamma\mathbf 1_{3M},\ \lambda_c\mathbf 1_3\big)"),
+            ]),
+            html.Div(className="formula-tarjeta", children=[
+                html.Span("3. Cómo se decide", className="formula-rotulo"),
+                ui.texto_md("Se rechaza si la probabilidad alcanza el umbral:"),
+                ui.ecuacion(r"\delta(\mathbf x)=\mathbf 1\big[\hat\pi(\mathbf x)\ge u^\ast\big]"),
+                ui.texto_md("y el umbral minimiza el coste, con un falso negativo que pesa 10 falsos positivos:"),
+                ui.ecuacion(r"u^\ast=\arg\min_{u}\ 10\,\mathrm{FN}(u)+\mathrm{FP}(u)"),
+            ]),
+            html.Div(className="formula-tarjeta", children=[
+                html.Span("4. Cómo se evalúa", className="formula-rotulo"),
+                ui.texto_md("Métrica principal: la probabilidad de ordenar bien a un par incumple / paga:"),
+                ui.ecuacion(r"\mathrm{AUC}=\Pr\big(\hat\pi(\mathbf x^{+})>\hat\pi(\mathbf x^{-})\big)"),
+                ui.texto_md("y además el coste de la decisión y el error de calibración (ECE)."),
+            ]),
+        ]),
+        html.P(f"θ son los parámetros del {sv.nombre_original(prosa=True)}: el intercepto, los pesos de sus 24 modelos miembro y su "
+               "modulación por el desacuerdo (pestaña Fundamentos de la página Modelos). Fuente: TEORIA.md y MODEL_CARD.md del "
+               "modelo original.", className="nota"),
     ])
 
 
@@ -269,7 +280,7 @@ def layout(**_):
     escenas = [
         ui.seguro(lambda: gancho(r), "el problema"),
         ui.seguro(lambda: datos_tarea(r), "los datos y la tarea"),
-        ui.seguro(lambda: formulacion(r), "cómo decide el sistema"),
+        ui.seguro(formulacion, "la formulación"),
         ui.seguro(lambda: proceso(r, len(lideres())), "el proceso"),
         ui.seguro(lambda: resultado(lideres(), r), "el resultado"),
     ]
