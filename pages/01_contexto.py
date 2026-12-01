@@ -1,9 +1,9 @@
-"""Pagina 1. Contexto (rubrica: criterios 1 y 6, 4 de 20 minutos).
+"""Pagina 1. Contexto (version para empresarios, sin formulacion matematica).
 
-Cinco escenas que aparecen con el scroll: el problema, los datos y la tarea, la
-formulacion matematica, el proceso y el resultado con las conclusiones. La teoria
-del modelo original (el stacking ponderado por desacuerdo), los limites y el trabajo
-futuro estan en la pagina Modelos.
+Cinco escenas que aparecen con el scroll: el problema, los datos y la tarea, como
+decide el sistema, el proceso y el resultado con las conclusiones. El modelo
+recomendado es XGBoost: el stacking de 24 algoritmos gana por poco y cuesta 73
+modelos de mantenimiento (pagina Modelos, pestana Comparacion).
 
 Cada cifra sale de un archivo: ``dashboard_data/resumen.json`` y
 ``entrega_modelo2/`` (``scripts/preparar_modelo2.py``, desde los resultados del modelo #2).
@@ -23,7 +23,7 @@ from src import config          # despues de servicio: N_EXTERNOS y N_INTERNOS d
 
 dash.register_page(__name__, path="/", name="Contexto", title="Contexto | Riesgo de incumplimiento")
 
-ESCENAS = ["El problema", "Datos y tarea", "Formulación", "El proceso", "Resultado y conclusiones"]
+ESCENAS = ["El problema", "Datos y tarea", "Cómo decide", "El proceso", "Resultado y conclusiones"]
 BOOSTING = ("xgboost", "xgb500", "catboost", "lightgbm")
 PRUEBAS = (("delong_oof", "DeLong fuera de muestra"), ("delong_test", "DeLong en la prueba"),
            ("nadeau_bengio", "t corregida de Nadeau–Bengio"), ("wilcoxon", "Wilcoxon pareado"))
@@ -43,6 +43,10 @@ def _tarjeta(momento: str, tono: str | None = None) -> html.Div:
 def _particion() -> dict:
     """Particion de la comparacion del modelo original (entrega_modelo2/resumen_modelo2.json)."""
     return sv.modelo2()["particion"]
+
+
+def _miles(x: float) -> str:
+    return f"{x:,.0f}".replace(",", ".")
 
 
 def _paso(k: int) -> html.P:
@@ -95,7 +99,7 @@ def datos_tarea(r: dict) -> html.Section:
         ("Variables predictoras (X)", (f"{r['n_columnas_e3']} entradas por solicitud" +
                                        (f" ({desc['n_cuantitativas']} cuantitativas y {desc['n_cualitativas']} cualitativas)" if desc else "") +
                                        ": datos de la solicitud y agregados de buró, créditos previos, cuotas y saldos. "
-                                       f"La comparación del modelo original usa {entradas} variables construidas con las mismas tablas.")),
+                                       f"La comparación final de modelos usa {entradas} variables construidas con las mismas tablas.")),
         ("Tipo de tarea", "Aprendizaje supervisado: clasificación binaria probabilística, con clases desbalanceadas y una "
                           "decisión sensible al coste."),
     ]
@@ -104,7 +108,7 @@ def datos_tarea(r: dict) -> html.Section:
         "Estimar una probabilidad de incumplimiento confiable (calibrada).",
         "Decidir con un umbral que minimice el coste 10:1.",
         "Explicar cada decisión, variable por variable.",
-        f"Probar si el modelo original, el {sv.nombre_original(prosa=True)}, supera a los modelos de referencia.",
+        "Elegir, entre 10 modelos, el que mejor equilibra precisión y costo de operación.",
     ]
     texto = html.Div(className="escena-cabeza", children=[
         _paso(2),
@@ -123,46 +127,35 @@ def datos_tarea(r: dict) -> html.Section:
     return _escena(2, [texto, aparte], "escena-dos")
 
 
-def formulacion() -> html.Section:
+def formulacion(r: dict) -> html.Section:
+    """Escena 3: como decide el sistema, en lenguaje de negocio (sin ecuaciones)."""
+    coste = r.get("coste_fn", 10)
+    auc_xgb = sv.tabla("tabla_lideres.csv").set_index("modelo").loc["xgboost", "auc_prueba"]
+    tarjetas = [
+        ("1. Qué calcula", f"Para cada solicitud, la probabilidad de que el cliente tenga dificultades de pago: un número "
+                           f"entre 0 % y 100 %."),
+        ("2. De dónde aprende", f"De {_miles(r['n_desarrollo'])} solicitudes pasadas con resultado conocido: los datos de la "
+                                f"solicitud y el historial del cliente en otras entidades. Otras {_miles(r['n_prueba'])} se "
+                                "guardan aparte y se usan una sola vez, para medir el resultado final."),
+        ("3. Cómo decide", f"Si la probabilidad supera un umbral, la solicitud se rechaza o pasa a revisión. El umbral se elige "
+                           f"para que el costo total sea el menor posible, contando que aprobar a quien no paga cuesta lo "
+                           f"mismo que rechazar a {coste} buenos clientes."),
+        ("4. Cómo se mide", f"Se toma al azar un cliente que incumplió y uno que pagó: en el {auc_xgb * 100:.0f} % de los casos "
+                            "XGBoost le asigna más riesgo al que incumplió (eso es el AUC). Además, después de calibrarlas, las "
+                            "probabilidades son fieles: de cada 100 clientes con 20 % de riesgo, unos 20 incumplen."),
+    ]
     return _escena(3, [
         html.Div(className="escena-cabeza", children=[
             _paso(3),
-            html.H2("El problema en una ecuación"),
-            html.P("Se aprende una función que estima la probabilidad de incumplir, se entrena con una pérdida logística "
-                   "penalizada y se decide con el umbral que minimiza el coste esperado.", className="prosa"),
+            html.H2("Cómo decide el sistema"),
+            html.P("Calcula un riesgo, lo compara con un umbral fijado por el costo del negocio y explica qué variables "
+                   "pesaron en cada caso.", className="prosa"),
         ]),
         html.Div(className="formulas", children=[
-            html.Div(className="formula-tarjeta", children=[
-                html.Span("1. Qué se estima", className="formula-rotulo"),
-                ui.texto_md("La probabilidad de incumplir de cada solicitud:"),
-                ui.ecuacion(r"\hat\pi(\mathbf x)=\Pr(Y=1\mid \mathbf X=\mathbf x)"),
-                ui.texto_md("a partir de los datos etiquetados"),
-                ui.ecuacion(r"\mathcal D=\{(\mathbf x_i,\,y_i)\}_{i=1}^{n},\qquad y_i\in\{0,1\}"),
-            ]),
-            html.Div(className="formula-tarjeta", children=[
-                html.Span("2. Con qué pérdida", className="formula-rotulo"),
-                ui.texto_md("Log-loss sobre el logit $\\eta_i=\\mathbf d(\\mathbf x_i)^{\\top}\\theta$, con penalización cuadrática:"),
-                ui.ecuacion(r"\min_{\theta}\ \sum_{i=1}^{n}\Big[\log\big(1+e^{\eta_i}\big)-y_i\,\eta_i\Big]+\tfrac12\,\theta^{\top}\Lambda\,\theta"),
-                ui.texto_md("con $\\Lambda$ diagonal y positiva: la pérdida es estrictamente convexa y tiene un único mínimo."),
-                ui.ecuacion(r"\Lambda=\mathrm{diag}\big(\lambda_b,\ \lambda_w\mathbf 1_M,\ \lambda_\Gamma\mathbf 1_{3M},\ \lambda_c\mathbf 1_3\big)"),
-            ]),
-            html.Div(className="formula-tarjeta", children=[
-                html.Span("3. Cómo se decide", className="formula-rotulo"),
-                ui.texto_md("Se rechaza si la probabilidad alcanza el umbral:"),
-                ui.ecuacion(r"\delta(\mathbf x)=\mathbf 1\big[\hat\pi(\mathbf x)\ge u^\ast\big]"),
-                ui.texto_md("y el umbral minimiza el coste, con un falso negativo que pesa 10 falsos positivos:"),
-                ui.ecuacion(r"u^\ast=\arg\min_{u}\ 10\,\mathrm{FN}(u)+\mathrm{FP}(u)"),
-            ]),
-            html.Div(className="formula-tarjeta", children=[
-                html.Span("4. Cómo se evalúa", className="formula-rotulo"),
-                ui.texto_md("Métrica principal: la probabilidad de ordenar bien a un par incumple / paga:"),
-                ui.ecuacion(r"\mathrm{AUC}=\Pr\big(\hat\pi(\mathbf x^{+})>\hat\pi(\mathbf x^{-})\big)"),
-                ui.texto_md("y además el coste de la decisión y el error de calibración (ECE)."),
-            ]),
-        ]),
-        html.P(f"θ son los parámetros del {sv.nombre_original(prosa=True)}: el intercepto, los pesos de sus 24 modelos miembro y su "
-               "modulación por el desacuerdo (pestaña Fundamentos de la página Modelos). Fuente: TEORIA.md y MODEL_CARD.md del "
-               "modelo original.", className="nota"),
+            html.Div(className="formula-tarjeta", children=[html.Span(t, className="formula-rotulo"), html.P(d)])
+            for t, d in tarjetas]),
+        html.P("Fuente: dashboard_data/resumen.json y entrega_modelo2/ (tabla_lideres.csv y calibracion.csv: XGBoost con calibración "
+               "isotónica, error de calibración 0,25 %). La razón de costos es un supuesto del negocio.", className="nota"),
     ])
 
 
@@ -191,79 +184,76 @@ def proceso(r: dict, n_modelos: int) -> html.Section:
 
 def resultado(lideres, r: dict) -> html.Section:
     m2 = sv.modelo2()
-    part, fx = m2["particion"], m2["frente_a_xgboost"]
+    part, fx, rec = m2["particion"], m2["frente_a_xgboost"], m2["recall_top10"]
     t = lideres.set_index("modelo")
-    orig = sv.nombre_original()
+    costos = sv.datos_csv("costos_mantenimiento.csv").set_index("modelo")
     clasico = t.drop(index=[m for m in t.index if m in BOOSTING or th.es_elar(m)])["auc_prueba"].idxmax()
     pruebas = [(n, fx["pruebas"][k]["p_holm"]) for k, n in PRUEBAS]
     n_sig = sum(p < 0.05 for _, p in pruebas)
+    extra = (rec["elar"] - rec["xgboost"]) * r["prevalencia"] * 10_000      # morosos adicionales por 10 000 solicitudes
+    piezas = int(costos.loc["elar", "piezas"])
     tarjetas = html.Div(className="kpis kpis-grandes", children=[
-        ui.kpi(f"{orig} (modelo original), AUC en la prueba", f"{t.loc['elar', 'auc_prueba']:.4f}", destacado=True,
+        ui.kpi("XGBoost (recomendado), AUC en la prueba", f"{t.loc['xgboost', 'auc_prueba']:.4f}", destacado=True,
+               pildora="1 modelo",
+               nota=f"Revisando solo el 10 % más riesgoso de las solicitudes detecta el {th.pct(rec['xgboost'], 1)} de los morosos."),
+        ui.kpi("Stacking de 24 algoritmos, AUC en la prueba", f"{t.loc['elar', 'auc_prueba']:.4f}",
                pildora=f"{fx['dif_prueba']:+.4f} frente a XGBoost",
-               nota=f"El más alto de los {len(t)} modelos comparados. IC 95 % BCa de la diferencia: {t.loc['xgboost', 'ic95_bca']}."),
-        ui.kpi("XGBoost, AUC en la prueba", f"{t.loc['xgboost', 'auc_prueba']:.4f}",
-               nota=f"El mejor modelo de referencia. El stacking le gana en {fx['pliegues_ganados']} de "
-                    f"{part['pliegues'] * part['repeticiones']} pliegues."),
+               nota=f"Gana por poco y exige mantener {piezas} modelos."),
         ui.kpi(f"{th.nombre_modelo(clasico)} (línea base), AUC en la prueba", f"{t.loc[clasico, 'auc_prueba']:.4f}",
-               nota=f"El mejor modelo clásico. El stacking lo supera por {t.loc[clasico, 'elar_menos_modelo']:+.4f}."),
+               nota=f"El mejor modelo clásico. XGBoost lo supera por "
+                    f"{t.loc['xgboost', 'auc_prueba'] - t.loc[clasico, 'auc_prueba']:+.4f}."),
     ])
     return _escena(5, [
         html.Div(className="escena-cabeza", children=[
             _paso(5),
-            html.H2(f"El {sv.nombre_original(prosa=True)} le gana a XGBoost: {fx['dif_prueba']:+.4f} de AUC, con significancia estadística."),
+            html.H2(f"XGBoost llega a {t.loc['xgboost', 'auc_prueba']:.3f} de AUC con un solo modelo."),
         ]),
         tarjetas,
         html.Div(className="veredicto", children=[
             _tarjeta("veredicto", tono="bien"),
-            ui.sello("Supera a XGBoost", "sello-escena"),
-            html.P([plots.titulo_forest(lideres) + ". ",
-                    f"Frente a XGBoost, las {n_sig} pruebas pareadas rechazan la igualdad después de la corrección de Holm: ",
-                    html.B("; ".join(f"{n} (p = {th.fmt_p(p)})" for n, p in pruebas)), ". ",
-                    f"Todos se evaluaron con las mismas {part['variables']} variables, los mismos "
-                    f"{part['pliegues'] * part['repeticiones']} pliegues y la misma prueba de {part['n_prueba']:,} solicitudes. ",
-                    dcc.Link("Ver los resultados completos", href="/modelos"), "."], className="prosa"),
+            ui.sello("Recomendado: XGBoost", "sello-escena"),
+            html.P([f"El stacking de 24 algoritmos le gana a XGBoost por {fx['dif_prueba']:+.4f} de AUC, y {n_sig} de 4 pruebas "
+                    "estadísticas confirman que la diferencia es real. En el negocio es pequeña: ",
+                    html.B(f"unos {extra:.0f} morosos más detectados por cada 10.000 solicitudes"),
+                    f" (revisando el 10 % más riesgoso), a cambio de mantener {piezas} modelos en lugar de uno. ",
+                    f"Todos se evaluaron con las mismas {part['variables']} variables y la misma prueba de "
+                    f"{_miles(part['n_prueba'])} solicitudes. ",
+                    dcc.Link("Ver la comparación con costos", href="/modelos"), "."], className="prosa"),
         ]),
-        ui.seguro(lambda: conclusiones(lideres), "las conclusiones"),
+        ui.seguro(lambda: conclusiones(lideres, r), "las conclusiones"),
     ])
 
 
-def conclusiones(lideres) -> html.Div:
-    """Conclusiones del modelo original, con las cifras leidas de entrega_modelo2/."""
+def conclusiones(lideres, r: dict) -> html.Div:
+    """Conclusiones para el negocio, con las cifras leidas de entrega_modelo2/ y dashboard_data/."""
     m2 = sv.modelo2()
-    fx, fr, h2 = m2["frente_a_xgboost"], m2["friedman_home_credit"], m2["entre_conjuntos"]["H2"]
+    rec = m2["recall_top10"]
     t = lideres.set_index("modelo")
-    mat = sv.tabla("matriz_auc_conjuntos.csv")
+    costos = sv.datos_csv("costos_mantenimiento.csv").set_index("modelo")
     err = sv.tabla("errores_subgrupo.csv")
     dist = sv.tabla("distribucion.csv").set_index("modelo")
-    otros = t.drop(index="elar")
-    todos4 = int((otros["pruebas_a_favor"] == 4).sum())
-    ganadores = {th.CONJUNTOS.get(c, c): th.nombre_modelo(mat.loc[c].idxmax()) for c in mat.index}
     etq = err["grupo"].map(th.GRUPOS).fillna(err["grupo"]) + ": " + err["nivel"].astype(str)
     bajos = err.nsmallest(3, "auc_elar")
-    pruebas = [fx["pruebas"][k]["p_holm"] for k, _ in PRUEBAS]
+    x, s = costos.loc["xgboost"], costos.loc["elar"]
     items = [
-        ("El stacking es el mejor en Home Credit", f"AUC {t.loc['elar', 'auc_prueba']:.4f} en la prueba, el más alto de los "
-                                                   f"{len(t)} modelos, y el mejor rango medio de Friedman ({t.loc['elar', 'rango_medio_friedman']:.2f})."),
-        ("Le gana a XGBoost con significancia", f"{fx['dif_prueba']:+.4f} de AUC en la prueba (IC 95 % BCa {t.loc['xgboost', 'ic95_bca']}); "
-                                                f"{sum(p < 0.05 for p in pruebas)} de 4 pruebas con p de Holm < 0.05; gana en "
-                                                f"{fx['pliegues_ganados']} de 10 pliegues; δ de Cliff = {fx['cliff']:+.2f}."),
-        ("Supera a todos los modelos de referencia", f"Los {len(otros)} quedan por debajo con 4 de 4 pruebas significativas en "
-                                                     f"{todos4} de {len(otros)} casos, incluido XGBoost con 500 trials "
-                                                     f"({t.loc['xgb500', 'elar_menos_modelo']:+.4f})."),
-        ("Consistente en otros conjuntos", f"Es el mejor en {h2['m2_mejor_en']} de {h2['conjuntos_evaluados']} conjuntos adicionales "
-                                           f"y no es significativamente peor en ninguno (H2 se cumple). "
-                                           + "; ".join(f"{k}: {v}" for k, v in ganadores.items()) + "."),
-        ("Generaliza a la prueba", f"El stacking pasa de {dist.loc['elar', 'auc_externo_media']:.4f} en la validación externa a "
-                                   f"{dist.loc['elar', 'auc_prueba']:.4f} en la prueba; ningún modelo pierde más de "
-                                   f"{abs(min(0.0, dist['degradacion'].min())):.4f} de AUC."),
-        ("Los modelos fallan en los mismos clientes", "; ".join(f"{etq[i]} ({f['auc_elar']:.2f})" for i, f in bajos.iterrows()) + "."),
+        ("XGBoost es la opción para operar", f"AUC {t.loc['xgboost', 'auc_prueba']:.4f} en la prueba, segundo de "
+                                             f"{len(t)} modelos, con un solo modelo que se reentrena en "
+                                             f"{x['horas_reentreno'] * 60:.0f} minutos."),
+        ("Más complejidad casi no paga", f"El stacking gana {s['vs_xgboost']:+.4f} de AUC pero son {int(s['piezas'])} modelos "
+                                         f"y unas {s['veces_xgboost']:.0f} veces más tiempo de reentrenamiento."),
+        ("Encuentra 4 de cada 10 morosos en el 10 % más riesgoso", f"Con XGBoost, el 10 % de solicitudes con mayor riesgo contiene "
+                                                                   f"el {th.pct(rec['xgboost'], 1)} de los morosos; al azar "
+                                                                   "sería el 10 %."),
+        ("Se sostiene con datos nuevos", f"XGBoost pasa de {dist.loc['xgboost', 'auc_externo_media']:.4f} en la validación a "
+                                         f"{dist.loc['xgboost', 'auc_prueba']:.4f} en la prueba, que no se tocó durante el desarrollo."),
+        ("Segmentos más difíciles", "; ".join(f"{etq[i]} ({f['auc_elar']:.2f})" for i, f in bajos.iterrows()) +
+                                    ". Ahí conviene revisión manual."),
     ]
     return html.Div(className="conclusiones", children=[
         html.H3("Conclusiones"),
         html.Div(className="limites", children=[html.Div([html.H4(a), html.P(b)], className="limite") for a, b in items]),
-        html.P(f"Friedman con {fr['k']} modelos en {fr['N']} sub-bloques: χ² = {fr['chi2']:.1f}, p = {th.fmt_p(fr['p'])}. "
-               f"Fuentes: entrega_modelo2/ (tabla_lideres.csv, resumen_modelo2.json, matriz_auc_conjuntos.csv, distribucion.csv y "
-               f"errores_subgrupo.csv), generada desde los resultados del {sv.nombre_original(prosa=True)} (RESUMEN.md del modelo #2).", className="nota"),
+        html.P("Fuentes: entrega_modelo2/ (tabla_lideres.csv, resumen_modelo2.json, distribucion.csv y errores_subgrupo.csv) "
+               "y dashboard_data/costos_mantenimiento.csv. Los AUC por segmento son del stacking.", className="nota"),
     ])
 
 
@@ -279,7 +269,7 @@ def layout(**_):
     escenas = [
         ui.seguro(lambda: gancho(r), "el problema"),
         ui.seguro(lambda: datos_tarea(r), "los datos y la tarea"),
-        ui.seguro(formulacion, "la formulación"),
+        ui.seguro(lambda: formulacion(r), "cómo decide el sistema"),
         ui.seguro(lambda: proceso(r, len(lideres())), "el proceso"),
         ui.seguro(lambda: resultado(lideres(), r), "el resultado"),
     ]
